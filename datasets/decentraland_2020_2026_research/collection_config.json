@@ -1,0 +1,6 @@
+{
+  "space": "snapshot.dcl.eth",
+  "start_utc": "2020-01-01T00:00:00+00:00",
+  "cutoff_utc": "2026-12-01T03:11:01.068105+00:00",
+  "scope": "Proposals created within interval; retained votes available at retrieval, created <= cutoff"
+}

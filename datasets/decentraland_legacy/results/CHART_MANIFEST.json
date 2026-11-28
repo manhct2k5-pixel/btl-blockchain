@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-30T17:28:33.590557+00:00",
+  "operation": "VISUALIZE_SAVED_RESULTS_NO_MODEL_RERUN",
+  "inputs": {
+    "research/chapter4/mechanisms/vote_escrow_capping/CAPPING_RESULTS.csv": "c77e39bdd9af98afaa1044d7bef4f8e473118c04e27b15371229f7e9a9e67a46",
+    "research/chapter4/mechanisms/vote_escrow_capping/SUMMARY.json": "dd2328a362a0a20722ab7e58aeeefa8c60888e0745c387ef3737622895fb071c"
+  },
+  "historical_proposals": 1023,
+  "assessed": 943,
+  "excluded": 80,
+  "votes": 63662,
+  "wallets": 6004,
+  "cap_vp": "100000",
+  "rule": "Saved common policy: strict Yes > No, no quorum; ties reject.",
+  "summary": [
+    {
+      "mechanism": "TW",
+      "assessed_proposals": 943,
+      "accepted": 520,
+      "rejected": 423,
+      "changed_vs_tw": 0
+    },
+    {
+      "mechanism": "QV",
+      "assessed_proposals": 943,
+      "accepted": 535,
+      "rejected": 408,
+      "changed_vs_tw": 37
+    },
+    {
+      "mechanism": "CAP",
+      "assessed_proposals": 943,
+      "accepted": 534,
+      "rejected": 409,
+      "changed_vs_tw": 40
+    }
+  ],
+  "evidence": "Mechanical counterfactual on retained historical votes; not observed QV/Capping deployment.",
+  "comparison_note": "This cohort and eligibility screen differ from the 2023-onward dataset."
+}

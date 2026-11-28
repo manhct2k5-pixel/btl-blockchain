@@ -1,9 +1,27 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.pytest-v3-temp*/
 .ruff_cache/
 .mypy_cache/
 .venv/
+.venv-v3/
 .env
 .env.*
 !.env.example
+
+# Local security audit logs (not part of project)
+research/security-audit-20261120/
+research/security-audit-20261126.txt
+
+# Cloned external reference git caches
+artifacts/v2_governance/
+artifacts/v3_ahmed/
+
+# Files > 100 MB (exceeds GitHub 100 MB file limit)
+RESEARCH_HANDOVER_V2/data/past_only_features.json.gz
+RESEARCH_HANDOVER_V2.zip
+research/data_enrichment.zip
+datasets/decentraland_2020_2026_research/votes.json
+research/baseline/abm_inputs/vp_components.csv
+research/baseline/replay/abm_inputs/vp_components.csv
