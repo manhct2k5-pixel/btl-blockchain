@@ -1,0 +1,638 @@
+{
+  "baseline/ABM_INPUT_SPEC.md": {
+    "characters_read": 5704,
+    "headings": [
+      "# Đặc tả đầu vào ABM",
+      "## 1. Bảng, khóa và đơn vị",
+      "## 2. Ba nhóm thông số",
+      "## 3. Thời gian và chống nhìn trước",
+      "## 4. Điều kiện sử dụng"
+    ]
+  },
+  "baseline/BASELINE_DESIGN.md": {
+    "characters_read": 4474,
+    "headings": [
+      "# Thiết kế Baseline Decentraland DAO",
+      "## Các mức và mẫu số được chốt trước khi chạy",
+      "## Quy tắc và giới hạn bằng chứng",
+      "## Phân chia thời gian cố định",
+      "## Phân loại sai lệch",
+      "## Đầu vào tác tử"
+    ]
+  },
+  "baseline/BASELINE_RESULTS.md": {
+    "characters_read": 11670,
+    "headings": [
+      "# Kết quả xây dựng và kiểm chứng Baseline",
+      "## 1. Kết quả chính",
+      "## 2. Tính độc lập của phép kiểm phiếu",
+      "## 3. Kiểm chứng quy tắc và giới hạn còn lại",
+      "## 4. Những trường hợp không khớp",
+      "## 5. Kiểm chứng theo thời gian",
+      "## 6. Đầu vào ABM đã chuẩn bị",
+      "## 7. Có thể làm nền tảng ABM và chuyển sang 3.1.1 chưa?",
+      "## 8. Bằng chứng tái lập và bảo toàn"
+    ]
+  },
+  "baseline/FORMULA_REVIEW_LOG.md": {
+    "characters_read": 1260,
+    "headings": [
+      "# Nhật ký kiểm tra bản chuyển nghĩa quy tắc"
+    ]
+  },
+  "baseline/README.md": {
+    "characters_read": 3553,
+    "headings": [
+      "# Baseline Decentraland DAO",
+      "## Chạy lại từ workspace",
+      "## Đầu ra chính"
+    ]
+  },
+  "ch3_3_3_1/CH3_3_3_1_COST_ASSESSMENT.md": {
+    "characters_read": 2660,
+    "headings": [
+      "# Đánh giá chi phí kinh tế"
+    ]
+  },
+  "ch3_3_3_1/CH3_3_3_1_REPORT_DRAFT.md": {
+    "characters_read": 5379,
+    "headings": [
+      "# 3.3.1. Tính toán chi phí cận biên để lật ngược kết quả biểu quyết thực tế"
+    ]
+  },
+  "ch3_3_3_1/CH3_3_3_1_REVIEW.md": {
+    "characters_read": 3264,
+    "headings": [
+      "# Rà soát khoa học và tái lập",
+      "## Kiểm tra đã hoàn tất",
+      "## Đánh giá chứng minh",
+      "## Giới hạn còn lại",
+      "## Mức sẵn sàng"
+    ]
+  },
+  "ch3_3_3_1/CH3_3_3_1_SUMMARY.md": {
+    "characters_read": 8576,
+    "headings": [
+      "# Tổng hợp thực nghiệm mục 3.3.1",
+      "## Trạng thái nghiệm",
+      "## Phân bố VP",
+      "## Khác biệt theo loại và thời kỳ",
+      "## Phạm vi loại trừ và sai khác"
+    ]
+  },
+  "ch3_3_3_1/CH3_3_3_1_VP_MARGIN_MODEL.md": {
+    "characters_read": 5182,
+    "headings": [
+      "# Mô hình VP cận biên cho mục 3.3.1",
+      "## Đối tượng và đại lượng",
+      "## S1: chuyển VP liên tục giữa một cặp lựa chọn",
+      "## S2: bổ sung VP đã đủ điều kiện tại snapshot",
+      "## S3: chuyển nguyên vẹn các ví từ một lựa chọn",
+      "## Điểm biên, số học và chứng minh thuật toán"
+    ]
+  },
+  "ch3_3_3_1/README.md": {
+    "characters_read": 2391,
+    "headings": [
+      "# Tái lập mục 3.3.1",
+      "## Đọc kết quả"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_ABM_IMPLICATIONS.md": {
+    "characters_read": 4749,
+    "headings": [
+      "# Đầu vào và yêu cầu kiểm chứng cho Chương 4",
+      "## A. Đại lượng quan sát và tái dựng từ dữ liệu",
+      "## B. Đại lượng có thể ước lượng",
+      "## C. Đại lượng vẫn phải giả định hoặc bổ sung",
+      "## Điều kiện phòng thủ cần được kiểm tra sau này",
+      "## Liên hệ câu hỏi nghiên cứu"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_CRITICAL_THRESHOLD_MODEL.md": {
+    "characters_read": 5129,
+    "headings": [
+      "# Mô hình điều kiện tới hạn",
+      "## Phạm vi khái niệm",
+      "## Chỉ tiêu và đơn vị",
+      "## Tập trung trong người đã tham gia",
+      "## Điều kiện ảnh hưởng của một phiếu và nhóm ví",
+      "## Đường bao năng lực có điều kiện",
+      "## Quan hệ mô tả"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_CURRENT_SCOPE.md": {
+    "characters_read": 4086,
+    "headings": [
+      "# Phạm vi kết luận về hệ thống hiện tại",
+      "## Kết luận",
+      "## Những gì nguồn công khai bổ sung được",
+      "## Điều kiện cần để tính riêng giai đoạn gần đây",
+      "## Cách diễn đạt trong báo cáo"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_GROUP_ANALYSIS.md": {
+    "characters_read": 19786,
+    "headings": [
+      "# Phân tích điều kiện tới hạn theo loại và thời kỳ",
+      "## Các điều kiện quan sát được",
+      "## Ngưỡng tương đối",
+      "## Loại đề xuất và thời kỳ",
+      "## Tổng VP và ngưỡng thông qua",
+      "## Khoảng cách tới ngưỡng",
+      "## Tập trung và quan hệ mô tả",
+      "## Phụ lục phân vị theo trạng thái"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_REPORT_DRAFT.md": {
+    "characters_read": 6677,
+    "headings": [
+      "# 3.3.2. Điểm tới hạn của hệ thống Decentraland hiện tại"
+    ]
+  },
+  "ch3_3_3_2/CH3_3_3_2_REVIEW.md": {
+    "characters_read": 3274,
+    "headings": [
+      "# Rà soát khoa học và kiểm chứng",
+      "## Kiểm tra đã thực hiện",
+      "## Những diễn giải bị loại",
+      "## Bất định và tính khái quát",
+      "## Mức hoàn thiện Chương 3"
+    ]
+  },
+  "ch3_3_3_2/README.md": {
+    "characters_read": 3307,
+    "headings": [
+      "# Tái lập mục 3.3.2",
+      "## Tệp dữ liệu",
+      "## Bằng chứng và giới hạn"
+    ]
+  },
+  "chapter3_final/CH3_CONSISTENCY_AUDIT.md": {
+    "characters_read": 8575,
+    "headings": [
+      "# Kiểm toán nhất quán Chương 3",
+      "## Phạm vi và nguyên tắc",
+      "## Vấn đề và cách xử lý",
+      "## Đối chiếu định lượng",
+      "## Kiểm chứng và giới hạn cuộc kiểm toán"
+    ]
+  },
+  "chapter3_final/CH3_EQUATIONS_AND_VARIABLES.md": {
+    "characters_read": 8540,
+    "headings": [
+      "# Ký hiệu và công thức thống nhất",
+      "## 1. Bảng ký hiệu",
+      "## 2. Công thức cốt lõi và kiểm đơn vị",
+      "## 3. Dạng đầy đủ cần giữ ở phụ lục kỹ thuật",
+      "## 4. Những khác biệt không được “thống nhất” bằng thay toán học"
+    ]
+  },
+  "chapter3_final/CH3_FINAL_REVIEW.md": {
+    "characters_read": 4653,
+    "headings": [
+      "# Phản biện cuối và mức sẵn sàng",
+      "## Kết luận",
+      "## Trả lời mười câu hỏi cuối nhiệm vụ",
+      "## Rà soát chứng minh trọng yếu",
+      "## Bằng chứng cuộc rà soát",
+      "## Phụ lục đề xuất cho nhóm"
+    ]
+  },
+  "chapter3_final/CH3_LIMITATIONS.md": {
+    "characters_read": 5137,
+    "headings": [
+      "# Phạm vi điều đã chứng minh và giới hạn phải công bố",
+      "## 1. Kết quả có thể khẳng định",
+      "## 2. Những điều chưa được chứng minh",
+      "## 3. Những số phải luôn đi cùng định nghĩa",
+      "## 4. Thông tin theo thời gian",
+      "## 5. Câu giới hạn bắt buộc trong bản chính"
+    ]
+  },
+  "chapter3_final/CH3_MASTER_DRAFT.md": {
+    "characters_read": 35489,
+    "headings": [
+      "# CHƯƠNG 3. MÔ HÌNH VÀ PHÂN TÍCH THAO TÚNG BIỂU QUYẾT TẠI DECENTRALAND DAO",
+      "## 3.1. Thiết lập mô hình cơ sở",
+      "### 3.1.1. Không gian tác tử và Hàm lợi ích.",
+      "### 3.1.2. Ràng buộc ngân sách và Hàm chi phí tấn công.",
+      "## 3.2. Phân tích cân bằng",
+      "### 3.2.1. Cân bằng Nash trong kịch bản hối lộ công khai.",
+      "### 3.2.2. Tấn công khai thác vay chớp nhoáng.",
+      "## 3.3. Định lượng hóa rủi ro từ dữ liệu thực",
+      "### 3.3.1. Tính toán chi phí cận biên để lật ngược kết quả biểu quyết thực tế.",
+      "### 3.3.2. Điểm tới hạn của hệ thống Decentraland hiện tại.",
+      "## Tài liệu tham khảo và nguồn dữ liệu của chương"
+    ]
+  },
+  "chapter3_final/CH3_SOURCE_MAP.md": {
+    "characters_read": 7286,
+    "headings": [
+      "# Bản đồ nguồn và khả năng truy xuất",
+      "## Thứ tự ưu tiên",
+      "## 1. Số liệu thực nghiệm",
+      "## 2. Công thức và kết luận lý thuyết",
+      "## 3. Nguồn kỹ thuật và lưu trữ",
+      "## 4. Chuẩn hóa tài liệu tham khảo"
+    ]
+  },
+  "chapter3_final/CH3_TABLES_AND_FIGURES.md": {
+    "characters_read": 4559,
+    "headings": [
+      "# Bảng và hình của Chương 3",
+      "## Bảng 3.1. Phạm vi kết luận về vay chớp nhoáng",
+      "## Bảng 3.2. Phạm vi dữ liệu",
+      "## Bảng 3.3. Trạng thái nghiệm",
+      "## Bảng 3.4. Phân vị VP",
+      "## Bảng 3.5. Điều kiện tới hạn",
+      "## Bảng 3.6. Loại và thời kỳ",
+      "## Hình tùy chọn và dữ liệu để dựng"
+    ]
+  },
+  "chapter3_final/CH3_TO_CH4_INTERFACE.md": {
+    "characters_read": 5151,
+    "headings": [
+      "# Giao diện chuyển tiếp Chương 3 sang Chương 4",
+      "## 1. Câu hỏi nghiên cứu được giữ nguyên",
+      "## 2. Dùng được ngay, với phạm vi kèm theo",
+      "## 3. Có thể ước lượng từ dữ liệu nhưng chưa là tham số hành vi đã fit",
+      "## 4. Phải bổ sung hoặc công bố là giả định",
+      "## 5. Yêu cầu kiểm trước mọi kết quả Chương 4"
+    ]
+  },
+  "chapter4/behavior/BEHAVIOR_INPUT_CONTRACT.md": {
+    "characters_read": 3979,
+    "headings": [
+      "# Hợp đồng dữ liệu và cấu hình",
+      "## Hai đầu vào",
+      "## Schema gốc của behavior config",
+      "## Mỗi context ví–đề xuất",
+      "## Profiles và utility",
+      "## Sẵn sàng và từ chối",
+      "## Đầu ra và giới hạn"
+    ]
+  },
+  "chapter4/behavior/BEHAVIOR_MODEL.md": {
+    "characters_read": 4296,
+    "headings": [
+      "# 4.1.2. Mô hình hành vi biểu quyết cơ sở",
+      "## Phạm vi",
+      "## Hai lớp dữ liệu",
+      "## Bốn quyết định",
+      "## Cách đánh giá tối thiểu",
+      "## Tương tác tối thiểu",
+      "## Cập nhật ODD"
+    ]
+  },
+  "chapter4/behavior/BEHAVIOR_VALIDATION.md": {
+    "characters_read": 3114,
+    "headings": [
+      "# Kiểm chứng luật hành vi",
+      "## Phạm vi",
+      "## Fixture tổng hợp",
+      "## Những trường hợp được kiểm",
+      "## Đồng thời và tài khoản",
+      "## Tái lập và toàn vẹn",
+      "## Những giới hạn chưa được kiểm chứng thực nghiệm"
+    ]
+  },
+  "chapter4/behavior/CH4_4_1_2_REPORT_DRAFT.md": {
+    "characters_read": 5251,
+    "headings": [
+      "# 4.1.2. Luật hành vi của các tác tử",
+      "### Lớp bằng chứng và lớp kịch bản",
+      "### Hành động và lợi ích tăng thêm",
+      "### Khả thi và nguồn lực",
+      "### Thời gian và phản ứng thông tin",
+      "### Cập nhật và kiểm chứng"
+    ]
+  },
+  "chapter4/behavior/DECISION_RULES.md": {
+    "characters_read": 3509,
+    "headings": [
+      "# Quy tắc quyết định",
+      "## Tập hành động và phương án cơ sở",
+      "## Khả thi",
+      "## Utility và quy tắc chọn",
+      "## Thời điểm",
+      "## Cập nhật phiếu",
+      "## Tài khoản và lô đồng thời"
+    ]
+  },
+  "chapter4/behavior/INFORMATION_AND_SCHEDULING.md": {
+    "characters_read": 3147,
+    "headings": [
+      "# Thông tin và lịch quyết định",
+      "## Giao diện kiểm soát",
+      "## Tín hiệu chung tối thiểu",
+      "## Nhiều tín hiệu",
+      "## Lịch xử lý",
+      "## Mức bảo đảm"
+    ]
+  },
+  "chapter4/behavior/README.md": {
+    "characters_read": 2758,
+    "headings": [
+      "# Mục 4.1.2: luật biểu quyết cơ sở",
+      "## API với bộ khởi tạo",
+      "## Tệp bàn giao",
+      "## Những phần chưa triển khai"
+    ]
+  },
+  "chapter4/behavior/UTILITY_INTEGRATION.md": {
+    "characters_read": 3310,
+    "headings": [
+      "# Kết nối hàm lợi ích",
+      "## Hai cách diễn giải",
+      "## Thiếu khác 0",
+      "## Chân trời và chi phí chìm",
+      "## Kiểm tra đại số"
+    ]
+  },
+  "chapter4/initialization/AGENT_NETWORK_MODEL.md": {
+    "characters_read": 3175,
+    "headings": [
+      "# Mô hình tác tử và mạng quan hệ",
+      "## 1. Đơn vị và quần thể",
+      "## 2. Ba lớp quan hệ",
+      "## 3. Mạng tối thiểu",
+      "## 4. Nguồn lực chung",
+      "## 5. Thông tin mạng"
+    ]
+  },
+  "chapter4/initialization/CH4_4_1_1_REPORT_DRAFT.md": {
+    "characters_read": 6670,
+    "headings": [
+      "# 4.1. Đặc tả mô hình ABM theo tiêu chuẩn ODD",
+      "## 4.1.1. Khởi tạo mạng lưới tác tử",
+      "### Quần thể và hai chế độ sử dụng",
+      "### Cấu trúc tác tử và quan hệ",
+      "### Nguồn lực và trạng thái ban đầu",
+      "### Thời gian và giới hạn thông tin",
+      "### Kiểm chứng và chuyển tiếp"
+    ]
+  },
+  "chapter4/initialization/INITIALIZATION_DESIGN.md": {
+    "characters_read": 3715,
+    "headings": [
+      "# Thiết kế khởi tạo",
+      "## 1. Phạm vi",
+      "## 2. Trình tự",
+      "## 3. Trạng thái cặp tạo khi cần",
+      "## 4. Đồng hồ",
+      "## 5. Thông tin",
+      "## 6. Snapshot và quyền",
+      "## 7. Ngẫu nhiên",
+      "## 8. Bất biến"
+    ]
+  },
+  "chapter4/initialization/INITIALIZATION_VALIDATION.md": {
+    "characters_read": 4077,
+    "headings": [
+      "# Kiểm chứng bộ khởi tạo",
+      "## 1. Quần thể và trạng thái đầu",
+      "## 2. Replay đối chiếu Baseline",
+      "## 3. Kiểm thử",
+      "## 4. Kiểm tích hợp và toàn vẹn",
+      "## 5. Những gì phép kiểm chưa chứng minh"
+    ]
+  },
+  "chapter4/initialization/INPUT_DATA_CONTRACT.md": {
+    "characters_read": 5450,
+    "headings": [
+      "# Hợp đồng dữ liệu đầu vào",
+      "## 1. Phạm vi và tính toàn vẹn",
+      "## 2. Bảng nguồn",
+      "## 3. Schema kịch bản B",
+      "## 4. Dữ liệu không được suy diễn",
+      "## 5. Hợp đồng thông tin",
+      "## 6. Tệp xuất"
+    ]
+  },
+  "chapter4/initialization/ODD_FRAMEWORK.md": {
+    "characters_read": 4807,
+    "headings": [
+      "# 4.1. Đặc tả mô hình ABM theo ODD: phạm vi khởi tạo",
+      "## 1. Purpose and patterns",
+      "## 2. Entities, state variables, and scales",
+      "## 3. Process overview and scheduling",
+      "## 4. Design concepts",
+      "## 5. Initialization",
+      "## 6. Input data",
+      "## 7. Submodels"
+    ]
+  },
+  "chapter4/initialization/README.md": {
+    "characters_read": 3356,
+    "headings": [
+      "# Khởi tạo mục 4.1.1",
+      "## Chế độ và tệp xuất",
+      "## Cấu hình B tùy chọn",
+      "## API khởi tạo",
+      "## Kiểm nguồn và phạm vi"
+    ]
+  },
+  "chapter4/initialization/STATE_VARIABLES.md": {
+    "characters_read": 3654,
+    "headings": [
+      "# Trạng thái, đơn vị và nguồn",
+      "## 1. Agent và tài khoản",
+      "## 2. AgentProposalState",
+      "## 3. ProposalEnvironment và đồng hồ",
+      "## 4. Quan sát, ước lượng, giả định"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/CH4_4_2_2_REPORT_DRAFT.md": {
+    "characters_read": 5252,
+    "headings": [
+      "# 4.2.2. Quadratic Voting"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_BEHAVIOR_INTEGRATION.md": {
+    "characters_read": 1847,
+    "headings": [
+      "# Kết nối hành vi ở mức đối chứng cơ học"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_HISTORICAL_COUNTERFACTUAL.md": {
+    "characters_read": 3752,
+    "headings": [
+      "# Đối chứng cơ học trên lịch sử",
+      "## Phạm vi và phương pháp",
+      "## Loại trước khi xem kết quả",
+      "## Kết quả trên 943 đề xuất đủ điều kiện",
+      "## Tập trung và giới hạn"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_MECHANISM_DESIGN.md": {
+    "characters_read": 4801,
+    "headings": [
+      "# Đặc tả cơ chế và quy tắc kết quả",
+      "## Trọng số, ngân sách và đơn vị",
+      "## OutcomePolicy riêng",
+      "## Tích hợp giao diện và trạng thái phiếu",
+      "## Sai số và biên",
+      "## Chỉ tiêu"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_REVIEW.md": {
+    "characters_read": 2490,
+    "headings": [
+      "# Rà soát khoa học và kỹ thuật",
+      "## Đã hoàn thành trong 4.2.2",
+      "## Giới hạn còn lại"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_SYBIL_ASSESSMENT.md": {
+    "characters_read": 1565,
+    "headings": [
+      "# Chia ví và giới hạn danh tính"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_TEST_RESULTS.md": {
+    "characters_read": 2626,
+    "headings": [
+      "# Kiểm thử đã thực hiện"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/QV_THEORY_AND_SELECTION.md": {
+    "characters_read": 5226,
+    "headings": [
+      "# Cơ sở và lựa chọn biến thể cho mục 4.2.2",
+      "## Ba cách tiếp cận",
+      "## Đối chiếu Snapshot",
+      "## Quyết định trước khi tính outcome",
+      "## Công thức Snapshot đã kiểm từ nguồn"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/README.md": {
+    "characters_read": 3287,
+    "headings": [
+      "# Mục 4.2.2: Quadratic Voting giới hạn",
+      "## Tái lập với workspace đầy đủ",
+      "## Tệp và khóa",
+      "## Đọc CSV"
+    ]
+  },
+  "chapter4/mechanisms/quadratic_voting/sources/snapshot_anti_whale.md": {
+    "characters_read": 10176,
+    "headings": [
+      "# Anti-whale",
+      "## What is a whale?",
+      "## Voting types",
+      "### 1. Quadratic voting",
+      "#### **Let's have a look at an example:**",
+      "## Voting strategies",
+      "### 1. [balance-of-with-thresholds](https://snapshot.org/#/strategy/balance-of-with-thresholds)",
+      "### 2.[ anti-whale](https://snapshot.org/#/strategy/anti-whale)",
+      "#### **Parameters**"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/BEHAVIOR_INTEGRATION.md": {
+    "characters_read": 2552,
+    "headings": [
+      "# Kết nối luật hành vi 4.1.2",
+      "## Không đổi hành vi để đổi kết quả",
+      "## Kết quả fixture",
+      "## Thay phiếu và lô",
+      "## Thông tin và tiền",
+      "## Đầu vào còn thiếu cho thí nghiệm lớn"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/CH4_4_2_1_REPORT_DRAFT.md": {
+    "characters_read": 5865,
+    "headings": [
+      "# 4.2.1. Baseline Token-Weighted Voting",
+      "### Tổng hợp VP và quy tắc thông qua",
+      "### Kiểm chứng lịch sử",
+      "### Kết nối quyết định tác tử",
+      "### Chỉ tiêu và cách sử dụng",
+      "### Điều kiện dùng làm đối chứng"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/HISTORICAL_VALIDATION.md": {
+    "characters_read": 3803,
+    "headings": [
+      "# Kiểm chứng lịch sử: cơ chế cộng và phiếu cuối",
+      "## Mẫu và phương pháp",
+      "## Kết quả",
+      "## Bảy trường hợp còn khác nhãn",
+      "## Phân tách chứng cứ DEFAULT",
+      "## Liên kết Chương 3",
+      "## Điều không suy được"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/MECHANISM_DESIGN.md": {
+    "characters_read": 4605,
+    "headings": [
+      "# Thiết kế module cơ chế",
+      "## Phụ thuộc thực sự được sử dụng",
+      "## Giao diện",
+      "## Trạng thái cuối và số học",
+      "## Kết nối 4.1.2",
+      "## Cổng tương thích",
+      "## Tái lập và so sánh về sau",
+      "## Lỗi tích hợp đã xử lý"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/MECHANISM_TEST_RESULTS.md": {
+    "characters_read": 2044,
+    "headings": [
+      "# Kiểm thử và kiểm chứng cơ chế",
+      "## Kết quả cuối",
+      "## Các bất biến được kiểm độc lập",
+      "## Kiểm bằng dữ liệu lịch sử",
+      "## Tái lập",
+      "## Giới hạn"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/README.md": {
+    "characters_read": 3004,
+    "headings": [
+      "# 4.2.1 Token-Weighted Voting",
+      "## Tệp chính",
+      "## Cách đọc CSV",
+      "## Giới hạn và mở rộng"
+    ]
+  },
+  "chapter4/mechanisms/token_weighted/TOKEN_WEIGHTED_MODEL.md": {
+    "characters_read": 2685,
+    "headings": [
+      "# Cơ chế cơ sở Token-Weighted Voting",
+      "## Định nghĩa và vai trò",
+      "## Bốn lớp cần tách",
+      "## Điều kiện phiếu",
+      "## Hai ý nghĩa Baseline",
+      "## Giới hạn"
+    ]
+  },
+  "data_enrichment/BAO_CAO_BO_SUNG_DU_LIEU.md": {
+    "characters_read": 29504,
+    "headings": [
+      "# BÁO CÁO BỔ SUNG DỮ LIỆU DECENTRALAND DAO",
+      "## 1. Kết quả chính và câu trả lời trực tiếp",
+      "## 2. Nguồn, phạm vi và quy trình thực hiện",
+      "### 2.1. Nguồn được truy xuất thực tế",
+      "### 2.2. Nhóm thử và thu thập diện rộng",
+      "### 2.3. Quy ước hai bộ dữ liệu",
+      "## 3. Bộ dữ liệu đã tạo",
+      "## 4. Chênh 50.022 phiếu: điều đã chứng minh và phần chưa khôi phục",
+      "## 5. Kiểm tra phiếu, VP, choices, snapshot và trạng thái",
+      "### 5.1. Phiếu và thay đổi phiên bản",
+      "### 5.2. Đối soát toàn bộ",
+      "### 5.3. Trạng thái Governance khác hàm tổng phiếu",
+      "## 6. Quy tắc lịch sử đã khôi phục",
+      "## 7. Dữ liệu kinh tế, ủy quyền và thực thi",
+      "## 8. Mức sẵn sàng Chương 3 và Chương 4",
+      "## 9. Tiêu chí đủ điều kiện và giới hạn của con số 1.264",
+      "## 10. Tái lập, kiểm chứng và công việc tiếp theo"
+    ]
+  },
+  "data_enrichment/README.md": {
+    "characters_read": 2086,
+    "headings": [
+      "# Bộ bổ sung Decentraland DAO"
+    ]
+  }
+}

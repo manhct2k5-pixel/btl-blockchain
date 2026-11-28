@@ -1,0 +1,32 @@
+{
+  "required_documents": 8,
+  "ordered_subsections": [
+    "3.1.1",
+    "3.1.2",
+    "3.2.1",
+    "3.2.2",
+    "3.3.1",
+    "3.3.2"
+  ],
+  "numbered_equations": 10,
+  "main_tables_verified": 6,
+  "quantile_groups_verified": 6,
+  "paired_ratios_verified": 607,
+  "bibliography_codes": [
+    "DL1",
+    "DL2",
+    "DL3",
+    "DL4",
+    "KT1",
+    "KT2",
+    "KT3",
+    "LT1",
+    "LT2"
+  ],
+  "local_links_verified": 11,
+  "original_files_unchanged": 1273,
+  "master_characters": 35489,
+  "no_previous_outputs_written": true,
+  "ABM_or_Monte_Carlo_executed": false,
+  "note": "Statistics, algebra and document QA only; no production or behavior certification"
+}

@@ -1,0 +1,59 @@
+test_above_cap (test_ve_cap.CappingTests.test_above_cap) ... ok
+test_at_cap (test_ve_cap.CappingTests.test_at_cap) ... ok
+test_below_cap (test_ve_cap.CappingTests.test_below_cap) ... ok
+test_conservation_and_no_redistribution (test_ve_cap.CappingTests.test_conservation_and_no_redistribution) ... ok
+test_decimal_exact_near_tie (test_ve_cap.CappingTests.test_decimal_exact_near_tie) ... ok
+test_delegation_cannot_copy_source (test_ve_cap.CappingTests.test_delegation_cannot_copy_source) ... ok
+test_duplicate_ballot_atomic (test_ve_cap.CappingTests.test_duplicate_ballot_atomic) ... ok
+test_multiple_components_not_added_again (test_ve_cap.CappingTests.test_multiple_components_not_added_again) ... ok
+test_negative_nonfinite_cap_and_unit (test_ve_cap.CappingTests.test_negative_nonfinite_cap_and_unit) ... ok
+test_post_delegation_aggregation (test_ve_cap.CappingTests.test_post_delegation_aggregation) ... ok
+test_replacement_moves_capped_weight (test_ve_cap.CappingTests.test_replacement_moves_capped_weight) ... ok
+test_split_wallet_same_controller_changes_outcome (test_ve_cap.CappingTests.test_split_wallet_same_controller_changes_outcome) ... ok
+test_zero_cap (test_ve_cap.CappingTests.test_zero_cap) ... ok
+test_all_twelve_declared_cases_resource_conservation (test_ve_cap.IntegrationTests.test_all_twelve_declared_cases_resource_conservation) ... ok
+test_behavior_log_views_resources_unchanged (test_ve_cap.IntegrationTests.test_behavior_log_views_resources_unchanged) ... ok
+test_binary_yes_no_same_policy_across_three_weights (test_ve_cap.IntegrationTests.test_binary_yes_no_same_policy_across_three_weights) ... ok
+test_historical_threshold_and_bad_unit_rejected (test_ve_cap.IntegrationTests.test_historical_threshold_and_bad_unit_rejected) ... ok
+test_input_order_deterministic (test_ve_cap.IntegrationTests.test_input_order_deterministic) ... ok
+test_multiple_choice_unassessed (test_ve_cap.IntegrationTests.test_multiple_choice_unassessed) ... ok
+test_no_future_ballot (test_ve_cap.IntegrationTests.test_no_future_ballot) ... ok
+test_no_votes_and_tie (test_ve_cap.IntegrationTests.test_no_votes_and_tie) ... ok
+test_prior_files_and_actual_imports (test_ve_cap.IntegrationTests.test_prior_files_and_actual_imports) ... ok
+test_public_ballot_validation_even_with_warm_qv_cache (test_ve_cap.IntegrationTests.test_public_ballot_validation_even_with_warm_qv_cache) ... ok
+test_cannot_withdraw_early (test_ve_cap.VoteEscrowTests.test_cannot_withdraw_early) ... ok
+test_create_after_snapshot_has_no_prior_rights (test_ve_cap.VoteEscrowTests.test_create_after_snapshot_has_no_prior_rights) ... ok
+test_delegation_and_transfer_disabled (test_ve_cap.VoteEscrowTests.test_delegation_and_transfer_disabled) ... ok
+test_duplicate_event_and_time_backwards (test_ve_cap.VoteEscrowTests.test_duplicate_event_and_time_backwards) ... ok
+test_duplicate_position_id_rejected (test_ve_cap.VoteEscrowTests.test_duplicate_position_id_rejected) ... ok
+test_expired_at_boundary (test_ve_cap.VoteEscrowTests.test_expired_at_boundary) ... ok
+test_explicit_asset_controller_required (test_ve_cap.VoteEscrowTests.test_explicit_asset_controller_required) ... ok
+test_extension_after_snapshot_not_backdated (test_ve_cap.VoteEscrowTests.test_extension_after_snapshot_not_backdated) ... ok
+test_extension_before_snapshot_increases_rights (test_ve_cap.VoteEscrowTests.test_extension_before_snapshot_increases_rights) ... ok
+test_extension_invalid_or_expired (test_ve_cap.VoteEscrowTests.test_extension_invalid_or_expired) ... ok
+test_frozen_rights_do_not_decay_during_proposal (test_ve_cap.VoteEscrowTests.test_frozen_rights_do_not_decay_during_proposal) ... ok
+test_increase_after_snapshot_ignored (test_ve_cap.VoteEscrowTests.test_increase_after_snapshot_ignored) ... ok
+test_increase_funded_amount (test_ve_cap.VoteEscrowTests.test_increase_funded_amount) ... ok
+test_invalid_amount_and_asset_units (test_ve_cap.VoteEscrowTests.test_invalid_amount_and_asset_units) ... ok
+test_invalid_frozen_negative_and_mapping (test_ve_cap.VoteEscrowTests.test_invalid_frozen_negative_and_mapping) ... ok
+test_linear_decay_exact_oracle (test_ve_cap.VoteEscrowTests.test_linear_decay_exact_oracle) ... ok
+test_maximum_duration_hand_oracle (test_ve_cap.VoteEscrowTests.test_maximum_duration_hand_oracle) ... ok
+test_minimum_lock_is_not_minimum_remaining (test_ve_cap.VoteEscrowTests.test_minimum_lock_is_not_minimum_remaining) ... ok
+test_no_lock_explicit_zero (test_ve_cap.VoteEscrowTests.test_no_lock_explicit_zero) ... ok
+test_no_second_lock_before_withdrawal (test_ve_cap.VoteEscrowTests.test_no_second_lock_before_withdrawal) ... ok
+test_opportunity_cost_explicit_units_no_principal_loss (test_ve_cap.VoteEscrowTests.test_opportunity_cost_explicit_units_no_principal_loss) ... ok
+test_over_maximum_and_below_minimum_rejected (test_ve_cap.VoteEscrowTests.test_over_maximum_and_below_minimum_rejected) ... ok
+test_snapshot_future_and_wrong_network (test_ve_cap.VoteEscrowTests.test_snapshot_future_and_wrong_network) ... ok
+test_snapshot_map_immutable (test_ve_cap.VoteEscrowTests.test_snapshot_map_immutable) ... ok
+test_source_vp_not_treated_as_locked_token (test_ve_cap.VoteEscrowTests.test_source_vp_not_treated_as_locked_token) ... ok
+test_split_same_duration_preserves_total_ve (test_ve_cap.VoteEscrowTests.test_split_same_duration_preserves_total_ve) ... ok
+test_unknown_wallet_not_zero_lock (test_ve_cap.VoteEscrowTests.test_unknown_wallet_not_zero_lock) ... ok
+test_withdraw_expired_conserves_principal (test_ve_cap.VoteEscrowTests.test_withdraw_expired_conserves_principal) ... ok
+test_zero_duration_rejected (test_ve_cap.VoteEscrowTests.test_zero_duration_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 2.519s
+
+OK
+
+COUNT=52

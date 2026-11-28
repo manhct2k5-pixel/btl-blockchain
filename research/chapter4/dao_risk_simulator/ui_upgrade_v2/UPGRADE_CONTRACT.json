@@ -1,0 +1,13 @@
+{
+  "baseline_files": 2060,
+  "mutable_files": [
+    "chapter4/dao_risk_simulator/MODEL_MANIFEST.json",
+    "chapter4/dao_risk_simulator/README.md",
+    "chapter4/dao_risk_simulator/VERIFICATION.json",
+    "chapter4/dao_risk_simulator/app.py",
+    "chapter4/dao_risk_simulator/tests/test_ui.py"
+  ],
+  "previous_final_delivery_preserved": true,
+  "scientific_model_and_data_unchanged": true,
+  "scope": "UI_UX_ONLY"
+}

@@ -1,0 +1,22 @@
+{
+  "conditional_success_fraction": "2/3",
+  "confidence_interval": null,
+  "counts": {
+    "attempted": 15,
+    "eligible": 16,
+    "eligible_declined": 1,
+    "failure": 5,
+    "infeasible": 4,
+    "not_ready": 2,
+    "outcome_known_attempted": 15,
+    "outcome_unknown_attempted": 0,
+    "success": 10,
+    "total": 22
+  },
+  "eligible_policy_yield_fraction": "5/8",
+  "label": "SOFTWARE_FIXTURE_ACCOUNTING_NOT_EMPIRICAL_PROBABILITY",
+  "unknown_outcome_success_bounds": [
+    "2/3",
+    "2/3"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "tests": 18,
+  "failures": 0,
+  "errors": 0,
+  "proposal_singleton_counts_checked_by_direct_governance": 1023,
+  "direct_governance_calls": 62347,
+  "identical_replay_csv_files": 6,
+  "protected_files_unchanged": 1236,
+  "network_disabled_during_replay": true
+}

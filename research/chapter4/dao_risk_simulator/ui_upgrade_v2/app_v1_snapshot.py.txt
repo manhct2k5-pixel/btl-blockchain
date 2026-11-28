@@ -1,0 +1,444 @@
+"""Vietnamese scientific interface. All model operations live in service.py."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+import plotly.graph_objects as go
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import service as svc
+
+st.set_page_config(page_title="DAO Risk Simulator · Phòng mô phỏng", page_icon="◈", layout="wide")
+
+PAGES = ["Tổng quan", "Dữ liệu DAO", "Cấu hình & thực thi", "So sánh cơ chế", "Độ nhạy", "Tái lập & xuất"]
+MECHANISMS = {"TW": "Token-Weighted", "QV": "QV căn bậc hai theo ví", "CAP": "Capping theo ví", "VE": "Vote-Escrow"}
+STATE_LABELS = {
+    "ELIGIBLE": "Đủ điều kiện", "INFEASIBLE": "Không khả thi", "NOT_READY": "Chưa đủ đặc tả",
+    "DECLINED": "Tác tử từ chối", "ATTEMPTED_SUCCESS": "Đã thực hiện · thành công",
+    "ATTEMPTED_FAILURE": "Đã thực hiện · không thành công", "UNKNOWN_OUTCOME": "Outcome chưa xác định", "OUTCOME_UNKNOWN": "Outcome chưa xác định",
+}
+
+
+def theme():
+    st.markdown("""<style>
+    :root{--ink:#122d3c;--teal:#086b63;--paper:#f6f5ef;--muted:#52636c;}
+    .stApp{background:var(--paper);color:var(--ink)}
+    [data-testid="stSidebar"]{background:#122d3c;color:#f6f5ef;border-right:4px solid #16887a}
+    [data-testid="stSidebar"] p,[data-testid="stSidebar"] label,[data-testid="stSidebar"] h1,
+    [data-testid="stSidebar"] h2,[data-testid="stSidebar"] h3{color:#f6f5ef!important}
+    [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p{color:#d3e0e1!important}
+    .block-container{padding-top:4.5rem;max-width:1450px;padding-bottom:4rem}
+    h1,h2,h3{color:var(--ink);letter-spacing:-.025em;font-weight:650}
+    h1{font-size:2.7rem!important;line-height:1.13!important;max-width:950px}
+    .eyebrow{font-family:monospace;letter-spacing:.15em;text-transform:uppercase;font-size:.75rem;color:#086b63;margin-bottom:.8rem}
+    .evidence{display:inline-block;border-left:3px solid #b77817;padding:.25rem .65rem;background:#fff0cc;color:#744a0d;font-size:.78rem;line-height:1.5}
+    .intro{font-size:1.1rem;line-height:1.7;color:#3b535e;max-width:850px;margin:1rem 0 1.7rem}
+    [data-testid="stMetric"]{border-top:2px solid #bdd2cd;padding-top:.7rem}
+    [data-testid="stMetricValue"]{font-size:1.85rem;color:#086b63}
+    .stButton>button[kind="primary"],.stFormSubmitButton>button[kind="primary"]{background:#086b63;border-color:#086b63;color:white;border-radius:4px;min-height:2.7rem}
+    .stButton>button,.stDownloadButton>button{border-radius:4px}
+    [data-testid="stExpander"]{background:#fffef9;border-radius:4px}
+    [data-testid="stDataFrame"]{border-top:1px solid #b9c8c5}
+    .scope-note{font-size:.85rem;color:#52636c;border-top:1px solid #cbd6d1;padding-top:.8rem;margin-top:1rem}
+    @media(max-width:700px){h1{font-size:2rem!important}.block-container{padding-top:4.2rem;padding-left:1rem;padding-right:1rem}}
+    @media(prefers-reduced-motion:no-preference){.block-container{animation:appear .2s ease-in}@keyframes appear{from{opacity:.8}to{opacity:1}}}
+    </style>""", unsafe_allow_html=True)
+
+
+def header(kicker, title, description, synthetic=False):
+    st.markdown(f'<div class="eyebrow">{kicker}</div>', unsafe_allow_html=True)
+    st.title(title)
+    if synthetic:
+        st.markdown('<span class="evidence">CẤP A · GIẢ ĐỊNH TỔNG HỢP · KHÔNG PHẢI XÁC SUẤT THỰC TẾ</span>', unsafe_allow_html=True)
+    st.markdown(f'<div class="intro">{description}</div>', unsafe_allow_html=True)
+
+
+def clean(value):
+    return "Không xác định" if value is None else value
+
+
+def show_error(exc):
+    st.error(f"Không thể thực hiện: {exc}")
+    st.caption("Không có kết quả thay thế được tạo. Kiểm tra cấu hình và các điều kiện của mô hình.")
+
+
+def figure_options(result):
+    no, yes = result.get("no_attack") or {}, result.get("with_attack") or {}
+    a, b = no.get("options"), yes.get("options")
+    if not isinstance(a, list) or not isinstance(b, list) or len(a) != len(b):
+        return
+    try:
+        fig = go.Figure()
+        labels = [f"Lựa chọn {i + 1}" for i in range(len(a))]
+        fig.add_bar(name="Không tấn công", x=labels, y=[float(x) for x in a], marker_color="#9cbab6")
+        fig.add_bar(name="Có hành động / nhánh đối chứng", x=labels, y=[float(x) for x in b], marker_color="#086b63")
+        fig.update_layout(barmode="group", height=300, margin=dict(l=0,r=10,t=20,b=10), paper_bgcolor="rgba(0,0,0,0)",
+                          plot_bgcolor="rgba(0,0,0,0)", font_color="#122d3c", yaxis_title=yes.get("unit", no.get("unit", "Điểm mô hình")),
+                          legend=dict(orientation="h",y=1.16,x=0))
+        st.plotly_chart(fig, width="stretch", key=f"chart_{result.get('world_id')}_{result.get('mechanism')}_{result.get('factor_value','single')}")
+    except (ValueError, TypeError):
+        st.caption("Điểm chính xác nằm trong bảng kết quả; không chuyển đổi được sang số hiển thị biểu đồ.")
+
+
+def results(bundle, details=True):
+    st.subheader("Kết quả từ mô hình")
+    summary = pd.DataFrame(bundle.get("summary", []))
+    if not summary.empty:
+        display = summary.copy()
+        for c in ("rate_eligible", "rate_attempted"):
+            if c in display:
+                display[c] = [svc.fmt_rate(None if pd.isna(v) else v) for v in display[c]]
+        st.dataframe(display, width="stretch", hide_index=True)
+    rows = []
+    for r in bundle.get("results", []):
+        no, yes = r.get("no_attack") or {}, r.get("with_attack") or {}
+        rows.append({"World":r.get("world_id"), "Cơ chế":r.get("mechanism"), "Trạng thái":STATE_LABELS.get(r.get("state"),r.get("state")),
+                     "Eligible":r.get("eligible"), "Attempted":r.get("attempted"), "Policy success":r.get("policy_success"),
+                     "Outcome nền":no.get("outcome"), "Outcome hành động":yes.get("outcome"),
+                     "Nguồn VP / MANA khai báo":no.get("source_vp"), "Đơn vị điểm":yes.get("unit"),
+                     "Tiền ròng TEST_COIN":r.get("net_cash_expense"), "Chi phí cơ hội utility":r.get("opportunity_cost_utility"),
+                     "Chi phí vốn utility":r.get("capital_cost_utility"), "Gini ví":yes.get("wallet_gini"), "HHI ví":yes.get("wallet_hhi"),
+                     "Hoàn tất hành động (giây mô hình)":r.get("time_to_action_completion"), "Lý do":r.get("reason",r.get("status")),
+                     "Tham số":r.get("factor_value")})
+    st.dataframe(pd.DataFrame([{k:"Không xác định" if v is None else str(v) for k,v in row.items()} for row in rows]), width="stretch", hide_index=True)
+    st.caption("Policy success dùng mẫu số cơ hội đủ điều kiện; tỷ lệ trên attempted dùng số lần thực hiện. Không thực hiện không đồng nghĩa tấn công thất bại. Chi phí tiền và utility có đơn vị riêng.")
+    if bundle.get("paired_comparisons"):
+        st.markdown("**Chênh lệch ghép cặp theo world**")
+        st.dataframe(pd.DataFrame(bundle["paired_comparisons"]),width="stretch",hide_index=True)
+        st.caption("Chênh lệch được tính trên các world cùng đủ điều kiện và có policy success xác định, không coi cơ chế là các mẫu độc lập.")
+    st.caption(f"Thời gian thực thi: {bundle.get('elapsed_seconds',0):.3f} giây đồng hồ · Hash đầu vào: {bundle.get('input_hash','')} · Kết quả mới chạy khi bấm nút.")
+    if details and bundle.get("results"):
+        options = list(range(len(bundle["results"])))
+        idx = st.selectbox("Xem chi tiết lượt", options, format_func=lambda i:f"{bundle['results'][i].get('world_id')} · {bundle['results'][i].get('mechanism')} · {bundle['results'][i].get('factor_value','')}", key="result_detail")
+        r = bundle["results"][idx]
+        figure_options(r)
+        a,b = st.columns(2)
+        with a:
+            with st.expander("Nguồn lực và chi phí"):
+                st.json({k:r.get(k) for k in ("resources","net_cash_expense","opportunity_cost_utility","capital_cost_utility","time_to_decision","time_to_action_completion","time_to_final_evaluation")})
+        with b:
+            with st.expander("Quyết định, phản ứng và lý do"):
+                st.json({k:r.get(k) for k in ("state","status","reason","responses","views","information_authorization")})
+        with st.expander("Manifest và nguồn kết quả"):
+            st.json(bundle.get("manifest",{}))
+
+
+def current_request():
+    return st.session_state.get("current_request")
+
+
+def require_request():
+    request = current_request()
+    if request is None:
+        st.info("Chưa có kịch bản. Mở “Cấu hình & thực thi” để tạo, hoặc nạp JSON ở “Tái lập & xuất”.")
+        return None
+    return request
+
+
+def remember_result(bundle):
+    st.session_state["last_bundle"] = bundle
+
+
+def overview():
+    header("04.5 / Phòng mô phỏng nghiên cứu", "DAO Risk Simulator", "Từ trạng thái quyền biểu quyết đến hành vi tác tử. Khám phá dữ liệu đã quan sát, thiết lập giả định và kiểm tra sự khác biệt giữa các cơ chế trên cùng một thế giới.")
+    a,b,c = st.columns([1.5,1,1])
+    with a:
+        st.subheader("Một công cụ, hai nguồn bằng chứng")
+        st.write("Dữ liệu Decentraland DAO được lưu cục bộ phục vụ đối chiếu lịch sử. Mô phỏng tác tử dùng thế giới tổng hợp và quy tắc đã khai báo; không nhận dạng hành vi gian lận của ví quan sát.")
+    with b:
+        st.markdown("**Đối chứng cùng thế giới**")
+        st.write("Token-Weighted · QV theo ví · Capping theo ví. Giữ chung nguồn VP, tác tử, sở hữu và lịch sự kiện.")
+    with c:
+        st.markdown("**Vote-Escrow riêng**")
+        st.write("Nhóm có MANA và lịch khóa được khai báo. Không xếp hạng chung với quần thể VP không tương thích.")
+    st.divider()
+    st.subheader("Phạm vi hành vi")
+    st.write("Chuyển phiếu, huy động tham gia, hối lộ công khai và chia ví theo các mẫu mô hình. SPLIT có mục tiêu cần grant thông tin ngoại sinh hợp lệ. Phân bổ tổng quát trước khi biết proposal chưa được triển khai.")
+    left,right = st.columns([1,1])
+    with left:
+        st.markdown("**Quy trình sử dụng**")
+        st.write("1. Chọn thế giới và kiểm tra giả định.\n2. Bấm thực thi hoặc so sánh cơ chế.\n3. Đọc hai outcome, trạng thái và nguồn lực.\n4. Xuất cấu hình, kết quả và manifest để tái lập.")
+    with right:
+        status=svc.verification_status()
+        st.markdown(f"**Phiên bản ứng dụng:** `{svc.VERSION}`")
+        verified=status.get("verified") is True
+        label=status.get("status","Chưa xác minh phiên bản này")
+        if verified:st.success(label)
+        else:st.info(label)
+        count=status.get("total_tests",status.get("total_passed",status.get("tests_passed")))
+        if count is not None:st.markdown(f"**Kiểm thử được ghi nhận:** {count} bài")
+        with st.expander("Hồ sơ xác minh và kết quả kiểm thử"):
+            st.json(status)
+        st.caption("Trạng thái kiểm thử đọc từ hồ sơ xác minh cục bộ; không suy ra độ chính xác dự đoán ngoài thực tế.")
+    with st.expander("Các module được kết nối"):
+        st.json(svc.module_manifest())
+    st.markdown('<p class="scope-note">Chạy cục bộ, không gửi giao dịch blockchain. Không có điểm rủi ro tổng hợp 0–100; tần suất mô phỏng không phải xác suất DAO bị thao túng ngoài đời thực.</p>',unsafe_allow_html=True)
+
+
+def history():
+    header("01 / Bằng chứng quan sát", "Dữ liệu Decentraland DAO", "Tách dữ liệu lịch sử, kết quả tính lại và phản thực tế. Ví là địa chỉ từng tham gia, không phải một người đã xác minh.")
+    with st.spinner("Đọc tập dữ liệu cục bộ…"):
+        info=svc.history_summary();df=svc.historical_data()
+    for col,(label,key) in zip(st.columns(4),[("Đề xuất B binding","proposals"),("Phiếu đã lưu","votes"),("Ví từng tham gia","wallets"),("Đủ điều kiện QV/Capping","comparable")]):
+        col.metric(label, info.get(key,"Không xác định"))
+    st.caption("Tập đủ điều kiện đối chứng được chọn theo cấu trúc dữ liệu và quy tắc, không chọn theo outcome mong muốn.")
+    search=st.text_input("Tìm đề xuất",placeholder="Nhập Snapshot ID hoặc từ khóa trong dữ liệu")
+    if search:
+        mask=df.astype(str).apply(lambda c:c.str.contains(search,case=False,regex=False)).any(axis=1)
+        df=df[mask]
+    candidates=[c for c in df if "official_status_observed" in c]
+    if candidates:
+        field=candidates[0];values=sorted(df[field].dropna().astype(str).unique())
+        selected=st.multiselect("Trạng thái quản trị được quan sát",values)
+        if selected:df=df[df[field].astype(str).isin(selected)]
+    if "qv_status" in df:
+        eligibility=st.selectbox("Phạm vi đối chứng",["Toàn bộ B binding","Đủ điều kiện QV/Capping","Chưa đủ điều kiện QV/Capping"])
+        if eligibility=="Đủ điều kiện QV/Capping":df=df[df["qv_status"]=="ASSESSED"]
+        elif eligibility=="Chưa đủ điều kiện QV/Capping":df=df[df["qv_status"]!="ASSESSED"]
+    st.caption(f"Đang hiển thị {len(df):,} đề xuất. Các cờ chưa xác minh được giữ trong bảng.")
+    wanted=["snapshot_id","title","baseline_computed_votes","baseline_computed_total_vp","baseline_computed_governance_outcome","baseline_official_status_observed","qv_status","baseline_default_dependency_gap","baseline_production_deployment_verified","baseline_budget_layer_unverified"]
+    st.dataframe(df[[c for c in wanted if c in df]],width="stretch",hide_index=True)
+    with st.expander("Toàn bộ trường và cờ kiểm toán"):
+        st.dataframe(df,width="stretch",hide_index=True)
+    if df.empty:return
+    sidcol="snapshot_id" if "snapshot_id" in df else next(c for c in df if c.endswith("snapshot_id"))
+    sid=st.selectbox("Chi tiết đề xuất",df[sidcol].astype(str).tolist())
+    detail=svc.historical_detail(sid)
+    observed,computed,counter=st.tabs(["Lịch sử & phiếu quan sát","Baseline tính lại","Phản thực tế QV / Capping"])
+    with observed:
+        raw_proposal=detail.get("proposal",{})
+        observed_fields={k:v for k,v in raw_proposal.items() if not k.startswith(("qv_","cap_","baseline_")) or k in ("baseline_official_status_observed","baseline_official_status_basis","baseline_source_raw_file")}
+        st.json(observed_fields)
+        votes=detail.get("votes")
+        if isinstance(votes,pd.DataFrame):st.dataframe(votes,width="stretch",hide_index=True)
+        else:st.json(votes)
+    with computed:
+        st.json(detail.get("baseline",{}))
+        base=detail.get("baseline",{})
+        option_key=next((k for k in base if k.endswith("computed_option_vp_json")),None)
+        if option_key:
+            try:
+                scores=json.loads(base[option_key]);labels=json.loads(raw_proposal.get("choices_json","[]"))
+                if len(labels)!=len(scores):labels=[f"Lựa chọn {i+1}" for i in range(len(scores))]
+                st.bar_chart(pd.DataFrame({"Lựa chọn":labels,"VP tính lại":[float(x) for x in scores]}).set_index("Lựa chọn"),color="#086b63")
+            except (ValueError,TypeError):st.caption("Điểm chính xác được giữ trong trường JSON Baseline.")
+        st.info("Outcome tính lại dùng quy tắc ứng viên được lưu; không đồng nhất với trạng thái Governance hay bằng chứng thực thi. Các khoảng thiếu chứng cứ vẫn áp dụng.")
+    with counter:
+        row=df[df[sidcol].astype(str)==sid].iloc[0].to_dict()
+        st.json({k:v for k,v in row.items() if k.startswith(("qv_","cap_"))})
+        st.caption("Phản thực tế áp dụng trọng số giả định lên phiếu đã quan sát; không phải lịch sử đã xảy ra. VE không được tái dựng khi thiếu lịch khóa.")
+
+
+def configuration():
+    header("02 / Thiết lập & thực thi", "Một thế giới, giả định tường minh", "Các trường dưới đây đi vào cấu hình Python. Thay tham số chỉ thay cấu hình; mô hình chạy khi bạn bấm thực thi.", True)
+    options=svc.templates();ids=[r["id"] for r in options];labels={r["id"]:r["label"] for r in options}
+    a,b,c=st.columns([2,1,1])
+    with a:template=st.selectbox("Mẫu kịch bản",ids,format_func=lambda x:labels[x])
+    with b:seed=int(st.number_input("Master seed",min_value=0,max_value=2147483647,value=4302027,step=1))
+    with c:replicate=int(st.number_input("Chỉ số world",min_value=0,max_value=999,value=9,step=1,help="Mặc định 9 là một chỉ số minh họa tổng hợp, không đại diện toàn bộ quần thể."))
+    base=svc.build_scenario(template,seed,replicate)
+    cfg=base["config"];ve=cfg.get("mechanism")=="VE" or next(r for r in options if r["id"]==template)["group"]=="VE"
+    split=cfg["attack"]["family"]=="SPLIT"
+    overrides={}
+    l,r=st.columns(2)
+    with l:
+        if not ve:
+            total=st.text_input("Tổng VP nguồn (VP)",value="",help="Để trống giữ tổng VP của world được sinh. Nhập số hữu hạn lớn hơn 0 để tái phân bổ cùng nguồn.")
+            if total:overrides["total_vp"]=total
+            overrides["distribution"]=st.selectbox("Phân bố VP",["preserve","equal","concentrated"],format_func=lambda x:{"preserve":"Giữ tỷ trọng đã sinh","equal":"Chia đều nguồn","concentrated":"Tập trung theo cấu hình giả định"}[x])
+        overrides["budget"]=st.text_input("Ngân sách attacker giả định (TEST_COIN)",value=str(cfg["principals"][cfg["attacker"]]["budget"]),key=f"budget_{template}")
+        if not ve:overrides["cap_vp"]=st.text_input("Trần khi chạy Capping theo ví (VP)",value=str(cfg["cap_vp"]),help="Phải hữu hạn và lớn hơn 0; không phải trần theo một người. TW/QV không sử dụng trần này.",key=f"cap_{template}")
+        if split:overrides["alias_count"]=st.selectbox("Số ví chia nguồn k",[1,2,4,8],index=2,help="Giữ tổng VP và ngân sách của chủ thể; ví không đồng nghĩa người.")
+    with r:
+        if split:
+            overrides["information_condition"]=st.selectbox("Điều kiện thông tin",["INFORMED_PROPOSER","UNINFORMED_VOTER","BLOCKED"])
+            overrides["allocation_strategy"]=st.selectbox("Chính sách phân bổ",["TARGETED_PROPOSAL","GENERAL_PREALLOCATION"],format_func=lambda x:"Nhắm proposal cụ thể" if x=="TARGETED_PROPOSAL" else "Phân bổ tổng quát · chưa triển khai")
+            overrides["grant_enabled"]=st.checkbox("Cấp grant thông tin ngoại sinh cho kịch bản",value=False,help="Tạo đối tượng grant có actor, role, nội dung và mốc biết thông tin; không phải chứng cứ người đề xuất thật biết trước.")
+            overrides["block_enabled"]=st.checkbox("Khai báo quy tắc cấm SPLIT ngoại sinh",value=False,help="Quy tắc giả định có chủ thể, phạm vi và thời điểm hiệu lực; không tự suy ra từ một nhãn.")
+            st.caption("Thông tin phải có trước quyết định; phân bổ hoàn tất trước snapshot. Chọn nhãn informed đơn độc không cấp quyền.")
+        elif ve:
+            overrides["mana_scale"]=st.text_input("Hệ số MANA đủ điều kiện (giả định)","1",help="Co giãn số MANA được khai báo trong world nguồn; không lấy từ VP lịch sử.")
+            overrides["lock_amount_fraction"]=str(st.slider("Tỷ lệ MANA khóa",0.01,1.0,0.5,0.01))
+            overrides["lock_remaining_fraction"]=str(st.slider("Tỷ lệ thời gian còn lại khả thi tại snapshot",0.01,1.0,0.5,0.01,help="Đo trên Tmax trừ tuổi của CREATE, không vượt tổng kỳ khóa tối đa."))
+            st.info("VE có nguồn MANA và lịch khóa riêng. Không đưa vào bảng đối chứng VP chung.")
+        else:st.info("Kịch bản này dùng quyền và hành vi của mẫu đã sinh. Các giả định utility có thể điều chỉnh trong phần nâng cao.")
+    with st.expander("Lịch sự kiện và chi phí hành vi"):
+        st.caption("Giây theo lịch mô hình; không phải thời gian giao dịch thực. Các chi phí dưới đây là utility, tách biệt TEST_COIN.")
+        overrides["snapshot_time"]=int(st.number_input("Snapshot",min_value=86401,value=int(cfg["proposal"]["snapshot_time"]),step=1,key=f"snapshot_time_{template}"))
+        custom_schedule=st.checkbox("Tùy chỉnh mốc hành động tuyệt đối",value=False,key=f"custom_schedule_{template}")
+        if custom_schedule:
+            schedule=[("published_at","Công bố hành động"),("decision_at","Quyết định")]+([("allocation_at","Hoàn tất phân bổ")] if split else [])
+            cs=st.columns(len(schedule))
+            for col,(key,label) in zip(cs,schedule):
+                with col:overrides[key]=int(st.number_input(label,min_value=0,value=int(cfg["attack"][key]),step=1,key=f"{key}_{template}"))
+            st.caption("Các mốc tuyệt đối phải điều chỉnh cùng nhau khi đổi snapshot. Đặc biệt SPLIT cần hoàn tất phân bổ trước snapshot và biết thông tin trước quyết định.")
+        else:st.caption("Giữ khoảng cách lịch sự kiện gốc khi dịch snapshot; quyền và lịch khóa được dịch cùng nhau bởi service.")
+        cs=st.columns(4)
+        for col,key,label in zip(cs,["resource_utility","risk_utility","opportunity_utility","capital_utility"],["Nguồn lực utility","Rủi ro utility","Cơ hội utility","Vốn utility"]):
+            with col:overrides[key]=st.text_input(label,str(cfg["attack"].get(key,"0")),key=f"{key}_{template}")
+    try:
+        request=svc.build_scenario(template,seed,replicate,overrides)
+        new_hash=svc.request_hash(request)
+        if st.session_state.get("current_hash")!=new_hash:
+            st.session_state.pop("last_bundle",None)
+            st.session_state.pop("sensitivity_bundle",None)
+            st.session_state.pop("comparison_bundle",None)
+        st.session_state["current_request"]=request
+        st.session_state["current_hash"]=new_hash
+        st.session_state["batch_source"]=(template,seed,overrides)
+        st.success("Đầu vào hợp lệ về cấu trúc. Tính khả thi và quyết định được kiểm tra khi thực thi.")
+        with st.expander("Cấu hình JSON sẽ thực thi / grant"):
+            st.json(request)
+        if ve:
+            snapshot=request["config"]["proposal"]["snapshot_time"]
+            locks=[{"Ví":e["wallet"],"MANA khóa":e["amount"],"CREATE":e["time"],"Kết thúc khóa":e["end"],"Còn lại tại snapshot (giây)":e["end"]-snapshot}
+                   for e in request["config"]["ve"]["events"] if e["kind"]=="CREATE"]
+            with st.expander("MANA và thời gian khóa tại snapshot",expanded=True):
+                st.dataframe(pd.DataFrame(locks),width="stretch",hide_index=True)
+                st.caption("Các EXTEND tương lai vẫn được giữ trong cấu hình khi hợp lệ, nhưng không đi vào trạng thái snapshot.")
+        st.caption(f"Hash cấu hình hiện tại: {new_hash}")
+        mechs=["VE"] if ve else ["TW","QV","CAP"]
+        selected=st.selectbox("Cơ chế cho một lượt",mechs,format_func=lambda x:MECHANISMS[x])
+        if st.button("Thực thi kịch bản",type="primary",key="run_single"):
+            with st.spinner("Đang gọi mô hình Python…"):
+                remember_result(svc.run_scenario(request,[selected]))
+                st.session_state["single_mechanism"]=selected
+        bundle=st.session_state.get("last_bundle")
+        if bundle and bundle.get("input_hash")==new_hash and st.session_state.get("single_mechanism")==selected and bundle.get("model_fingerprint")==svc.module_manifest()["model_fingerprint"]:results(bundle)
+    except (ValueError,TypeError,KeyError) as exc:
+        st.session_state.pop("current_request",None);st.session_state.pop("last_bundle",None)
+        show_error(exc)
+
+
+def comparison():
+    header("03 / Đối chứng có ghép cặp", "So sánh cơ chế trên cùng world", "Giữ chung nguồn lực, tác tử, quyền, seed và lịch sự kiện. Chỉ thay chính sách tính trọng số; không tạo bảng xếp hạng an toàn chung.",True)
+    request=require_request()
+    if request is None:return
+    ve=request["config"].get("mechanism")=="VE"
+    mechs=["VE"] if ve else ["TW","QV","CAP"]
+    if ve:st.warning("World hiện tại thuộc VE. Chỉ đánh giá trong nhóm MANA/khóa tương thích; không so trực tiếp với TW/QV/Capping nguồn VP.")
+    else:st.caption("QV: căn bậc hai theo ví, không làm tròn xuống; không đại diện toàn bộ QV cổ điển. Capping: trần theo ví, không phải theo chủ thể.")
+    mode=st.radio("Phạm vi thực thi",["Một world hiện tại","Nhóm world mới"],horizontal=True)
+    count=st.number_input("Số world tổng hợp",1,30,5,1,disabled=mode=="Một world hiện tại")
+    signature=(svc.request_hash(request),mode,int(count),svc.module_manifest()["model_fingerprint"])
+    st.caption("Nhóm world dùng bộ sinh và phân phối giả định đã khai báo, có điều kiện theo loại mẫu. Mỗi world giữ vector cơ chế ghép cặp; không cộng cơ chế thành mẫu độc lập.")
+    if st.button("Chạy đối chứng",type="primary"):
+        try:
+            if mode=="Một world hiện tại":bundle=svc.run_scenario(request,mechs)
+            else:
+                src=st.session_state.get("batch_source")
+                if src is None:raise ValueError("JSON nhập lại chưa có nguồn sinh batch. Có thể chạy đối chứng một world hoặc cấu hình mẫu mới.")
+                bar=st.progress(0,text="Sinh và thực thi world…")
+                def progress(done,total):bar.progress(done/total,text=f"World {done}/{total}")
+                bundle=svc.run_batch(src[0],src[1],int(count),src[2],mechs,progress)
+            st.session_state["comparison_bundle"]=bundle;st.session_state["comparison_signature"]=signature;remember_result(bundle)
+        except (ValueError,TypeError,KeyError) as exc:show_error(exc)
+    bundle=st.session_state.get("comparison_bundle")
+    if bundle:
+        if st.session_state.get("comparison_signature")==signature:results(bundle)
+        else:st.info("Cấu hình đã thay đổi. Bấm chạy đối chứng để cập nhật kết quả.")
+
+
+def sensitivity():
+    header("04 / Khám phá độ nhạy", "Đổi trọng số hay chạy lại mô hình?", "Hai phép phân tích khác nhau được trình bày riêng. Dữ liệu kiểm toán 4.4 V2 là tham chiếu; Type B dưới đây thực sự gọi mô hình.",True)
+    kind=st.radio("Phương pháp",["Type A · tái trọng số dữ liệu đã có","Type B · tái mô phỏng"],horizontal=True)
+    if kind.startswith("Type A"):
+        p=st.slider("Tỷ trọng SPLIT trong cơ hội đủ điều kiện (%)",0.0,100.0,2.91,0.01)
+        table=svc.type_a(p/100)
+        shown=pd.DataFrame(table)
+        for field in ("rate","lower_delta95","upper_delta95"):
+            if field in shown:shown[field]=shown[field]*100
+        st.dataframe(shown.rename(columns={"rate":"Tỷ lệ mô phỏng (%)","lower_delta95":"Cận dưới Δ so TW (điểm %)","upper_delta95":"Cận trên Δ so TW (điểm %)"}),width="stretch",hide_index=True)
+        st.info("Không sinh world mới. Đây là hỗn hợp từ kết quả ghép cặp đã có, không phải tỷ trọng gian lận lịch sử.")
+        st.warning("Điểm giao QV–TW ước lượng 2,9056%. Chỉ 75,65% mẫu bootstrap có nghiệm trong [0,1]; 24,35% ngoài miền. Không dùng khoảng hẹp [1,8%; 4,5%] hay khẳng định đảo thứ tự chắc chắn tại 2,91%.")
+        st.caption("Khoảng chênh lệch là percentile pointwise 95%, không phải dải đồng thời hay CI vô điều kiện cho điểm giao. CAP–TW có giao điểm điểm tại biên p=0, khác QV–TW.")
+        with st.expander("Kết quả bootstrap kiểm toán"):
+            st.json(svc.crossover_info())
+    else:
+        request=require_request()
+        if request is None:return
+        ve=request["config"].get("mechanism")=="VE"
+        params={"lock_remaining_fraction":"Thời gian khóa còn lại","lock_amount_fraction":"Tỷ lệ MANA khóa"} if ve else {"alias_count":"Số ví SPLIT","cap_vp":"Trần VP/ví","budget":"Ngân sách TEST_COIN","information_condition":"Điều kiện thông tin"}
+        if not ve and request["config"]["attack"]["family"]!="SPLIT":params={k:v for k,v in params.items() if k not in ("alias_count","information_condition")}
+        param=st.selectbox("Tham số khảo sát",list(params),format_func=lambda x:params[x])
+        defaults={"alias_count":"1,2,4,8","cap_vp":"25000,50000,100000,200000","budget":"0,10,100","information_condition":"INFORMED_PROPOSER,UNINFORMED_VOTER,BLOCKED","lock_remaining_fraction":"0.25,0.5,1","lock_amount_fraction":"0.5,1"}
+        raw=st.text_input("Các giá trị thực thi, cách nhau dấu phẩy",defaults[param],key=f"grid_{param}")
+        signature=(svc.request_hash(request),param,raw,svc.module_manifest()["model_fingerprint"])
+        st.caption("Tối đa 8 giá trị. Không nội suy điểm chưa chạy. Grant và quy tắc cấm phải được khai báo trong cấu hình nguồn.")
+        if st.button("Chạy lưới Type B",type="primary"):
+            try:
+                vals=[s.strip() for s in raw.split(",") if s.strip()]
+                if param=="alias_count":vals=[int(v) for v in vals]
+                with st.spinner("Tái thực thi từng cấu hình…"):
+                    bundle=svc.run_sensitivity(request,param,vals)
+                st.session_state["sensitivity_bundle"]=bundle;st.session_state["sensitivity_signature"]=signature;remember_result(bundle)
+            except (ValueError,TypeError,KeyError) as exc:show_error(exc)
+        bundle=st.session_state.get("sensitivity_bundle")
+        if bundle and st.session_state.get("sensitivity_signature")==signature:results(bundle)
+
+
+def exports():
+    header("05 / Tái lập & xuất", "Giữ lại đầy đủ giả định", "Lưu cấu hình có seed, kết quả theo world và manifest nguồn. Nạp lại JSON để thực thi cùng thế giới; không cần kết nối blockchain.")
+    uploaded=st.file_uploader("Nạp cấu hình kịch bản JSON",type=["json"])
+    text=st.text_area("Hoặc dán cấu hình JSON",height=160,placeholder='{"schema": …, "config": …}')
+    if st.button("Kiểm tra & nạp cấu hình"):
+        try:
+            source=uploaded.getvalue().decode("utf-8-sig") if uploaded is not None else text
+            request=svc.import_scenario(source)
+            st.session_state["current_request"]=request;st.session_state["current_hash"]=svc.request_hash(request)
+            for k in ("last_bundle","comparison_bundle","sensitivity_bundle","batch_source"):st.session_state.pop(k,None)
+            st.success("Đã nạp cấu hình hợp lệ. Dùng nút dưới đây hoặc trang so sánh để thực thi; không bị ghi đè bởi giá trị mặc định của form.")
+        except (ValueError,TypeError,KeyError,UnicodeError) as exc:show_error(exc)
+    req=current_request()
+    if req:
+        with st.expander("Cấu hình đang hoạt động"):
+            st.json(req)
+        st.download_button("Tải cấu hình hiện tại JSON",json.dumps(req,ensure_ascii=False,indent=2),file_name="scenario.json",mime="application/json")
+        if st.button("Thực thi cấu hình đang nạp",type="primary"):
+            try:
+                with st.spinner("Đang thực thi cấu hình…"):remember_result(svc.run_scenario(req))
+            except (ValueError,TypeError,KeyError) as exc:show_error(exc)
+    bundle=st.session_state.get("last_bundle")
+    if not bundle:
+        st.info("Chưa có kết quả để xuất. Thực thi một kịch bản hoặc nhóm world trước.")
+        return
+    try:
+        artifacts=svc.export_bundle(bundle)
+        st.subheader("Bộ kết quả có thể tái lập")
+        cols=st.columns(3)
+        for i,(name,data) in enumerate(artifacts.items()):
+            mime="application/json" if name.endswith(".json") else "text/csv" if name.endswith(".csv") else "image/svg+xml" if name.endswith(".svg") else "text/markdown"
+            cols[i%3].download_button(name,data,file_name=name,mime=mime,key=f"download_{name}")
+        results(bundle)
+    except (ValueError,TypeError,KeyError) as exc:show_error(exc)
+
+
+def main():
+    theme()
+    active_fingerprint=svc.module_manifest()['model_fingerprint']
+    for result_key in ('last_bundle','comparison_bundle','sensitivity_bundle'):
+        prior=st.session_state.get(result_key)
+        if prior and prior.get('model_fingerprint')!=active_fingerprint:
+            st.session_state.pop(result_key,None)
+    with st.sidebar:
+        st.markdown("### ◈ DAO / LAB")
+        st.caption("PHÒNG MÔ PHỎNG QUẢN TRỊ")
+        st.divider()
+        page=st.radio("Không gian nghiên cứu",PAGES,label_visibility="collapsed",key="page")
+        st.divider()
+        st.caption("04.5 · DAO Risk Simulator")
+        st.caption("Cục bộ · Mô hình Python · Offline")
+        st.caption("Dữ liệu lịch sử ≠ giả định tổng hợp")
+    routes={PAGES[0]:overview,PAGES[1]:history,PAGES[2]:configuration,PAGES[3]:comparison,PAGES[4]:sensitivity,PAGES[5]:exports}
+    try:routes[page]()
+    except Exception as exc:
+        show_error(exc)
+        with st.expander("Chi tiết lỗi để kiểm tra cục bộ"):
+            st.exception(exc)
+
+
+if __name__=="__main__":main()

@@ -1,0 +1,43 @@
+{
+  "app_tests": 62,
+  "app_version": "DAO-RISK-SIMULATOR-1.0",
+  "demo_cases_passed": 5,
+  "errors": 0,
+  "failures": 0,
+  "model_fingerprint": "8bb8aacf7f7b6bc6dc11fb2509013027faacdc696d88814274fca55e330ab07d",
+  "packages": {
+    "numpy": "1.26.3",
+    "pandas": "3.0.6",
+    "plotly": "7.1.0",
+    "pytest": "9.1.1",
+    "streamlit": "1.64.0"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "prior_files_unchanged": 1854,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "regression_tests": 443,
+  "scope_counts": {
+    "app": 62,
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "sensitivity_audit_v2": 43,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "skips": 0,
+  "test_sources": {
+    "tests/test_service.py": "2aed98c6d84e2c66184f315a1f81681d1f4b9c898b510fd4cc506e8f934a2561",
+    "tests/test_ui.py": "dad5eca7bab2533e9840b8a489cb5bcf79a91cb2ecfcd110b678e2e48f4a9d4a"
+  },
+  "total_tests": 505,
+  "zero_collection": false
+}

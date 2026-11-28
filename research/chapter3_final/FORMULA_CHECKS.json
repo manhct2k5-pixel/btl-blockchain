@@ -1,0 +1,9 @@
+{
+  "asset_split_identity": true,
+  "escrow_not_double_counted": true,
+  "recipient_deviation_identity": true,
+  "E6_has_no_pure_NE": true,
+  "E7_mixed_indifference": true,
+  "strict_boundary_not_minimum": true,
+  "continuous_rejection_tie_no_best_offer": true
+}

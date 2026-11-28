@@ -1,0 +1,1044 @@
+[
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000001,
+    "components": [
+      "10"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "initial",
+    "received_signal_ids": [],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "10",
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000001,
+    "components": [
+      "5"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "1",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "1",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "initial",
+    "received_signal_ids": [],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "5",
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "for",
+      "against",
+      "invalid question/options"
+    ],
+    "clock": 1700000001,
+    "components": [
+      "0"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "initial",
+    "received_signal_ids": [],
+    "scenario_rights": "DENIED",
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "0",
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000001,
+    "components": [
+      "3"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "initial",
+    "received_signal_ids": [],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "3",
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "for",
+      "against",
+      "invalid question/options"
+    ],
+    "clock": 1700000001,
+    "components": [
+      "6"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:3": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "1",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "initial",
+    "received_signal_ids": [],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "6",
+    "wallet_id": "0x0000000000000000000000000000000000000004"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000011,
+    "components": [
+      "10"
+    ],
+    "current_choice": 1,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "news",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "10",
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000011,
+    "components": [
+      "5"
+    ],
+    "current_choice": null,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "1",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "1",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "news",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "5",
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000011,
+    "components": [
+      "3"
+    ],
+    "current_choice": 1,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "news",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "3",
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "allow_assumed_rights": true,
+    "balances": null,
+    "can_replace": true,
+    "cash_to_utility": {},
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "clock": 1700000020,
+    "components": [
+      "10"
+    ],
+    "current_choice": 1,
+    "end": 1700000100,
+    "epsilon": "0",
+    "physical_rights": "UNVERIFIED",
+    "population_basis": "DECLARED_PROPOSAL_SCOPE_NOT_PREDICTED_TURNOUT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "profile": {
+      "KEEP:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "KEEP:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:1": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "REPLACE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:1": {
+        "beliefs": {
+          "favorable": "1",
+          "unfavorable": "0",
+          "zero": "0"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "VOTE:2": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      },
+      "WAIT": {
+        "beliefs": {
+          "favorable": "0",
+          "unfavorable": "0",
+          "zero": "1"
+        },
+        "cash": {},
+        "loss": "0",
+        "resource": "0"
+      }
+    },
+    "profile_tag": "news",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_rights": "GRANTED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "start": 1700000000,
+    "transfers_policy": "NONE_BASELINE",
+    "utility_unit": "individual_chi",
+    "valid_from": 1700000000,
+    "valid_until": 1700000100,
+    "values": {
+      "favorable": "3",
+      "unfavorable": "-3",
+      "zero": "0"
+    },
+    "vp": "10",
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  }
+]

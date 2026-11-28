@@ -1,0 +1,23 @@
+{
+  "Monte_Carlo": false,
+  "blockchain_transactions": false,
+  "byte_identical_outputs": 8,
+  "empirical_attack_probability_estimated": false,
+  "errors": 0,
+  "failures": 0,
+  "fixture_scenarios": 22,
+  "prior_files_unchanged": 1552,
+  "repeated_interleaved_scenarios_in_one_process": true,
+  "test_counts": {
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "qv": 32,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "total_tests": 337
+}

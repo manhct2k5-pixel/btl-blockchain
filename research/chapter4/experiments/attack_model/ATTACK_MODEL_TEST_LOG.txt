@@ -1,0 +1,57 @@
+test_after_close_blocked (test_attack_model.AttackModelTests.test_after_close_blocked) ... ok
+test_agrees_but_outcome_fails_and_still_paid (test_attack_model.AttackModelTests.test_agrees_but_outcome_fails_and_still_paid) ... ok
+test_already_target_can_be_paid_without_marginal_change (test_attack_model.AttackModelTests.test_already_target_can_be_paid_without_marginal_change) ... ok
+test_attacker_may_decline_eligible_opportunity (test_attack_model.AttackModelTests.test_attacker_may_decline_eligible_opportunity) ... ok
+test_cash_conservation_every_fixture (test_attack_model.AttackModelTests.test_cash_conservation_every_fixture) ... ok
+test_denominators_separate_decline_infeasible_missing (test_attack_model.AttackModelTests.test_denominators_separate_decline_infeasible_missing) ... ok
+test_every_mechanism_bribe_same_initial_resources (test_attack_model.AttackModelTests.test_every_mechanism_bribe_same_initial_resources) ... ok
+test_flash_returns_no_new_snapshot_vp (test_attack_model.AttackModelTests.test_flash_returns_no_new_snapshot_vp) ... ok
+test_future_bribe_cannot_finance_current_fee (test_attack_model.AttackModelTests.test_future_bribe_cannot_finance_current_fee) ... ok
+test_input_order_not_a_recipient_priority (test_attack_model.AttackModelTests.test_input_order_not_a_recipient_priority) ... ok
+test_insufficient_budget_not_in_success_denominator (test_attack_model.AttackModelTests.test_insufficient_budget_not_in_success_denominator) ... ok
+test_invalid_probabilities_and_negative_money (test_attack_model.AttackModelTests.test_invalid_probabilities_and_negative_money) ... ok
+test_mc_precision_plan_does_not_run_trials (test_attack_model.AttackModelTests.test_mc_precision_plan_does_not_run_trials) ... ok
+test_missing_budget_and_payoffs_not_implicit_zero (test_attack_model.AttackModelTests.test_missing_budget_and_payoffs_not_implicit_zero) ... ok
+test_missing_snapshot_rights_blocked (test_attack_model.AttackModelTests.test_missing_snapshot_rights_blocked) ... ok
+test_mobilization_uses_declared_positive_unused_rights (test_attack_model.AttackModelTests.test_mobilization_uses_declared_positive_unused_rights) ... ok
+test_mobilize_cannot_assume_every_nonvoter_has_vp (test_attack_model.AttackModelTests.test_mobilize_cannot_assume_every_nonvoter_has_vp) ... ok
+test_no_attack_independent_hand_tally_and_old_governance (test_attack_model.AttackModelTests.test_no_attack_independent_hand_tally_and_old_governance) ... ok
+test_no_final_outcome_or_peer_action_in_decision_views (test_attack_model.AttackModelTests.test_no_final_outcome_or_peer_action_in_decision_views) ... ok
+test_partial_refund_is_not_income_or_negative_expense (test_attack_model.AttackModelTests.test_partial_refund_is_not_income_or_negative_expense) ... ok
+test_previous_files_unchanged (test_attack_model.AttackModelTests.test_previous_files_unchanged) ... ok
+test_private_utility_not_derived_from_vp (test_attack_model.AttackModelTests.test_private_utility_not_derived_from_vp) ... ok
+test_recipient_strict_epsilon_boundary (test_attack_model.AttackModelTests.test_recipient_strict_epsilon_boundary) ... ok
+test_refusal_and_full_refund (test_attack_model.AttackModelTests.test_refusal_and_full_refund) ... ok
+test_replacement_permission_not_inferred (test_attack_model.AttackModelTests.test_replacement_permission_not_inferred) ... ok
+test_same_second_receipt_rejected (test_attack_model.AttackModelTests.test_same_second_receipt_rejected) ... ok
+test_seed_reproducibility_without_rng (test_attack_model.AttackModelTests.test_seed_reproducibility_without_rng) ... ok
+test_setup_fee_paid_even_failed_not_double_counted (test_attack_model.AttackModelTests.test_setup_fee_paid_even_failed_not_double_counted) ... ok
+test_shared_principal_overbooked_fee_batch_cancelled (test_attack_model.AttackModelTests.test_shared_principal_overbooked_fee_batch_cancelled) ... ok
+test_shared_recipient_principal_no_duplicate_budget (test_attack_model.AttackModelTests.test_shared_recipient_principal_no_duplicate_budget) ... ok
+test_split_after_snapshot_rejected (test_attack_model.AttackModelTests.test_split_after_snapshot_rejected) ... ok
+test_split_cannot_mint_vp (test_attack_model.AttackModelTests.test_split_cannot_mint_vp) ... ok
+test_split_source_conserved_and_shared_budget (test_attack_model.AttackModelTests.test_split_source_conserved_and_shared_budget) ... ok
+test_successful_choice_switch_preserves_source_and_count (test_attack_model.AttackModelTests.test_successful_choice_switch_preserves_source_and_count) ... ok
+test_timing_not_invented_from_final_outcome (test_attack_model.AttackModelTests.test_timing_not_invented_from_final_outcome) ... ok
+test_unknown_outcome_not_false (test_attack_model.AttackModelTests.test_unknown_outcome_not_false) ... ok
+test_unknown_rights_not_zero (test_attack_model.AttackModelTests.test_unknown_rights_not_zero) ... ok
+test_unverified_flash_or_held_loan_not_assigned_success_probability (test_attack_model.AttackModelTests.test_unverified_flash_or_held_loan_not_assigned_success_probability) ... ok
+test_ve_missing_assets_not_historical_vp_conversion (test_attack_model.AttackModelTests.test_ve_missing_assets_not_historical_vp_conversion) ... ok
+test_ve_no_future_lock_extension (test_attack_model.AttackModelTests.test_ve_no_future_lock_extension) ... ok
+test_worst_case_escrow_not_expected_cost_funding (test_attack_model.AttackModelTests.test_worst_case_escrow_not_expected_cost_funding) ... ok
+test_cap_no_redistribution (test_numeric_patch.NumericPatchTests.test_cap_no_redistribution) ... ok
+test_formula_no_change_fifty_oracles (test_numeric_patch.NumericPatchTests.test_formula_no_change_fifty_oracles) ... ok
+test_future_ballot_forbidden (test_numeric_patch.NumericPatchTests.test_future_ballot_forbidden) ... ok
+test_nonfinite_negative (test_numeric_patch.NumericPatchTests.test_nonfinite_negative) ... ok
+test_real_imports (test_numeric_patch.NumericPatchTests.test_real_imports) ... ok
+test_repeated_mechanisms_same_process (test_numeric_patch.NumericPatchTests.test_repeated_mechanisms_same_process) ... ok
+test_validation_before_cached_lookup_all_orders (test_numeric_patch.NumericPatchTests.test_validation_before_cached_lookup_all_orders) ... ok
+test_ve_future_lock_events_not_backdated (test_numeric_patch.NumericPatchTests.test_ve_future_lock_events_not_backdated) ... ok
+test_zero_one_decimal (test_numeric_patch.NumericPatchTests.test_zero_one_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 4.785s
+
+OK
+
+COUNT=50

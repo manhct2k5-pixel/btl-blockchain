@@ -1,0 +1,31 @@
+# 4.3. Chuẩn bị mô hình tấn công và thiết kế thực nghiệm
+
+Mục này chuyển các mô hình động cơ, ngân sách và cơ chế biểu quyết thành một hệ thống có thể kiểm chứng trước thực nghiệm Monte Carlo. Mục tiêu chính là xác định khi nào một hành động thao túng làm outcome tính toán khác nhánh không có hành động, trong cùng cơ chế và cùng điều kiện ban đầu. Kết quả không được đồng nhất với thay đổi quyết định quản trị chính thức hoặc thực thi tại Decentraland. Các tác tử tấn công đều là vai trò tổng hợp được khai báo, không được suy từ việc một địa chỉ có nhiều VP hoặc chọn một phương án.
+
+Thiết kế sử dụng cặp nhánh có và không tấn công. Hai nhánh giữ cùng principal, tài sản, ngân sách, sở thích, quyền snapshot, kế hoạch biểu quyết nền, lịch thông tin và cơ chế. Target được ấn định trước khi tác tử ra quyết định. Bộ đánh giá chỉ đối chiếu kết quả sau khi hành động và phản ứng đã hoàn tất; các outcome cuối không xuất hiện trong thông tin đầu vào quyết định. Nhánh không tấn công là một kế hoạch nền có khai báo, chưa được chứng minh là cân bằng hành vi.
+
+Bốn họ hành động được triển khai. SWITCH cho phép tác tử đổi lựa chọn tại ví mình điều khiển khi có quyền snapshot, quyền thay phiếu và còn thời gian. BRIBE_E đưa đề nghị công khai có tiền bảo chứng và để người nhận tự chọn theo utility. MOBILIZE chỉ dùng các quyền chưa bỏ phiếu đã được khai báo hợp lệ trong quần thể tổng hợp, không coi mọi địa chỉ chưa vote là có VP chưa sử dụng. SPLIT phân chia cùng nguồn VP của một principal qua nhiều ví trước snapshot, dùng chung ngân sách và bảo toàn tổng nguồn. Phiên bản hiện hỗ trợ SPLIT cho Token-Weighted, QV và Capping; chưa triển khai tái phân bổ tài sản khóa VE.
+
+Flash loan thuần túy tạo số dư tạm đã trả và không đổi state scoring ở snapshot bị chặn trong mô hình, kế thừa kết luận có điều kiện của Chương 3. Các đường scoring chưa xác minh không được tự gán xác suất thành công. Khoản vay giữ tài sản qua snapshot là một kênh khác, cần có nguồn vay hữu hạn, collateral, lãi/phí, thời điểm nhận và lịch trả. Do các thành phần đó chưa được triển khai, kênh này giữ trạng thái chưa sẵn sàng.
+
+Quyết định dựa trên chênh lệch utility kỳ vọng:
+
+$$
+\Delta U_i(a;a_0)=\bar U_i(a)-\bar U_i(a_0).
+$$
+
+Utility tách giá trị quản trị, lợi ích đạt mục tiêu riêng, chuyển giao, chi phí nguồn lực và tổn thất. Người nhận có sở thích riêng; không dùng cùng lợi ích thành công cho mọi người hoặc suy payoff từ VP/grant. Tác tử chọn hành động khi ΔU vượt epsilon và hành động qua kiểm khả thi. Niềm tin theo từng phương án được khai báo trước, không lấy từ outcome mô phỏng. Attacker có thể dự báo sai phản ứng hoặc kết quả. Đây là chính sách ABM một lượt, chưa là nghiệm Nash hoặc SPNE.
+
+Trong BRIBE_E, attacker phải bảo chứng toàn bộ nghĩa vụ có thể phát sinh, không chỉ số tiền kỳ vọng. Người nhận có quyền từ chối. Sau hạn biểu quyết, bộ kiểm chứng giả định xác nhận việc đăng ký thực hiện và phiếu cuối đúng lựa chọn mục tiêu rồi trả tiền, kể cả khi outcome thất bại. Người vốn đã có lựa chọn mục tiêu có thể được trả khi đăng ký giữ lựa chọn, nhưng không được ghi là tác động biên. Tiền chưa đủ điều kiện được hoàn lại. Giả định opt-in và bảo chứng lý tưởng là phần mở rộng ABM của cơ chế E, không chứng minh có một hợp đồng tương ứng đang hoạt động.
+
+Sổ nguồn lực được quản lý theo principal để các ví cùng chủ thể tổng hợp không được nhân ngân sách. Tiền liquid, escrow, paid, received, phí ngoài và refund được kiểm bằng đẳng thức bảo toàn. Người nhận không dùng tiền thưởng tương lai để trả phí hiện tại. Khi nhiều context cùng principal đồng thời đề nghị chi quá số dư, tất cả các hành động chi đó bị hủy theo quy tắc công bố, không ưu tiên thứ tự dòng dữ liệu. Người ngoài tập phản ứng giữ hành vi nền theo rho tường minh; chưa mô hình hóa phản ứng chiến lược bổ sung của toàn DAO.
+
+Mô hình tiếp tục sử dụng chính sách đa số chung của 4.2.3 cho các trường hợp tương thích. Yes phải vượt No; hòa, không phiếu hoặc tổng zero bị từ chối và không có quorum tuyệt đối. Đơn vị VP, điểm căn và điểm VE được giữ riêng. Mỗi nhánh có tối đa một ballot cuối của mỗi ví, nên chuyển phiếu loại đóng góp cũ rồi tính đóng góp mới, không cộng chồng lên tally. VE đọc sổ MANA và trạng thái khóa tại snapshot, không suy token khóa từ Total VP lịch sử hoặc gia hạn tương lai.
+
+Trước khi kích hoạt model, nghiên cứu bổ sung bản vá QV_NUMERIC_TYPED_CACHE_V2 cho đường tính mới. Kiểu Decimal hữu hạn không âm được kiểm trước khi tra cache, tránh việc một float bằng Decimal được nhận lại kết quả đã lưu. Công thức QV không đổi; module và kết quả 4.2 cũ không bị sửa. Kiểm lặp và xen kẽ nhiều scenario trong một tiến trình xác nhận đường mới không phụ thuộc thứ tự cache.
+
+Hệ thống đo lường lưu số lượt khả thi, không khả thi, chưa sẵn sàng, tự chọn không làm, có thực hiện, thành công, thất bại và outcome chưa xác định trước khi tính tỷ phần. Thành công yêu cầu nhánh tấn công đạt target và khác nhánh nền. Đổi choice nhưng outcome không đổi vẫn là thất bại; trả tiền không chứng minh thành công. Chi phí tiền, vốn bị khóa và chi phí utility được báo riêng. Thời gian hành động và thời điểm đánh giá được lấy từ lịch khai báo, không suy độ trễ giao dịch hoặc thời điểm đạt mục tiêu từ outcome cuối. Gini/HHI theo ví và theo principal tổng hợp có quần thể rõ, không đồng nhất địa chỉ với người.
+
+Đã kiểm 22 cấu hình nhỏ cố định và 337 bài kiểm phần mềm, gồm 50 bài mới cùng 287 bài hồi quy. Các phép kiểm bao gồm thiếu vốn, từ chối, trả tiền dù thất bại, hoàn bảo chứng, quyền/deadline sai, principal nhiều ví, chia nguồn cố định, flash loan không tạo VP và loại dữ liệu VE tương lai. Hai lần xuất cho tám tệp kết quả giống byte; mọi 1.552 tệp cũ giữ nguyên checksum. Đây là xác nhận phần mềm và đại số, chưa là thí nghiệm đo hiệu quả phòng thủ.
+
+Kế hoạch Monte Carlo đề xuất lấy các world hoàn chỉnh làm đơn vị độc lập và ghép cặp các cơ chế bằng cùng nguồn lực cùng các nguồn ngẫu nhiên tương ứng. Phân phối utility, ngân sách, kiểm soát ví, eligible nonvoters và beliefs chưa có căn cứ nên được giữ chưa xác định. Dự kiến kiểm độ chính xác bằng số lượt độc lập được chốt trước, báo khoảng tin cậy phù hợp và xử lý outcome chưa rõ bằng số đếm/cận. Chưa chạy quy mô lớn, chưa thực hiện độ nhạy và chưa phát biểu xác suất thao túng thực tế hoặc cơ chế phòng thủ tốt nhất.

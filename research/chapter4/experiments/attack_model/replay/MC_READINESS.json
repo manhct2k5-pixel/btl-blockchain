@@ -1,0 +1,20 @@
+{
+  "distributions": null,
+  "empirically_fitted": false,
+  "large_scale_execution_enabled": false,
+  "proposed_fixed_n_precision": {
+    "absolute_half_width": "0.02",
+    "confidence": "0.95",
+    "conservative_independent_bernoulli_n": 4612
+  },
+  "status": "NOT_READY_FOR_CALIBRATED_MONTE_CARLO",
+  "unresolved": [
+    "unobserved_payoff_and_belief_distributions",
+    "common_controller_structure",
+    "eligible_nonvoter_rights",
+    "asset_acquisition_and_loan_constraints",
+    "mechanism_dependent_response_beliefs",
+    "escrow_verifier_feasibility",
+    "lock_choice_and_opportunity_cost_calibration"
+  ]
+}

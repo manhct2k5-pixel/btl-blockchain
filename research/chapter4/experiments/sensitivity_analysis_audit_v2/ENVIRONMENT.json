@@ -1,0 +1,12 @@
+{
+  "model_execution_offline": true,
+  "packages": {
+    "matplotlib": "3.11.2",
+    "numpy": "1.26.3",
+    "pandas": "3.0.6",
+    "pytest": "9.1.1"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "working_directory": "D:\\BTL_Blockchain"
+}

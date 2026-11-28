@@ -1,0 +1,32 @@
+test_abstain_does_not_become_affirmative (test_margins.MarginTests.test_abstain_does_not_become_affirmative) ... ok
+test_addition_does_not_claim_nonvoter_supply (test_margins.MarginTests.test_addition_does_not_claim_nonvoter_supply) ... ok
+test_bad_choices_and_targets_raise (test_margins.MarginTests.test_bad_choices_and_targets_raise) ... ok
+test_decimal_margin_is_not_rounded_to_one_vp (test_margins.MarginTests.test_decimal_margin_is_not_rounded_to_one_vp) ... ok
+test_duplicate_label_first_index_projection (test_margins.MarginTests.test_duplicate_label_first_index_projection) ... ok
+test_exact_threshold_rejection_can_have_infimum_zero (test_margins.MarginTests.test_exact_threshold_rejection_can_have_infimum_zero) ... ok
+test_exhaustive_cell_membership_matches_direct_govern (test_margins.MarginTests.test_exhaustive_cell_membership_matches_direct_govern) ... ok
+test_invalid_tie_version_changes_closed_endpoint (test_margins.MarginTests.test_invalid_tie_version_changes_closed_endpoint) ... ok
+test_large_gap (test_margins.MarginTests.test_large_gap) ... ok
+test_minimum_prefers_closed_direction_at_same_infimum (test_margins.MarginTests.test_minimum_prefers_closed_direction_at_same_infimum) ... ok
+test_no_rule_and_missing_threshold_are_unknown_not_zero (test_margins.MarginTests.test_no_rule_and_missing_threshold_are_unknown_not_zero) ... ok
+test_nonbinary_finished_has_bounded_rejection_interval (test_margins.MarginTests.test_nonbinary_finished_has_bounded_rejection_interval) ... ok
+test_not_enough_transfer_capacity (test_margins.MarginTests.test_not_enough_transfer_capacity) ... ok
+test_official_status_and_delegated_components_are_not_solver_inputs (test_margins.MarginTests.test_official_status_and_delegated_components_are_not_solver_inputs) ... ok
+test_reject_to_accept_strict_tie_boundary (test_margins.MarginTests.test_reject_to_accept_strict_tie_boundary) ... ok
+test_threshold_can_bind_more_than_majority (test_margins.MarginTests.test_threshold_can_bind_more_than_majority) ... ok
+test_transfer_halves_majority_but_addition_does_not (test_margins.MarginTests.test_transfer_halves_majority_but_addition_does_not) ... ok
+test_zero_tally_has_zero_unattained_infimum (test_margins.MarginTests.test_zero_tally_has_zero_unattained_infimum) ... ok
+test_bounded_interval_can_have_no_wallet_subset (test_margins.WalletTests.test_bounded_interval_can_have_no_wallet_subset) ... ok
+test_bounded_search_does_not_mislabel_greedy_as_optimal (test_margins.WalletTests.test_bounded_search_does_not_mislabel_greedy_as_optimal) ... ok
+test_decimal_wallet_lattice_is_derived_not_one_vp (test_margins.WalletTests.test_decimal_wallet_lattice_is_derived_not_one_vp) ... ok
+test_exhaustive_wallet_subsets_match_both_algorithms (test_margins.WalletTests.test_exhaustive_wallet_subsets_match_both_algorithms) ... ok
+test_indivisible_wallet_overshoots_continuous_bound (test_margins.WalletTests.test_indivisible_wallet_overshoots_continuous_bound) ... ok
+test_multiple_target_intervals (test_margins.WalletTests.test_multiple_target_intervals) ... ok
+test_negative_weight_refused (test_margins.WalletTests.test_negative_weight_refused) ... ok
+test_search_exhaustion_can_prove_infeasible (test_margins.WalletTests.test_search_exhaustion_can_prove_infeasible) ... ok
+test_zero_wallets_and_unavailable_ranges (test_margins.WalletTests.test_zero_wallets_and_unavailable_ranges) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.912s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "actual_chain_transactions": false,
+  "empirical_attack_probability_claimed": false,
+  "fixture_scenarios": 22,
+  "mc_status": "NOT_READY_FOR_CALIBRATED_MONTE_CARLO",
+  "parent_contracts_unchanged": true,
+  "prior_files_unchanged": 1552,
+  "repeated_single_process_verified": true,
+  "required_documentation_complete": true,
+  "result_files_byte_reproducible": 8,
+  "source_hashes_current": true,
+  "total_tests": 337,
+  "valid_markdown_links": true
+}

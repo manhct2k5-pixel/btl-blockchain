@@ -1,0 +1,171 @@
+{
+  "proposals": 2852,
+  "votes": 177729,
+  "level_A": 2850,
+  "level_B": 1667,
+  "B_votes": 101268,
+  "B_matches": 1276,
+  "B_mismatches": 391,
+  "B_development_proposals": 487,
+  "B_development_votes": 15216,
+  "B_binding": 1023,
+  "binding_matches": 1016,
+  "C": 1006,
+  "B_default_gap": 84,
+  "binding_default_gap": 49,
+  "binding_budget_gap": 10,
+  "scenario_status": {
+    "TRANSFER_CONTINUOUS": {
+      "EXACT_MINIMUM": 307,
+      "INFIMUM_ONLY": 301,
+      "INFEASIBLE_IN_DEFINED_RELAXATION": 415
+    },
+    "ADD_ELIGIBLE_UNUSED": {
+      "EXACT_MINIMUM": 850,
+      "INFIMUM_ONLY": 167,
+      "INFEASIBLE_IN_DEFINED_RELAXATION": 6
+    },
+    "WHOLE_WALLETS_ONE_SOURCE": {
+      "FEASIBLE_UPPER_BOUND": 273,
+      "EXACT_MINIMUM": 335,
+      "INFEASIBLE_IN_DEFINED_WALLET_MODEL": 415
+    }
+  },
+  "primary_votes": 63662,
+  "single_wallet_proposals": 377,
+  "total_floor_obstructions": 410,
+  "floor_obstruction_s2_finite": 410,
+  "other_s1_obstructions": 5,
+  "numeric_union": 1018,
+  "zero_total": 1,
+  "phases": {
+    "development": {
+      "n": 257,
+      "s1_finite": 129
+    },
+    "final_historical": {
+      "n": 114,
+      "s1_finite": 93
+    },
+    "validation": {
+      "n": 652,
+      "s1_finite": 386
+    }
+  },
+  "normalized_medians": [
+    {
+      "scenario": "TRANSFER_CONTINUOUS",
+      "status": "EXACT_MINIMUM",
+      "n": "307",
+      "s1_over_total_median": "0.4999144412569144189212945924375019830262",
+      "s1_over_total_n": "307"
+    },
+    {
+      "scenario": "TRANSFER_CONTINUOUS",
+      "status": "INFIMUM_ONLY",
+      "n": "301",
+      "s1_over_total_median": "0.3027838527912581562240919135616452185286",
+      "s1_over_total_n": "301"
+    },
+    {
+      "scenario": "ADD_ELIGIBLE_UNUSED",
+      "status": "EXACT_MINIMUM",
+      "n": "850",
+      "s2_over_total_median": "1",
+      "s2_over_total_n": "849"
+    },
+    {
+      "scenario": "ADD_ELIGIBLE_UNUSED",
+      "status": "INFIMUM_ONLY",
+      "n": "167",
+      "s2_over_total_median": "0.9369383097453922437025759729617196808837",
+      "s2_over_total_n": "167"
+    },
+    {
+      "scenario": "WHOLE_WALLETS_ONE_SOURCE",
+      "status": "EXACT_MINIMUM",
+      "n": "335",
+      "s3_over_total_median": "0.5626395603750470761766014890234076518740",
+      "s3_over_total_n": "335"
+    },
+    {
+      "scenario": "WHOLE_WALLETS_ONE_SOURCE",
+      "status": "FEASIBLE_UPPER_BOUND",
+      "n": "273",
+      "s3_over_total_median": "0.3773844258955217587849652242984072987173",
+      "s3_over_total_n": "273"
+    }
+  ],
+  "hhi_associations": [
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "TRANSFER_CONTINUOUS",
+      "status": "EXACT_MINIMUM",
+      "feature": "hhi",
+      "n": "307",
+      "spearman_rho": "0.25390664672",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    },
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "TRANSFER_CONTINUOUS",
+      "status": "INFIMUM_ONLY",
+      "feature": "hhi",
+      "n": "301",
+      "spearman_rho": "0.118462780715",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    },
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "ADD_ELIGIBLE_UNUSED",
+      "status": "EXACT_MINIMUM",
+      "feature": "hhi",
+      "n": "849",
+      "spearman_rho": "0.325419451163",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    },
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "ADD_ELIGIBLE_UNUSED",
+      "status": "INFIMUM_ONLY",
+      "feature": "hhi",
+      "n": "167",
+      "spearman_rho": "0.341253563448",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    },
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "WHOLE_WALLETS_ONE_SOURCE",
+      "status": "EXACT_MINIMUM",
+      "feature": "hhi",
+      "n": "335",
+      "spearman_rho": "0.740561077475",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    },
+    {
+      "group": "ALL",
+      "value": "ALL",
+      "scenario": "WHOLE_WALLETS_ONE_SOURCE",
+      "status": "FEASIBLE_UPPER_BOUND",
+      "feature": "hhi",
+      "n": "273",
+      "spearman_rho": "-0.0393733574283",
+      "inference": "DESCRIPTIVE_ONLY_NO_P_VALUE",
+      "undefined_reason": ""
+    }
+  ],
+  "unique_B_wallets": 6004,
+  "C_votes": 60804,
+  "C_wallets": 5921,
+  "pending_votes": 18
+}

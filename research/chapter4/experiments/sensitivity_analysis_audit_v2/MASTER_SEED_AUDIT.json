@@ -1,0 +1,12 @@
+{
+  "actually_passed_master_seed": 4302027,
+  "matching_worlds": 1200,
+  "mismatches": [],
+  "no_new_independent_sensitivity_worlds": true,
+  "printed_sensitivity_master_seed": 4302028,
+  "reason": "run_sensitivity loads main contract and changes sizes, never c[master_seed]",
+  "regenerated_worlds": 1200,
+  "registered_seed_was_assigned_to_generator": false,
+  "registered_sensitivity_master_seed": 4302028,
+  "source_main_contract_sha256": "41332b85f80003b86e2e674eaaec33ffd66a2f42b22264d01a8ef52586d3fdee"
+}

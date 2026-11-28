@@ -1,0 +1,65 @@
+{
+  "schema": "SENSITIVITY_EXPERIMENT_CONTRACT_V1",
+  "section": "4.4",
+  "title": "Phân tích độ nhạy của mô hình ABM quản trị DAO",
+  "master_seed": 4302028,
+  "level": "A_SYNTHETIC_ASSUMPTION",
+  "generator_version": "SENSITIVITY_GENERATOR_V1",
+  "model_version": "ATTACK_MODEL_MAIN_V2",
+  "calibrated": false,
+  "actual_blockchain_transactions": false,
+  "statistical_scope": "SENSITIVITY_LEVEL_A",
+  "paired_unit": "world_id",
+  "target_outcome": "ACCEPTED",
+  "target_choice": 1,
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 4302029,
+  "type_a_reweighting": {
+    "source_dataset": "chapter4/experiments/monte_carlo_main/MC_MAIN_RESULTS.csv",
+    "total_main_eligible": 709,
+    "split_eligible": 257,
+    "other_eligible": 452,
+    "benchmark_grid": [0.0, 0.1, 0.2, 0.25, 0.3624823695345557, 0.5, 0.75, 1.0],
+    "continuous_grid_points": 101
+  },
+  "type_b_resimulation": {
+    "information_conditions": [
+      {
+        "id": "INFORMED_PROPOSER",
+        "description": "Tác tử là người đề xuất hoặc có thông tin nội bộ trước snapshot, phân bổ ví đón đầu đề xuất",
+        "allowed_advance_knowledge": true,
+        "split_feasible": true
+      },
+      {
+        "id": "UNINFORMED_VOTER",
+        "description": "Tác tử là cử tri thông thường, không biết trước đề xuất tương lai, không thể tối ưu hóa chia ví có mục tiêu trước snapshot",
+        "allowed_advance_knowledge": false,
+        "split_feasible": false
+      },
+      {
+        "id": "BLOCKED",
+        "description": "Hệ thống quản trị áp dụng xác thực danh tính hoặc chốt snapshot tức thời, ngăn chặn hoàn toàn việc chia ví trước snapshot",
+        "allowed_advance_knowledge": false,
+        "split_feasible": false
+      }
+    ],
+    "alias_wallet_counts": [1, 2, 4, 8],
+    "capping_thresholds_vp": [25000, 50000, 100000, 200000],
+    "attack_budget_factors": [0.5, 1.0, 1.5, 2.0],
+    "interaction_matrix": {
+      "factors": ["alias_wallet_count", "capping_threshold_vp"],
+      "alias_counts": [1, 2, 4, 8],
+      "capping_thresholds": [25000, 50000, 100000, 200000]
+    },
+    "vote_escrow_factors": {
+      "lock_remaining_fractions": [0.25, 0.5, 1.0],
+      "lock_amount_fractions": [0.5, 1.0]
+    }
+  },
+  "constraints": {
+    "prevent_data_overwriting": true,
+    "preserve_vp_conservation": true,
+    "preserve_token_cost_separation": true,
+    "offline_enforced": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cache_typed": true,
+  "fifty_numeric_oracles": true,
+  "formula_unchanged": true,
+  "historical_outputs_recomputed": false,
+  "original_files_unchanged": 1552,
+  "patch": "QV_NUMERIC_TYPED_CACHE_V2",
+  "prospective_entry_point": "WalletSqrtNumericV2",
+  "single_process_repeated_scenarios": true,
+  "validation_before_cache": true
+}

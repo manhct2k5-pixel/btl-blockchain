@@ -1,0 +1,79 @@
+{
+  "interpretation": "Positive means greater simulated policy success risk than TW; intervals are pointwise, not simultaneous or a root CI.",
+  "rows": 204,
+  "selected": [
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.01327433628318584,
+      "mechanism_minus_tw": "QV",
+      "p": 0.0,
+      "point": -0.0022123893805309734,
+      "upper95": 0.00663716814159292
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.010062182023742226,
+      "mechanism_minus_tw": "QV",
+      "p": 0.029055963821368005,
+      "point": 4.336808689942018e-19,
+      "upper95": 0.009270774448841154
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.004164801487552081,
+      "mechanism_minus_tw": "QV",
+      "p": 0.1,
+      "point": 0.005401845666471541,
+      "upper95": 0.014877242519196998
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": 0.042801556420233464,
+      "mechanism_minus_tw": "QV",
+      "p": 1.0,
+      "point": 0.07392996108949416,
+      "upper95": 0.10894941634241245
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.01327433628318584,
+      "mechanism_minus_tw": "CAP",
+      "p": 0.0,
+      "point": 0.0,
+      "upper95": 0.01327433628318584
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.01017806670435274,
+      "mechanism_minus_tw": "CAP",
+      "p": 0.029055963821368005,
+      "point": 0.002148106274731487,
+      "upper95": 0.014584511023176936
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": -0.004164801487552081,
+      "mechanism_minus_tw": "CAP",
+      "p": 0.1,
+      "point": 0.007392996108949417,
+      "upper95": 0.01929427361316759
+    },
+    {
+      "interval_type": "POINTWISE_PERCENTILE_NOT_SIMULTANEOUS",
+      "iterations": 10000,
+      "lower95": 0.042801556420233464,
+      "mechanism_minus_tw": "CAP",
+      "p": 1.0,
+      "point": 0.07392996108949416,
+      "upper95": 0.10894941634241245
+    }
+  ],
+  "sources_unchanged": 1759
+}

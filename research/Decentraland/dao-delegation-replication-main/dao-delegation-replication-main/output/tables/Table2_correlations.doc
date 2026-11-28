@@ -1,0 +1,194 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\b\qc\line Pairwise correlations }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx2200
+\fs20\pard\intbl\ql {{Variables}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx3298
+\fs20\pard\intbl\qr {{(1)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx4396
+\fs20\pard\intbl\qr {{(2)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx5372
+\fs20\pard\intbl\qr {{(3)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx6348
+\fs20\pard\intbl\qr {{(4)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx7446
+\fs20\pard\intbl\qr {{(5)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx8544
+\fs20\pard\intbl\qr {{(6)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx9642
+\fs20\pard\intbl\qr {{(7)}}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw15\brdrs\cellx10496
+\fs20\pard\intbl\qr {{(8)}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(1) sameasleading}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(2) logdelegatedvp}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{-0.024***}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(3) logpersonalvp}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{-0.023***}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{0.261***}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(4) relativetime_h~r}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{-0.007}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{-0.019***}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{0.051***}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(5) logvoterhistory}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{-0.002}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{0.434***}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{0.173***}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{0.042***}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(6) thresholdmet}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{0.074***}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{0.001}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{-0.003}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{0.247***}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{0.039***}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{\i}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(7) logmanavalue}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{0.051***}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{-0.164***}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{0.036***}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{-0.003}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{-0.279***}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{-0.157***}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{1.000}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{\i}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx2200
+\fs20\pard\intbl\ql {{(8) logabsdiff}}\cell
+\cellx3298
+\fs20\pard\intbl\qr {{0.114***}}\cell
+\cellx4396
+\fs20\pard\intbl\qr {{0.059***}}\cell
+\cellx5372
+\fs20\pard\intbl\qr {{0.009}}\cell
+\cellx6348
+\fs20\pard\intbl\qr {{0.370***}}\cell
+\cellx7446
+\fs20\pard\intbl\qr {{0.144***}}\cell
+\cellx8544
+\fs20\pard\intbl\qr {{0.282***}}\cell
+\cellx9642
+\fs20\pard\intbl\qr {{-0.293***}}\cell
+\cellx10496
+\fs20\pard\intbl\qr {{1.000}}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw15\brdrs\cellx10496
+\fs20\pard\intbl\ql {\i *** p<0.01, ** p<0.05, * p<0.1}\cell
+\row}
+
+
+\writepositionforappend
+}}

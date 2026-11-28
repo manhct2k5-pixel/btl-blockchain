@@ -1,0 +1,26 @@
+{
+  "controller": "ASSUMED_SYNTHETIC_NOT_IDENTIFIED",
+  "label": "SYNTHETIC_FIXED_VP_PROPERTY_TEST",
+  "one_wallet_vp": [
+    100
+  ],
+  "opposition_score": 12,
+  "opposition_vp": [
+    144
+  ],
+  "outcome_after": "ACCEPTED",
+  "outcome_before": "REJECTED",
+  "physical_redistribution_feasibility": "NOT_ASSERTED",
+  "split_wallet_vp": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "subject_score_after": 20,
+  "subject_score_before": 10,
+  "subject_vp_after": 100,
+  "subject_vp_before": 100,
+  "total_source_after": 244,
+  "total_source_before": 244
+}

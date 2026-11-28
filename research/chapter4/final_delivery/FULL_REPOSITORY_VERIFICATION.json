@@ -1,0 +1,43 @@
+{
+  "base_prefix": "C:\\Users\\OS\\AppData\\Local\\Programs\\Python\\Python312",
+  "errors": 0,
+  "executable": "C:\\Users\\OS\\AppData\\Local\\Temp\\dao-ch4-clean-2p0fwxf5.1xs\\Scripts\\python.exe",
+  "failures": 0,
+  "include_system_site_packages": false,
+  "isolated_venv": true,
+  "packages": {
+    "numpy": "1.26.3",
+    "pandas": "3.0.6",
+    "plotly": "7.1.0",
+    "pytest": "9.1.1",
+    "streamlit": "1.64.0"
+  },
+  "pip_check_passed": true,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "prefix": "C:\\Users\\OS\\AppData\\Local\\Temp\\dao-ch4-clean-2p0fwxf5.1xs",
+  "prior_files_unchanged": 1967,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "requirements_lock_sha256": "5266db9de6976b599808a821f1092fc1371e2bac2d51ce6eb7312e1734e8daf0",
+  "scope_counts": {
+    "app": 62,
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "sensitivity_audit_v2": 43,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "scopes": 15,
+  "skips": 0,
+  "total_passed": 505,
+  "working_directory": "D:\\BTL_Blockchain",
+  "zero_collection": false
+}

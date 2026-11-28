@@ -1,0 +1,29 @@
+{
+  "csv_outputs_byte_identical": 11,
+  "sha256": {
+    "abm_inputs/agent_proposal_votes.csv": "2ab7e349bea830ea98659a810c681700483fa16cfae544370ea2e69bca9da318",
+    "abm_inputs/agents.csv": "983623a1e6e624595bbe0eefa57fa8ee93283487fdc56051a50cab874c04f950",
+    "abm_inputs/empirical_parameters.csv": "7a2cfc822654218a366a3e471029531293a1f1f758fb038b94aea0b260ac3a31",
+    "abm_inputs/proposal_features_after_close.csv": "0660f9745d649d856ae57f2c1979b079e67db6c0f49ec509f47fa376f34f3cdc",
+    "abm_inputs/proposals.csv": "de69ff28b3edf180200cfe4becb2113161d7ae3d33cec4f284711688147f8905",
+    "abm_inputs/vp_components.csv": "ec36b329dc5ee04c90dbdfcf9af4c4c2bfbf0bb16a3d77b5d4f1b162f8aa3639",
+    "BASELINE_CHOICE_VALIDATION.csv": "e415269a841293f238ef5f668edc242cd82e1f51d1373f12bf978f10c695c678",
+    "BASELINE_MISMATCHES.csv": "3f41f1e68780ae96f4ab6984ef4b0f4b2be13d7a0248e85268fa7e08a1feca84",
+    "BASELINE_VALIDATION.csv": "0a4974383a708c1f8fed6da329ec3104b82028659193c31dd90f1f2eba6ddaa0",
+    "GOVERNANCE_CONFUSION.csv": "0ddd61104778de4ac906baaabd09938de59de87514a3f8b1a55de5f11150acb7",
+    "METRICS_BY_GROUP.csv": "e220fa04d090f822cb7673795bc02cdcad00a48f307c3cd1720ba47f126d5ec2"
+  },
+  "python_network_sockets_disabled": true,
+  "input_preservation": {
+    "protected_files_verified_unchanged": 1028,
+    "all_unchanged": true
+  },
+  "unit_tests": {
+    "unit_tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_parity": 1667,
+  "synthetic_source_parity": 380
+}

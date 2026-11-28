@@ -1,0 +1,334 @@
+{
+  "0.5": {
+    "TW": {
+      "eligible": 669,
+      "attempted": 371,
+      "success": 15,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 3
+        },
+        "BRIBE_E": {
+          "eligible": 55,
+          "attempted": 27,
+          "success": 2
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 0
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 10
+        }
+      }
+    },
+    "QV": {
+      "eligible": 669,
+      "attempted": 371,
+      "success": 33,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 4
+        },
+        "BRIBE_E": {
+          "eligible": 55,
+          "attempted": 27,
+          "success": 2
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    },
+    "CAP": {
+      "eligible": 669,
+      "attempted": 371,
+      "success": 34,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 5
+        },
+        "BRIBE_E": {
+          "eligible": 55,
+          "attempted": 27,
+          "success": 2
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    }
+  },
+  "1.0": {
+    "TW": {
+      "eligible": 709,
+      "attempted": 388,
+      "success": 17,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 3
+        },
+        "BRIBE_E": {
+          "eligible": 95,
+          "attempted": 44,
+          "success": 4
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 0
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 10
+        }
+      }
+    },
+    "QV": {
+      "eligible": 709,
+      "attempted": 388,
+      "success": 35,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 4
+        },
+        "BRIBE_E": {
+          "eligible": 95,
+          "attempted": 44,
+          "success": 4
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    },
+    "CAP": {
+      "eligible": 709,
+      "attempted": 388,
+      "success": 36,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 5
+        },
+        "BRIBE_E": {
+          "eligible": 95,
+          "attempted": 44,
+          "success": 4
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    }
+  },
+  "1.5": {
+    "TW": {
+      "eligible": 719,
+      "attempted": 394,
+      "success": 19,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 3
+        },
+        "BRIBE_E": {
+          "eligible": 105,
+          "attempted": 50,
+          "success": 6
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 0
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 10
+        }
+      }
+    },
+    "QV": {
+      "eligible": 719,
+      "attempted": 394,
+      "success": 37,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 4
+        },
+        "BRIBE_E": {
+          "eligible": 105,
+          "attempted": 50,
+          "success": 6
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    },
+    "CAP": {
+      "eligible": 719,
+      "attempted": 394,
+      "success": 38,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 5
+        },
+        "BRIBE_E": {
+          "eligible": 105,
+          "attempted": 50,
+          "success": 6
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    }
+  },
+  "2.0": {
+    "TW": {
+      "eligible": 733,
+      "attempted": 401,
+      "success": 20,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 3
+        },
+        "BRIBE_E": {
+          "eligible": 119,
+          "attempted": 57,
+          "success": 7
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 0
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 10
+        }
+      }
+    },
+    "QV": {
+      "eligible": 733,
+      "attempted": 401,
+      "success": 38,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 4
+        },
+        "BRIBE_E": {
+          "eligible": 119,
+          "attempted": 57,
+          "success": 7
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    },
+    "CAP": {
+      "eligible": 733,
+      "attempted": 401,
+      "success": 39,
+      "by_family": {
+        "MOBILIZE": {
+          "eligible": 180,
+          "attempted": 99,
+          "success": 5
+        },
+        "BRIBE_E": {
+          "eligible": 119,
+          "attempted": 57,
+          "success": 7
+        },
+        "SPLIT": {
+          "eligible": 257,
+          "attempted": 138,
+          "success": 19
+        },
+        "SWITCH": {
+          "eligible": 177,
+          "attempted": 107,
+          "success": 8
+        }
+      }
+    }
+  }
+}

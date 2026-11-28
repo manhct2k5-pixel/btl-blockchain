@@ -1,0 +1,536 @@
+{
+  "amount_sensitivity_in_original_code": false,
+  "formula": "end=create+fraction*Tmax; actual_remaining=fraction*Tmax-(snapshot-create)",
+  "original_43": {
+    "attempted": 61,
+    "eligible": 128,
+    "policy_success": 6
+  },
+  "original_44_duration_only": {
+    "0.25": {
+      "attempted": 61,
+      "changed_attack": 16,
+      "changed_no_attack": 15,
+      "changed_worlds": [
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0001"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "SWITCH",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0007"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": true,
+          "world_id": "VE_0022"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0078"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0083"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0085"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0096"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0104"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0105"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0110"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0139"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0154"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0161"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0176"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0187"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0188"
+        }
+      ],
+      "decision_changed": 0,
+      "eligible": 128,
+      "gained_success": 1,
+      "lost_success": 0,
+      "policy_success": 7,
+      "responses_changed": 0,
+      "worlds": 200
+    },
+    "0.5": {
+      "attempted": 61,
+      "changed_attack": 16,
+      "changed_no_attack": 15,
+      "changed_worlds": [
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0001"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "SWITCH",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0007"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": true,
+          "world_id": "VE_0022"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0078"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0083"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0085"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0096"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0104"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0105"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0110"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0139"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0154"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0161"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0176"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0187"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0188"
+        }
+      ],
+      "decision_changed": 0,
+      "eligible": 128,
+      "gained_success": 1,
+      "lost_success": 0,
+      "policy_success": 7,
+      "responses_changed": 0,
+      "worlds": 200
+    },
+    "1.0": {
+      "attempted": 61,
+      "changed_attack": 16,
+      "changed_no_attack": 15,
+      "changed_worlds": [
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0001"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "SWITCH",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0007"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": true,
+          "world_id": "VE_0022"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0078"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0083"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0085"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0096"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0104"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0105"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0110"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "MOBILIZE",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0139"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0154"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "SWITCH",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0161"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": null,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": null,
+          "world_id": "VE_0176"
+        },
+        {
+          "baseline_attack": "ACCEPTED",
+          "baseline_no_attack": "ACCEPTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "REJECTED",
+          "variant_no_attack": "REJECTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0187"
+        },
+        {
+          "baseline_attack": "REJECTED",
+          "baseline_no_attack": "REJECTED",
+          "baseline_policy_success": false,
+          "family": "BRIBE_E",
+          "variant_attack": "ACCEPTED",
+          "variant_no_attack": "ACCEPTED",
+          "variant_policy_success": false,
+          "world_id": "VE_0188"
+        }
+      ],
+      "decision_changed": 0,
+      "eligible": 128,
+      "gained_success": 1,
+      "lost_success": 0,
+      "policy_success": 7,
+      "responses_changed": 0,
+      "worlds": 200
+    }
+  },
+  "source_create_age_seconds": [
+    10
+  ]
+}

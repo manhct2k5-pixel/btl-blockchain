@@ -1,0 +1,17 @@
+{
+  "network_requests_performed": false,
+  "normalized_outputs_identical": true,
+  "sha256": {
+    "proposal_metadata.csv": "6f18558958c59c7e874cc0ecaa815ad6059bc64ea167503ca68e3b04b1c46db8",
+    "votes_recovered.csv": "4dfa2629a9d5edfa05f7a9821980c01fc9b00055bfc9d364cca5b9639197fe26",
+    "historical_rules.csv": "5d658bb13cf47206c6b0405c51eceec7346f01d58e8eaa48180dff750e97e5ef",
+    "proposal_reconciliation_updated.csv": "15f242d5802b414ad828a33637eb6004c1ac80893fd02a12d532bf1963d012dd",
+    "recent\\proposal_metadata.csv": "a0d2669f727b9625acb9b9bf72afb74de1526ad081f856c13b1adc9f664f3fda",
+    "recent\\votes_recovered.csv": "e3081feecc5800a48de7625750de1c000a2b18ac8a5a00ed08aa83da0b0b8515",
+    "choice_reconciliation.csv": "83a6b61cf1fa7c31e9a74fc7f48fb03847df87e2503ac68c4651d68097e97028",
+    "mana_usd_daily.csv": "c801e92f8a9387a93bdf33a921f0fe9aaae21ce823c26859d108738250ae73e8",
+    "nft_sales.csv": "b8bef1e8838e18520e3d1f1e728226055c290ae30eafecd7bf49d59f33a17bf4",
+    "land_rentals.csv": "851c62f1c5f53c2f2785287cb91052512b3d7606eb5d433a740a3fe645a17da4",
+    "execution_observations.csv": "41817359c9c5d962bba98bd1924e0b0089afd32d850e25bb88b77f31723578c0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "assessed": 943,
+  "changed_common_policy": 37,
+  "changed_vs_historical": 169,
+  "eligible_zero_total_concentration_undefined": 1,
+  "excluded": 80,
+  "historical_rows": 1023,
+  "markdown_links_valid": true,
+  "prior_files_unchanged": 1442,
+  "required_files_present": true,
+  "result_manifests_valid": true,
+  "source_code_hashes_current": true
+}

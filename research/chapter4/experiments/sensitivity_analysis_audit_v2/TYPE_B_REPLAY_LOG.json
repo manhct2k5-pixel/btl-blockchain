@@ -1,0 +1,14 @@
+{
+  "actual_master_seed": 4302027,
+  "all_original_counts_match": true,
+  "cached_configs": 20910,
+  "cells": 56,
+  "metadata_corrected_without_modifying_original": true,
+  "offline": true,
+  "original_files_unchanged": 1759,
+  "parameter_rules_reexecuted": true,
+  "seconds": 1074.484049320221,
+  "sha256_world_results": "068010163e994e319421ff01fa4816672a193ad5a790ad5755f699d8607fdf4c",
+  "unique_source_worlds": 1200,
+  "world_rows": 27034
+}

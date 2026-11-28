@@ -1,0 +1,22 @@
+{
+  "source_proposals": 2852,
+  "primary_B_binding": 1023,
+  "excluded": 1829,
+  "primary_vote_rows": 63662,
+  "unique_participating_wallets": 6004,
+  "s1_total_floor_obstructions": 410,
+  "s1_other_obstructions": 5,
+  "single_wallet_switch_proposals": 377,
+  "total_floor_obstruction_with_finite_s2": 410,
+  "singleton_by_s3_status": {
+    "EXACT_MINIMUM": 266,
+    "FEASIBLE_UPPER_BOUND": 111
+  },
+  "zero_total_proposals": 1,
+  "default_gap": 49,
+  "official_mismatches": 7,
+  "usd_thresholds_identified": 0,
+  "current_rule_coverage_recent": 0,
+  "network_used_by_analysis": false,
+  "protected_files_unchanged": 1236
+}

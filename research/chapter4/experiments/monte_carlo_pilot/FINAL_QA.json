@@ -1,0 +1,21 @@
+{
+  "all_320_rows_resource_and_source_audited": true,
+  "calibrated": false,
+  "code_hashes_current": true,
+  "completion_matches_real_event": true,
+  "contract_frozen_before_pilot": true,
+  "large_scale_executed": false,
+  "level": "A_SYNTHETIC_ASSUMPTION",
+  "matched_triplets": 100,
+  "mechanism_rows": 320,
+  "no_attempt_success_null": true,
+  "no_final_outcome_in_actor_views": true,
+  "old_files_unchanged": 1609,
+  "pairwise_comparisons": 300,
+  "required_outputs_complete": true,
+  "reverse_mechanism_replay_identical_files": 8,
+  "target_not_reselected": true,
+  "total_tests": 367,
+  "unique_worlds": 120,
+  "valid_markdown_links": true
+}

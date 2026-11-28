@@ -1,0 +1,82 @@
+{
+  "Monte_Carlo": false,
+  "attack_success_evaluated": false,
+  "cap_config": {
+    "amount_vp": "100000",
+    "determination": "FROZEN_BEFORE_FIRST_CAPPING_OUTCOME_RUN",
+    "historical_preannouncement_verified": false,
+    "source": "A_FIXED_RESEARCH_ASSUMPTION_NOT_FITTED",
+    "unit": "VP",
+    "variant": "WALLET_ABSOLUTE_POST_AGGREGATION_NO_REDISTRIBUTION_V1"
+  },
+  "historical": {
+    "assessed": 943,
+    "cap_changed_vs_historical": 176,
+    "cap_changed_vs_qv_common": 23,
+    "cap_changed_vs_tw_common": 40,
+    "cap_gini_lower": 816,
+    "cap_outcomes": {
+      "ACCEPTED": 534,
+      "REJECTED": 409
+    },
+    "cap_transition": {
+      "ACCEPTED -> ACCEPTED": 507,
+      "ACCEPTED -> REJECTED": 13,
+      "REJECTED -> ACCEPTED": 27,
+      "REJECTED -> REJECTED": 396
+    },
+    "excluded": 80,
+    "exclusion_combinations": {
+      "NON_BINARY_YES_NO_SEMANTICS;SPECIAL_OR_UNVERIFIED_HISTORICAL_RULE_FAMILY": 34,
+      "SPECIAL_OR_UNVERIFIED_HISTORICAL_RULE_FAMILY": 46
+    },
+    "matches_prior_qv_outcomes": 1023,
+    "matches_prior_raw_tallies": 1023,
+    "proposals": 1023,
+    "qv_common_outcomes": {
+      "ACCEPTED": 535,
+      "REJECTED": 408
+    },
+    "tw_common_outcomes": {
+      "ACCEPTED": 520,
+      "REJECTED": 423
+    },
+    "ve_historical_assessed": 0,
+    "ve_missing_lock_data": 1023,
+    "votes": 63662,
+    "wallets": 6004,
+    "zero_total_undefined": 1
+  },
+  "prior_files_unchanged": 1491,
+  "sensitivity": false,
+  "source_counts": {
+    "B_binding": 1023,
+    "B_binding_outside_C": 17,
+    "B_binding_votes": 63662,
+    "B_binding_wallets": 6004,
+    "C_proposals": 1006,
+    "C_votes": 60804,
+    "C_wallets": 5921,
+    "current_delegation_rows_ignored": 1451,
+    "historical_delegation_edges_verified": 0,
+    "influence_edges_verified": 0,
+    "source_proposals": 2852,
+    "source_votes": 177729
+  },
+  "source_integrity": {
+    "normalized_checksums_verified": 11,
+    "raw_checksums_verified": 912
+  },
+  "synthetic": {
+    "fixed_behavior_decisions": 9,
+    "fixed_behavior_unchanged": true,
+    "replacements": 1,
+    "scenarios": 12,
+    "strategic_response_modelled": false,
+    "ve_changed_vs_tw": 9,
+    "ve_outcomes": {
+      "ACCEPTED": 3,
+      "REJECTED": 9
+    }
+  }
+}

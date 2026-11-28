@@ -1,0 +1,31 @@
+{
+  "audit_contract_sha256": "190b20b019defd25ffdf7cd317dca122af1bad6e2148ab427669945d0106a21d",
+  "code_manifest_sha256": "ddf320cf3113affe27a1a1f4f16d94e8be752635eda2b93d3ed2ddb036aa58a6",
+  "errors": 0,
+  "existence_not_used_as_immutability_proof": true,
+  "failures": 0,
+  "legacy_only": false,
+  "legacy_scope_counts": {
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "legacy_scopes": 13,
+  "legacy_total": 400,
+  "new_audit_tests": 32,
+  "no_zero_collection": true,
+  "phase": "pre",
+  "prior_files_unchanged": 1759,
+  "required_results_fail_closed": true,
+  "total_tests": 432
+}

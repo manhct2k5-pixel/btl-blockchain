@@ -1,0 +1,27 @@
+{
+  "all_required_present": true,
+  "current_code_matches_final_gate": true,
+  "original_files_sha256_unchanged": 1759,
+  "required_files": [
+    "NUMERICAL_RECONCILIATION.md",
+    "CROSSOVER_BOOTSTRAP_AUDIT.md",
+    "MASTER_SEED_AUDIT.md",
+    "INFORMATION_AND_SPLIT_AUDIT.md",
+    "VOTE_ESCROW_SENSITIVITY_AUDIT.md",
+    "TEST_QUALITY_AND_EXECUTION.md",
+    "TEST_EXECUTION_LOG.txt",
+    "TYPE_B_WORLD_LEVEL_RESULTS.csv",
+    "CONCLUSION_AND_POLICY_REVIEW.md",
+    "CH4_4_4_REPORT_REVISED.md",
+    "SENSITIVITY_AUDIT_FINAL_REVIEW.md",
+    "README.md",
+    "EFFECTIVE_SENSITIVITY_CONTRACT.json"
+  ],
+  "scope": "4.4_ONLY",
+  "tests_passed": 443,
+  "type_b_cells": 56,
+  "type_b_rows": 27034,
+  "ve_all_eligibility_attempts_responses_decisions_unchanged": true,
+  "ve_diagnostic_rows": 600,
+  "ve_supplement_rows": 1200
+}

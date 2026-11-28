@@ -1,0 +1,7 @@
+{
+  "actual_chain_transactions": false,
+  "large_scale_execution_enabled": false,
+  "level_a": "PILOT_VERIFIED_WITH_LOCKED_SYNTHETIC_ASSUMPTIONS",
+  "level_b": "NOT_READY_MISSING_EMPIRICAL_PARAMETER_DISTRIBUTIONS",
+  "sensitivity_analysis_performed": false
+}

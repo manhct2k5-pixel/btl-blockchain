@@ -1,0 +1,74 @@
+{
+  "Monte_Carlo": false,
+  "agents_in_scope": 4,
+  "attack_or_defense_simulated": false,
+  "context_count": 5,
+  "data_label": "SYNTHETIC_TEST_ONLY",
+  "decision_count": 9,
+  "empirically_validated": false,
+  "final_accounts": {
+    "wallet_unit:0x0000000000000000000000000000000000000001": null,
+    "wallet_unit:0x0000000000000000000000000000000000000002": null,
+    "wallet_unit:0x0000000000000000000000000000000000000003": null,
+    "wallet_unit:0x0000000000000000000000000000000000000004": null
+  },
+  "proposal_scopes": 2,
+  "protected_prior_files_unchanged": 1350,
+  "randomness_used": false,
+  "results": [
+    {
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "computed_outcome": "ACCEPTED",
+      "execution_state": null,
+      "option_vp": [
+        "10",
+        "3"
+      ],
+      "quality_flags": {
+        "budget_layer_unverified": true,
+        "data_label": "SYNTHETIC_TEST_ONLY",
+        "default_dependency_gap": false,
+        "governance_match": "NOT_APPLICABLE_SYNTHETIC",
+        "production_deployment_verified": false,
+        "scoring_runtime_verified": false
+      },
+      "rule_commit": "8daa5752ab83719fd763a21bd180217426fde06b",
+      "rule_family": "threshold",
+      "snapshot_id": "SYNTHETIC_BINARY",
+      "threshold": "10",
+      "votes": 2
+    },
+    {
+      "choices": [
+        "for",
+        "against",
+        "invalid question/options"
+      ],
+      "computed_outcome": "ACCEPTED",
+      "execution_state": null,
+      "option_vp": [
+        "6",
+        "0",
+        "0"
+      ],
+      "quality_flags": {
+        "budget_layer_unverified": true,
+        "data_label": "SYNTHETIC_TEST_ONLY",
+        "default_dependency_gap": false,
+        "governance_match": "NOT_APPLICABLE_SYNTHETIC",
+        "production_deployment_verified": false,
+        "scoring_runtime_verified": false
+      },
+      "rule_commit": "83ffa82f2acbe408481760b580a46d4091ba46aa",
+      "rule_family": "invalid_votes",
+      "snapshot_id": "SYNTHETIC_MULTI",
+      "threshold": "5",
+      "votes": 1
+    }
+  ],
+  "scenario_id": "BASELINE_SMALL_SYNTHETIC_TEST",
+  "seed": 19
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "attack_outcomes_changed_vs_100k": 88,
+    "baseline_outcomes_changed_vs_100k": 83,
+    "cap": "25000",
+    "worlds": 1000
+  },
+  {
+    "attack_outcomes_changed_vs_100k": 59,
+    "baseline_outcomes_changed_vs_100k": 52,
+    "cap": "50000",
+    "worlds": 1000
+  },
+  {
+    "attack_outcomes_changed_vs_100k": 0,
+    "baseline_outcomes_changed_vs_100k": 0,
+    "cap": "100000",
+    "worlds": 1000
+  },
+  {
+    "attack_outcomes_changed_vs_100k": 68,
+    "baseline_outcomes_changed_vs_100k": 66,
+    "cap": "200000",
+    "worlds": 1000
+  }
+]

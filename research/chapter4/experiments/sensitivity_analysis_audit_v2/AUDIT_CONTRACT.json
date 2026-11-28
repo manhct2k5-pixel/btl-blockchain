@@ -1,0 +1,23 @@
+{
+  "actual_blockchain_transactions": false,
+  "baseline_world_source": "monte_carlo_main/WORLDS.json",
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 4302029,
+  "bootstrap_unit": "PAIRED_WORLD_VECTOR_WITHIN_SPLIT_OTHER_STRATA",
+  "crossover_validity": "UNIQUE_FINITE_ROOT_IN_CLOSED_UNIT_INTERVAL",
+  "generic_preallocation": "NOT_IMPLEMENTED_DO_NOT_CLASSIFY_AS_IMPOSSIBLE",
+  "legacy_metadata_corrections": true,
+  "numerical_source_order": [
+    "WORLD_REEXECUTION_WITH_FROZEN_CODE_AND_INPUT",
+    "SOURCE_JSON_CSV",
+    "REPORT_TEXT"
+  ],
+  "output_world_rows": true,
+  "preserve_actual_original_seed": true,
+  "regenerate_seed_from": "monte_carlo_main/MC_MAIN_CONTRACT.json",
+  "scope": "RECONCILE_EXISTING_56_CELLS_NO_4_5",
+  "section_4_5": false,
+  "targeted_split_grant": "EXOGENOUS_SYNTHETIC_PREANNOUNCEMENT_NOT_REAL_PROPOSER_IDENTIFICATION",
+  "unrelated_main_run": false,
+  "version": "4.4-AUDIT-V2"
+}

@@ -1,0 +1,113 @@
+{
+  "actual_blockchain_transactions": false,
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 4302029,
+  "calibrated": false,
+  "constraints": {
+    "offline_enforced": true,
+    "preserve_token_cost_separation": true,
+    "preserve_vp_conservation": true,
+    "prevent_data_overwriting": true
+  },
+  "generator_version": "LEVEL_A_WORLD_GENERATOR_V2",
+  "independent_new_sensitivity_sample": false,
+  "level": "A_SYNTHETIC_ASSUMPTION",
+  "master_seed": 4302027,
+  "model_version": "SENSITIVITY_INFORMATION_AUDIT_V2",
+  "original_56_counts_replay_scope": "SAME_NUMERICAL_RULES;EXPLICIT_INFORMATION_PREMISES;CORRECTED_NULL_AND_EXECUTION_METADATA",
+  "original_contract_sha256": "b0b0a33a7b1d7e310169759b89a8afccbdd8879049c22f3a36c938353474f2d4",
+  "original_results_immutable": true,
+  "paired_unit": "world_id",
+  "registered_master_seed": 4302028,
+  "schema": "SENSITIVITY_EFFECTIVE_CONTRACT_AUDIT_V2",
+  "section": "4.4",
+  "statistical_scope": "SENSITIVITY_LEVEL_A",
+  "target_choice": 1,
+  "target_outcome": "ACCEPTED",
+  "title": "Phân tích độ nhạy của mô hình ABM quản trị DAO",
+  "type_a_reweighting": {
+    "benchmark_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.25,
+      0.3624823695345557,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "continuous_grid_points": 101,
+    "other_eligible": 452,
+    "source_dataset": "chapter4/experiments/monte_carlo_main/MC_MAIN_RESULTS.csv",
+    "split_eligible": 257,
+    "total_main_eligible": 709
+  },
+  "type_b_resimulation": {
+    "alias_wallet_counts": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "attack_budget_factors": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "capping_thresholds_vp": [
+      25000,
+      50000,
+      100000,
+      200000
+    ],
+    "information_conditions": [
+      {
+        "id": "INFORMED_PROPOSER",
+        "requirement": "STRUCTURED_EXOGENOUS_GRANT_NOT_OBSERVED_IDENTITY",
+        "split_feasible": "CONDITIONAL_ON_VALID_GRANT_AND_ORIGINAL_FEASIBILITY"
+      },
+      {
+        "general_preallocation": "NOT_IMPLEMENTED",
+        "id": "UNINFORMED_VOTER",
+        "scope": "TARGETED_PLAN_REQUIRING_ADVANCE_PROPOSAL_INFORMATION",
+        "split_feasible": false
+      },
+      {
+        "id": "BLOCKED",
+        "production_identity_or_snapshot_defense_verified": false,
+        "requirement": "EXPLICIT_SYNTHETIC_BLOCK_RULE"
+      }
+    ],
+    "interaction_matrix": {
+      "alias_counts": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "capping_thresholds": [
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "factors": [
+        "alias_wallet_count",
+        "capping_threshold_vp"
+      ]
+    },
+    "vote_escrow_factors": {
+      "actual_remaining_seconds": "duration_from_create - 10",
+      "original_amounts_preserved": true,
+      "original_executed_amount_fractions": null,
+      "original_executed_duration_from_create_fractions": [
+        0.25,
+        0.5,
+        1
+      ],
+      "separate_two_factor_supplement": "VE_SUPPLEMENT_CONTRACT.json"
+    }
+  },
+  "world_source": "REUSED_MONTE_CARLO_MAIN_43_WORLD_CONFIGS"
+}

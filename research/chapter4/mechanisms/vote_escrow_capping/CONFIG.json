@@ -1,0 +1,33 @@
+{
+  "Monte_Carlo": false,
+  "cap": {
+    "amount_vp": "100000",
+    "determination": "FROZEN_BEFORE_FIRST_CAPPING_OUTCOME_RUN",
+    "historical_preannouncement_verified": false,
+    "source": "A_FIXED_RESEARCH_ASSUMPTION_NOT_FITTED",
+    "unit": "VP",
+    "variant": "WALLET_ABSOLUTE_POST_AGGREGATION_NO_REDISTRIBUTION_V1"
+  },
+  "historical_ve": "UNASSESSED_MISSING_LOCK_DATA",
+  "outcome": {
+    "absolute_quorum": "NONE_DECLARED_ASSUMPTION",
+    "eligibility": "IDENTICAL_TO_QV_943_PRE_OUTCOME_SCREEN",
+    "semantics": "STRICT_YES_GT_NO_TIE_ZERO_REJECT"
+  },
+  "schema": "4.2.3-v1",
+  "seed": 19,
+  "sensitivity": false,
+  "ve": {
+    "asset": "MANA",
+    "asset_contract": "SYNTHETIC_NOT_DEPLOYED",
+    "delegation": "DISABLED",
+    "evidence": "SYNTHETIC_ONLY",
+    "max_lock_seconds": 31536000,
+    "min_lock_seconds": 86400,
+    "network": "1",
+    "points_per_mana": "1",
+    "rounding": "NONE_EXACT_RATIONAL",
+    "variant": "MANA_ONLY_LINEAR_REMAINING_TIME_FROZEN_SNAPSHOT_V1",
+    "weight_unit": "VE_MANA_POINT"
+  }
+}

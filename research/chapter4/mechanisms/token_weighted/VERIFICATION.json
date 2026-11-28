@@ -1,0 +1,23 @@
+{
+  "Monte_Carlo": false,
+  "behavior_regression_tests": 49,
+  "defense_or_attack_simulated": false,
+  "empirical_behavior_validated": false,
+  "engine_import_verified": true,
+  "errors": 0,
+  "failures": 0,
+  "historical_ballots": 63662,
+  "historical_baseline_matches": 1023,
+  "historical_official_matches": 1016,
+  "historical_official_mismatches": 7,
+  "historical_proposals": 1023,
+  "identical_result_files": 11,
+  "initialization_regression_tests": 33,
+  "mechanism_tests": 31,
+  "mode_B_matches_frozen_412_trace": true,
+  "network_disabled_during_full_runs": true,
+  "other_mechanisms_implemented": false,
+  "preparation_baseline_regression_tests": 45,
+  "protected_prior_files_unchanged": 1391,
+  "sensitivity_analysis": false
+}

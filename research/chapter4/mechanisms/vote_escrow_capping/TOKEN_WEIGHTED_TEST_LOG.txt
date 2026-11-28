@@ -1,0 +1,38 @@
+test_abstain_is_metadata_option_and_rule_specific (test_mechanism.MechanismTests.test_abstain_is_metadata_option_and_rule_specific) ... ok
+test_accepted_is_not_execution (test_mechanism.MechanismTests.test_accepted_is_not_execution) ... ok
+test_adapter_preserves_decisions_views_accounts (test_mechanism.MechanismTests.test_adapter_preserves_decisions_views_accounts) ... ok
+test_assumed_rights_opt_in (test_mechanism.MechanismTests.test_assumed_rights_opt_in) ... ok
+test_atomic_invalid_batch (test_mechanism.MechanismTests.test_atomic_invalid_batch) ... ok
+test_atomically_rejected_batch_does_not_consume_id (test_mechanism.MechanismTests.test_atomically_rejected_batch_does_not_consume_id) ... ok
+test_before_start_after_end_rejected (test_mechanism.MechanismTests.test_before_start_after_end_rejected) ... ok
+test_component_dimensions_and_sum (test_mechanism.MechanismTests.test_component_dimensions_and_sum) ... ok
+test_decimal_weights (test_mechanism.MechanismTests.test_decimal_weights) ... ok
+test_distribution_known_values_and_zero (test_mechanism.MechanismTests.test_distribution_known_values_and_zero) ... ok
+test_duplicate_wallet_or_version (test_mechanism.MechanismTests.test_duplicate_wallet_or_version) ... ok
+test_exact_threshold_and_tie (test_mechanism.MechanismTests.test_exact_threshold_and_tie) ... ok
+test_gini_pairwise_independent_oracle (test_mechanism.MechanismTests.test_gini_pairwise_independent_oracle) ... ok
+test_historical_duplicate_not_silently_replaced (test_mechanism.MechanismTests.test_historical_duplicate_not_silently_replaced) ... ok
+test_mechanism_guard_does_not_reuse_old_threshold_for_new_unit (test_mechanism.MechanismTests.test_mechanism_guard_does_not_reuse_old_threshold_for_new_unit) ... ok
+test_mixed_origin_or_unproven_verified_right (test_mechanism.MechanismTests.test_mixed_origin_or_unproven_verified_right) ... ok
+test_multi_choice_invalid_option (test_mechanism.MechanismTests.test_multi_choice_invalid_option) ... ok
+test_negative_nonfinite_weight_component (test_mechanism.MechanismTests.test_negative_nonfinite_weight_component) ... ok
+test_no_future_ballot_or_evaluation (test_mechanism.MechanismTests.test_no_future_ballot_or_evaluation) ... ok
+test_no_vp_across_proposals (test_mechanism.MechanismTests.test_no_vp_across_proposals) ... ok
+test_official_label_cannot_adjust_outcome (test_mechanism.MechanismTests.test_official_label_cannot_adjust_outcome) ... ok
+test_open_outcome_is_administrative_only (test_mechanism.MechanismTests.test_open_outcome_is_administrative_only) ... ok
+test_pending_or_missing_source_rejected (test_mechanism.MechanismTests.test_pending_or_missing_source_rejected) ... ok
+test_replacement_batch_outcome_change (test_mechanism.MechanismTests.test_replacement_batch_outcome_change) ... ok
+test_replacement_does_not_change_snapshot_vp (test_mechanism.MechanismTests.test_replacement_does_not_change_snapshot_vp) ... ok
+test_replacement_keeps_count_and_moves_weight (test_mechanism.MechanismTests.test_replacement_keeps_count_and_moves_weight) ... ok
+test_replacement_requires_explicit_permission (test_mechanism.MechanismTests.test_replacement_requires_explicit_permission) ... ok
+test_snapshot_network_block_proposal (test_mechanism.MechanismTests.test_snapshot_network_block_proposal) ... ok
+test_sum_final_ballots_not_components_again (test_mechanism.MechanismTests.test_sum_final_ballots_not_components_again) ... ok
+test_timestamp_end_inclusive (test_mechanism.MechanismTests.test_timestamp_end_inclusive) ... ok
+test_weight_interface_receives_time_and_snapshot_context (test_mechanism.MechanismTests.test_weight_interface_receives_time_and_snapshot_context) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.208s
+
+OK
+
+COUNT_JSON={"tests": 31}

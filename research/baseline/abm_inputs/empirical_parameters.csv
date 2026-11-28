@@ -1,0 +1,7 @@
+parameter,value,parameter_group,sample_votes,sample_proposals,fit_phase,latest_permitted_end_exclusive,population,use_limit
+retained_vote_delay_q25,0.05681423611111111,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"
+retained_vote_delay_median,0.16358713624338622,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"
+retained_vote_delay_q75,0.4226889054232804,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"
+participant_vp_q25,1.4,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"
+participant_vp_median,188.71532546843463,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"
+participant_vp_q75,5617.063004834862,estimated_from_development_only,15216,487,development,1640995200,"observed participants in B, not all eligible wallets","descriptive empirical marginal, not causal behavior or turnout"

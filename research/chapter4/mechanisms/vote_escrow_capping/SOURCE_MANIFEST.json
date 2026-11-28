@@ -1,0 +1,12 @@
+{
+  "curve_code": {
+    "commit": "fa127b1cb7bf83e4f3d605f7244b7b4ed5ebe053",
+    "sha256": "74155a1ffee9bed06b3b4f3bc89d840ef2e376675b9974520cd5860a9803dc43",
+    "url": "https://raw.githubusercontent.com/curvefi/curve-dao-contracts/fa127b1cb7bf83e4f3d605f7244b7b4ed5ebe053/contracts/VotingEscrow.vy"
+  },
+  "technical_references": [
+    "https://curve.readthedocs.io/dao-vecrv.html",
+    "https://docs.curve.finance/user/vecrv/what-is-vecrv",
+    "https://github.com/snapshot-labs/snapshot-docs/blob/1354a32a94cfa3b0613c2e8fc7e8c5725985fecf/user-guides/spaces/space-handbook/anti-whale.md"
+  ]
+}

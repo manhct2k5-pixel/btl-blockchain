@@ -1,0 +1,218 @@
+{
+  "documents_read": [
+    {
+      "file": "CH3_3_1_1_AGENT_MODEL.md",
+      "lines": 150,
+      "sha256": "67c9e623f02f4f7e3ce80a46a09bb2add5a57dccef3b0ebfa51ca455218feb11"
+    },
+    {
+      "file": "CH3_3_1_1_REPORT_DRAFT.md",
+      "lines": 125,
+      "sha256": "c6612c75196034b8a82c95ae0e0439ff52c4857cbc983f44e4888185d068f2fe"
+    },
+    {
+      "file": "CH3_3_1_1_REVIEW.md",
+      "lines": 111,
+      "sha256": "c970bf609cc85083b50b5cd55a27391cd29a5b4e010e27e7062506210d61bee9"
+    },
+    {
+      "file": "CH3_3_1_1_UTILITY_MODEL.md",
+      "lines": 162,
+      "sha256": "a14ff7eed51599b4d2823853ed960b2dd8c1a3f8eab1e6f2425f20b419e1ca7e"
+    },
+    {
+      "file": "CH3_3_1_1_VARIABLES.md",
+      "lines": 96,
+      "sha256": "143dd372c3ad69ffd3044473a527da4972afb5751b8068fc1204f3f2c59cc5e8"
+    },
+    {
+      "file": "CH3_3_1_2_BUDGET_MODEL.md",
+      "lines": 134,
+      "sha256": "de746948077adae1b6f2f27f09b5e76348b05778ecefdae786d8961b1be91fa6"
+    },
+    {
+      "file": "CH3_3_1_2_COST_MODEL.md",
+      "lines": 195,
+      "sha256": "2ede09da7f1deb1ebb2c82b30469239172681b76cb7bc4989fb5f9a11c19705e"
+    },
+    {
+      "file": "CH3_3_1_2_DATA_ASSESSMENT.md",
+      "lines": 111,
+      "sha256": "c4a1344103e95a11f2855969f5a17c2ec79aa3b5346e79649d569d513674f2a4"
+    },
+    {
+      "file": "CH3_3_1_2_REPORT_DRAFT.md",
+      "lines": 142,
+      "sha256": "11ff156546e2a50ef7a5c6bc8ad8846c3a03977c851f61ece6ea73cf1850a44b"
+    },
+    {
+      "file": "CH3_3_1_2_REVIEW.md",
+      "lines": 96,
+      "sha256": "23d6c3672d261a689388f409ebe91f2774a0adf939ffaefec9065f203fe52a4b"
+    },
+    {
+      "file": "CH3_3_2_1_DATA_AND_ASSUMPTIONS.md",
+      "lines": 88,
+      "sha256": "60e35e4d85653383907ffcf2bb6d7ff51f42fe812ead4aeae0250af0d6309233"
+    },
+    {
+      "file": "CH3_3_2_1_EQUILIBRIUM.md",
+      "lines": 201,
+      "sha256": "127f467cefe87ee7f874610708e9d00889735b2b40c06fb78775ddea39356513"
+    },
+    {
+      "file": "CH3_3_2_1_GAME_MODEL.md",
+      "lines": 113,
+      "sha256": "ee631b6cc9721b3a63549874898c72c6948614ef29d8041cd514a05e6ee844b1"
+    },
+    {
+      "file": "CH3_3_2_1_PAYOFF_MODEL.md",
+      "lines": 141,
+      "sha256": "8909b66556c791ac4af6188dc28228a6b8c6cb2571e37d8c0182a39f223849e2"
+    },
+    {
+      "file": "CH3_3_2_1_REPORT_DRAFT.md",
+      "lines": 118,
+      "sha256": "e498b5c07e8df447e6f7cdeddb27a22c70a013a6666860ec432d26896e0719ac"
+    },
+    {
+      "file": "CH3_3_2_1_REVIEW.md",
+      "lines": 108,
+      "sha256": "b0e8032a3e908e9713bf4206bfcb8e5a33851914728e15071c99b1993fba07e7"
+    },
+    {
+      "file": "baseline/BASELINE_DESIGN.md",
+      "lines": 40,
+      "sha256": "da0eec8c4cb2173b2183d1d32e83472312b900b6d55da2b8f13099623e6020c2"
+    },
+    {
+      "file": "baseline/BASELINE_RESULTS.md",
+      "lines": 140,
+      "sha256": "bd65b2959d58b59d87e4ba5c98fb43cffc445963e827be16d2500424617bb994"
+    },
+    {
+      "file": "baseline/ABM_INPUT_SPEC.md",
+      "lines": 50,
+      "sha256": "0391f16ca39568d6cc50d4ba3e7136f6a34793d5e0edac4ddfb8337e89a92b8d"
+    }
+  ],
+  "historical": {
+    "proposals": 1841,
+    "network_counts": {
+      "1": 1841
+    },
+    "all_snapshot_blocks_positive": true,
+    "block_not_after_created": 1841,
+    "strategy_proposals": {
+      "erc20-balance-of": 1841,
+      "decentraland-estate-size": 1841,
+      "erc721-with-multiplier": 1841,
+      "multichain": 1800,
+      "delegation": 1673,
+      "decentraland-wearable-rarity": 442,
+      "decentraland-rental-lessors": 242
+    },
+    "strategy_occurrences": {
+      "erc20-balance-of": 1882,
+      "erc721-with-multiplier": 3514,
+      "decentraland-estate-size": 1841,
+      "multichain": 1800,
+      "delegation": 1673,
+      "decentraland-wearable-rarity": 442,
+      "decentraland-rental-lessors": 242
+    },
+    "observed_created_ranges": {
+      "erc20-balance-of": [
+        "2021-05-24T15:29:03+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "decentraland-estate-size": [
+        "2021-05-24T15:29:03+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "erc721-with-multiplier": [
+        "2021-05-24T15:29:03+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "multichain": [
+        "2021-06-03T19:05:28+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "delegation": [
+        "2021-07-20T22:47:38+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "decentraland-wearable-rarity": [
+        "2022-09-26T21:34:17+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ],
+      "decentraland-rental-lessors": [
+        "2022-12-19T20:08:55+00:00",
+        "2023-04-30T06:16:50+00:00"
+      ]
+    }
+  },
+  "recent": {
+    "proposals": 1011,
+    "network_counts": {
+      "1": 1011
+    },
+    "all_snapshot_blocks_positive": true,
+    "block_not_after_created": 1010,
+    "strategy_proposals": {
+      "multichain": 942,
+      "decentraland-rental-lessors": 1011,
+      "erc721-with-multiplier": 1011,
+      "decentraland-estate-size": 1011,
+      "decentraland-wearable-rarity": 1011,
+      "delegation": 1011,
+      "erc20-balance-of": 1011
+    },
+    "strategy_occurrences": {
+      "erc20-balance-of": 1149,
+      "erc721-with-multiplier": 2022,
+      "decentraland-estate-size": 1011,
+      "multichain": 942,
+      "delegation": 1011,
+      "decentraland-wearable-rarity": 1011,
+      "decentraland-rental-lessors": 1011
+    },
+    "observed_created_ranges": {
+      "multichain": [
+        "2023-05-01T13:19:12+00:00",
+        "2025-08-05T20:21:56+00:00"
+      ],
+      "decentraland-rental-lessors": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ],
+      "erc721-with-multiplier": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ],
+      "decentraland-estate-size": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ],
+      "decentraland-wearable-rarity": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ],
+      "delegation": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ],
+      "erc20-balance-of": [
+        "2023-05-01T13:19:12+00:00",
+        "2026-11-09T16:31:49+00:00"
+      ]
+    }
+  },
+  "historical_rules": {
+    "rows": 1841,
+    "deployment_flags": {
+      "False": 1841
+    },
+    "candidate_governance_not_scoring_version": true
+  }
+}

@@ -1,0 +1,587 @@
+[
+  {
+    "events": [],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 0,
+        "liquid": "100",
+        "locked": "0",
+        "position_id": "",
+        "start": 0
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 0,
+        "liquid": "80",
+        "locked": "0",
+        "position_id": "",
+        "start": 0
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1700000010,
+    "position_ids_unique": true,
+    "scenario": "NO_LOCKS",
+    "snapshot": 1700000000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1715768000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1700000010,
+    "position_ids_unique": true,
+    "scenario": "LINEAR_INITIAL",
+    "snapshot": 1700000000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1715768000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1707884010,
+    "position_ids_unique": true,
+    "scenario": "LINEAR_QUARTER",
+    "snapshot": 1707884000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1715768000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1715768010,
+    "position_ids_unique": true,
+    "scenario": "LINEAR_HALF",
+    "snapshot": 1715768000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1715768000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1731536010,
+    "position_ids_unique": true,
+    "scenario": "ALL_EXPIRED",
+    "snapshot": 1731536000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "0",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "EXTEND:0x0000000000000000000000000000000000000001:1700086400:",
+        "kind": "EXTEND",
+        "network": "1",
+        "time": 1700086400,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1707884010,
+    "position_ids_unique": true,
+    "scenario": "EXTEND_BEFORE_SNAPSHOT",
+    "snapshot": 1707884000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "0",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "EXTEND:0x0000000000000000000000000000000000000001:1707884001:",
+        "kind": "EXTEND",
+        "network": "1",
+        "time": 1707884001,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1715768000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1707884010,
+    "position_ids_unique": true,
+    "scenario": "EXTEND_AFTER_SNAPSHOT",
+    "snapshot": 1707884000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "50",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "50",
+        "asset": "MANA",
+        "end": 0,
+        "event_id": "INCREASE:0x0000000000000000000000000000000000000001:1700086400:",
+        "kind": "INCREASE",
+        "network": "1",
+        "time": 1700086400,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1707884010,
+    "position_ids_unique": true,
+    "scenario": "INCREASE_BEFORE_SNAPSHOT",
+    "snapshot": 1707884000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "50",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "50",
+        "asset": "MANA",
+        "end": 0,
+        "event_id": "INCREASE:0x0000000000000000000000000000000000000001:1707884001:",
+        "kind": "INCREASE",
+        "network": "1",
+        "time": 1707884001,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1731536000,
+        "liquid": "50",
+        "locked": "50",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1707884010,
+    "position_ids_unique": true,
+    "scenario": "INCREASE_AFTER_SNAPSHOT",
+    "snapshot": 1707884000
+  },
+  {
+    "events": [
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700086400:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700086400,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 0,
+        "liquid": "100",
+        "locked": "0",
+        "position_id": "",
+        "start": 0
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1700000010,
+    "position_ids_unique": true,
+    "scenario": "CREATE_AFTER_SNAPSHOT",
+    "snapshot": 1700000000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1715768000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "actor": "bob",
+        "amount": "80",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "actor": "alice",
+        "amount": "0",
+        "asset": "MANA",
+        "end": 0,
+        "event_id": "WITHDRAW:0x0000000000000000000000000000000000000001:1715768000:",
+        "kind": "WITHDRAW",
+        "network": "1",
+        "time": 1715768000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 0,
+        "liquid": "100",
+        "locked": "0",
+        "position_id": "",
+        "start": 0
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "80",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000002:1700000000:",
+        "start": 1700000000
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1731536010,
+    "position_ids_unique": true,
+    "scenario": "WITHDRAW_EXPIRED",
+    "snapshot": 1731536000
+  },
+  {
+    "events": [
+      {
+        "actor": "alice",
+        "amount": "100",
+        "asset": "MANA",
+        "end": 1731536000,
+        "event_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "kind": "CREATE",
+        "network": "1",
+        "time": 1700000000,
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "frozen_states": {
+      "0x0000000000000000000000000000000000000001": {
+        "end": 1731536000,
+        "liquid": "0",
+        "locked": "100",
+        "position_id": "CREATE:0x0000000000000000000000000000000000000001:1700000000:",
+        "start": 1700000000
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "end": 0,
+        "liquid": "80",
+        "locked": "0",
+        "position_id": "",
+        "start": 0
+      }
+    },
+    "future_events_excluded_from_snapshot": true,
+    "known_at": 1700000010,
+    "position_ids_unique": true,
+    "scenario": "MAX_LOCK",
+    "snapshot": 1700000000
+  }
+]

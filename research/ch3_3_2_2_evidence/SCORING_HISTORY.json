@@ -1,0 +1,231 @@
+{
+  "heads": {
+    "2022_09": {
+      "sha": "1572dfc3d46a81d7af361e544a6de39865aa54d7",
+      "date": "2022-09-25T17:21:45Z",
+      "cutoff": "2022-09-26T21:34:17Z"
+    },
+    "2022_12": {
+      "sha": "ee343fa0d6e25b13dc1b3f980cd26da0bf51b692",
+      "date": "2022-12-18T12:55:55Z",
+      "cutoff": "2022-12-19T20:08:55Z"
+    }
+  },
+  "entrypoint_changes": {
+    "erc20-balance-of": [
+      {
+        "sha": "6b69b766bdefdcabe5fd04443c2da3c2e8f57323",
+        "date": "2021-08-30T08:02:55Z",
+        "message": "Replace duplicate code with snapshot.js (#44)"
+      },
+      {
+        "sha": "dd188c9c994162c629c13c0908292c52c6bf7075",
+        "date": "2021-08-08T09:50:06Z",
+        "message": "Strategies examples.json auto import (#14)"
+      },
+      {
+        "sha": "b6be3af9303eaa53dfc3a5310413d2f3dd98640a",
+        "date": "2021-08-06T09:49:18Z",
+        "message": "Replace rollup with tsc (#2)"
+      },
+      {
+        "sha": "3b11de40a51a5b5db526cbdc07f965174a4e70c8",
+        "date": "2021-08-02T11:50:16Z",
+        "message": "Initial commit"
+      }
+    ],
+    "erc721-with-multiplier": [
+      {
+        "sha": "dd188c9c994162c629c13c0908292c52c6bf7075",
+        "date": "2021-08-08T09:50:06Z",
+        "message": "Strategies examples.json auto import (#14)"
+      },
+      {
+        "sha": "b6be3af9303eaa53dfc3a5310413d2f3dd98640a",
+        "date": "2021-08-06T09:49:18Z",
+        "message": "Replace rollup with tsc (#2)"
+      },
+      {
+        "sha": "3b11de40a51a5b5db526cbdc07f965174a4e70c8",
+        "date": "2021-08-02T11:50:16Z",
+        "message": "Initial commit"
+      }
+    ],
+    "decentraland-estate-size": [
+      {
+        "sha": "a74b0dde978c26dfa2683a3f1f2683cb5a38d5f6",
+        "date": "2022-10-26T18:15:23Z",
+        "message": "[decentraland-wearable-rarity] fix: decentraland strategies with too many addresses (#910)"
+      },
+      {
+        "sha": "088155e62412fefe2aedaefe5c931bd0aa3c1e20",
+        "date": "2022-05-22T18:01:46Z",
+        "message": "Automated lint (#612)"
+      },
+      {
+        "sha": "302e152ed8de00550493b71f41dbbef6b64477cf",
+        "date": "2022-05-20T17:29:20Z",
+        "message": "feat: Decentraland Wearable Rarity [decentraland-wearable-rarity] (#606)"
+      },
+      {
+        "sha": "dd188c9c994162c629c13c0908292c52c6bf7075",
+        "date": "2021-08-08T09:50:06Z",
+        "message": "Strategies examples.json auto import (#14)"
+      },
+      {
+        "sha": "3b11de40a51a5b5db526cbdc07f965174a4e70c8",
+        "date": "2021-08-02T11:50:16Z",
+        "message": "Initial commit"
+      }
+    ],
+    "multichain": [
+      {
+        "sha": "11036bde2b8ff2d4a08c80a85b5dd053d28b0901",
+        "date": "2022-05-13T11:20:29Z",
+        "message": "Use getsnapshot function from snapshot.js (#594)"
+      },
+      {
+        "sha": "e9f0dc376f2deca59e9874ff123da256f4eb0691",
+        "date": "2022-03-05T19:47:08Z",
+        "message": "Support for network strategy param (#435)"
+      },
+      {
+        "sha": "039d0b743f174a94c9dfc4d4c31ddd9bb654dea1",
+        "date": "2022-02-04T18:08:49Z",
+        "message": "[multichain] Ignore space network from blocks in multichain (#365)"
+      },
+      {
+        "sha": "688ddfc1a9a22b64782d43c052dd36d4d42ae374",
+        "date": "2022-02-03T05:26:58Z",
+        "message": "Automated lint (#360)"
+      },
+      {
+        "sha": "e038100c749adffad12eb3b0cb6ed4f732edc97c",
+        "date": "2022-01-31T19:07:59Z",
+        "message": "[multichain] Use blockfinder to get block nums (#344)"
+      },
+      {
+        "sha": "4052f42328ee90dcdf3f18067c2151c7f1fb038e",
+        "date": "2022-01-02T18:06:13Z",
+        "message": "Automated lint (#277)"
+      },
+      {
+        "sha": "a8c02b5bab7f1bfbf2f8aa70023f1304dcba616c",
+        "date": "2021-12-27T18:59:36Z",
+        "message": "[multichain] Support multichain strategy block fetching from custom API (#268)"
+      },
+      {
+        "sha": "bd2e3c78525599cc7921f9cb10c2b46b48be9466",
+        "date": "2021-11-11T09:41:58Z",
+        "message": "Fix Multichain to make startBlock as optional param (#156)"
+      },
+      {
+        "sha": "bd1ec8f08653d405a6daa59ae9728ad827241d39",
+        "date": "2021-11-11T07:30:46Z",
+        "message": "feat: add option to only start counting a particular network after a given block (#155)"
+      },
+      {
+        "sha": "40260e7cb21e479a5d690a30ad3533a194854f55",
+        "date": "2021-11-10T17:19:49Z",
+        "message": "feat: add arbitrum support to multichain strategy (#151)"
+      },
+      {
+        "sha": "6b69b766bdefdcabe5fd04443c2da3c2e8f57323",
+        "date": "2021-08-30T08:02:55Z",
+        "message": "Replace duplicate code with snapshot.js (#44)"
+      },
+      {
+        "sha": "dd188c9c994162c629c13c0908292c52c6bf7075",
+        "date": "2021-08-08T09:50:06Z",
+        "message": "Strategies examples.json auto import (#14)"
+      },
+      {
+        "sha": "3b11de40a51a5b5db526cbdc07f965174a4e70c8",
+        "date": "2021-08-02T11:50:16Z",
+        "message": "Initial commit"
+      }
+    ],
+    "delegation": [
+      {
+        "sha": "699ab6eb8af6b64eb9877347395afc7b6bdceccb",
+        "date": "2022-10-11T06:24:06Z",
+        "message": "Strategies depend on other addresses (#875)"
+      },
+      {
+        "sha": "858f4f00dbb79417d72ba35e9d5fe47bd85fd7e3",
+        "date": "2022-07-31T12:35:55Z",
+        "message": "Invalid strategies list in delegation strategy (#751)"
+      },
+      {
+        "sha": "a5603cbfd8b6748d2bed4b853784eb68cb5bdfb8",
+        "date": "2022-01-31T08:19:49Z",
+        "message": "Automated lint (#343)"
+      },
+      {
+        "sha": "0cb7f0f9d8495f8fa86aed4fc7c2bd9ef16a96eb",
+        "date": "2022-01-28T08:57:25Z",
+        "message": "Allow delegation strategy to accept space name from strategy params (#336)"
+      },
+      {
+        "sha": "d296fc098f1ea75f7d685476ae0533d2f04ae6b4",
+        "date": "2021-10-16T19:10:26Z",
+        "message": "[delegation] Fix: paginate delegation (#111)"
+      },
+      {
+        "sha": "d2e78d33f4b0bf1fe93d64edd8507e8a71a4451b",
+        "date": "2021-09-13T19:58:34Z",
+        "message": "Add Coordinape strategy"
+      },
+      {
+        "sha": "3f43678fb7b7b58b03e6a13a3b42bcfa960c4a50",
+        "date": "2021-08-11T10:34:40Z",
+        "message": "[delegation] Fix delegation strategy score calculation issue (#19)"
+      },
+      {
+        "sha": "dd188c9c994162c629c13c0908292c52c6bf7075",
+        "date": "2021-08-08T09:50:06Z",
+        "message": "Strategies examples.json auto import (#14)"
+      },
+      {
+        "sha": "3b11de40a51a5b5db526cbdc07f965174a4e70c8",
+        "date": "2021-08-02T11:50:16Z",
+        "message": "Initial commit"
+      }
+    ],
+    "decentraland-wearable-rarity": [
+      {
+        "sha": "a74b0dde978c26dfa2683a3f1f2683cb5a38d5f6",
+        "date": "2022-10-26T18:15:23Z",
+        "message": "[decentraland-wearable-rarity] fix: decentraland strategies with too many addresses (#910)"
+      },
+      {
+        "sha": "c4159c13a3d529d1fe796ae9d5da6ce6c4d8401c",
+        "date": "2022-10-25T18:36:36Z",
+        "message": "[decentraland-wearable-rarity] fix: decentraland-wearable-rarity undefined id value (#905)"
+      },
+      {
+        "sha": "16c7c916079c987e6a8704562009e55c37642f17",
+        "date": "2022-07-15T03:14:04Z",
+        "message": "Add getVp and getDelegations functions (#706)"
+      },
+      {
+        "sha": "088155e62412fefe2aedaefe5c931bd0aa3c1e20",
+        "date": "2022-05-22T18:01:46Z",
+        "message": "Automated lint (#612)"
+      },
+      {
+        "sha": "302e152ed8de00550493b71f41dbbef6b64477cf",
+        "date": "2022-05-20T17:29:20Z",
+        "message": "feat: Decentraland Wearable Rarity [decentraland-wearable-rarity] (#606)"
+      }
+    ],
+    "decentraland-rental-lessors": [
+      {
+        "sha": "b438efc9d6e7424a968655d88424e6349865f5e7",
+        "date": "2022-11-13T18:20:30Z",
+        "message": "New Strategy: Decentraland Rental Lessors [decentraland-rental-lessors] (#929)"
+      }
+    ]
+  },
+  "production_deployment_verified": false
+}

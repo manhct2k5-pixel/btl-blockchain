@@ -1,0 +1,14 @@
+{
+  "attack_defense_Monte_Carlo_or_sensitivity_performed": false,
+  "client_date": "2026-11-19",
+  "comparison_configuration_frozen": true,
+  "historical_rows": 1023,
+  "identical_result_files": 11,
+  "local_links_verified": 4,
+  "only_token_weighted_implemented": true,
+  "previous_files_unchanged": 1391,
+  "required_deliverables": 8,
+  "synthetic_rows": 2,
+  "tests_passed": 158,
+  "timezone": "Asia/Saigon"
+}

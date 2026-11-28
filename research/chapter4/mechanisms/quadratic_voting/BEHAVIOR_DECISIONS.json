@@ -1,0 +1,380 @@
+[
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "VOTE:1",
+    "committed_delta": "3",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": "3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000001",
+    "profile_tag": "initial",
+    "proposed_action": "VOTE:1",
+    "reason": "MAX_EXPECTED_INCREMENT_METADATA_ORDER_TIEBREAK",
+    "received_signal_ids": [],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000001,
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "WAIT",
+    "committed_delta": "0",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "-3"
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "-3"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000002",
+    "profile_tag": "initial",
+    "proposed_action": "WAIT",
+    "reason": "NO_IMPROVEMENT_STRICTLY_ABOVE_EPSILON",
+    "received_signal_ids": [],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000001,
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "WAIT",
+    "committed_delta": "0",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": null,
+        "feasibility": "INVALID",
+        "reason": "NO_SCENARIO_VOTING_RIGHT_OR_POSITIVE_VP",
+        "utility": null
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": null,
+        "feasibility": "INVALID",
+        "reason": "NO_SCENARIO_VOTING_RIGHT_OR_POSITIVE_VP",
+        "utility": null
+      },
+      {
+        "action": "VOTE:3",
+        "cash": {},
+        "delta": null,
+        "feasibility": "INVALID",
+        "reason": "NO_SCENARIO_VOTING_RIGHT_OR_POSITIVE_VP",
+        "utility": null
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000002",
+    "profile_tag": "initial",
+    "proposed_action": "WAIT",
+    "reason": "NO_IMPROVEMENT_STRICTLY_ABOVE_EPSILON",
+    "received_signal_ids": [],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "time": 1700000001,
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "VOTE:1",
+    "committed_delta": "3",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": "3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": "3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000003",
+    "profile_tag": "initial",
+    "proposed_action": "VOTE:1",
+    "reason": "MAX_EXPECTED_INCREMENT_METADATA_ORDER_TIEBREAK",
+    "received_signal_ids": [],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000001,
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "VOTE:1",
+    "committed_delta": "3",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": "3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:3",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "-3"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000004",
+    "profile_tag": "initial",
+    "proposed_action": "VOTE:1",
+    "reason": "MAX_EXPECTED_INCREMENT_METADATA_ORDER_TIEBREAK",
+    "received_signal_ids": [],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "time": 1700000001,
+    "wallet_id": "0x0000000000000000000000000000000000000004"
+  },
+  {
+    "baseline": "KEEP:1",
+    "cash_outflow": {},
+    "committed_action": "KEEP:1",
+    "committed_delta": "0",
+    "evaluations": [
+      {
+        "action": "KEEP:1",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      },
+      {
+        "action": "REPLACE:2",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000001",
+    "profile_tag": "news",
+    "proposed_action": "KEEP:1",
+    "reason": "NO_IMPROVEMENT_STRICTLY_ABOVE_EPSILON",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000011,
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "baseline": "WAIT",
+    "cash_outflow": {},
+    "committed_action": "WAIT",
+    "committed_delta": "0",
+    "evaluations": [
+      {
+        "action": "WAIT",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "VOTE:1",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "-3"
+      },
+      {
+        "action": "VOTE:2",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "-3"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000002",
+    "profile_tag": "news",
+    "proposed_action": "WAIT",
+    "reason": "NO_IMPROVEMENT_STRICTLY_ABOVE_EPSILON",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000011,
+    "wallet_id": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "baseline": "KEEP:1",
+    "cash_outflow": {},
+    "committed_action": "REPLACE:2",
+    "committed_delta": "3",
+    "evaluations": [
+      {
+        "action": "KEEP:1",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      },
+      {
+        "action": "REPLACE:2",
+        "cash": {},
+        "delta": "3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000003",
+    "profile_tag": "news",
+    "proposed_action": "REPLACE:2",
+    "reason": "MAX_EXPECTED_INCREMENT_METADATA_ORDER_TIEBREAK",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000011,
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "baseline": "KEEP:1",
+    "cash_outflow": {},
+    "committed_action": "KEEP:1",
+    "committed_delta": "0",
+    "evaluations": [
+      {
+        "action": "KEEP:1",
+        "cash": {},
+        "delta": "0",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "3"
+      },
+      {
+        "action": "REPLACE:2",
+        "cash": {},
+        "delta": "-3",
+        "feasibility": "VALID",
+        "reason": "BASELINE_ACTION",
+        "utility": "0"
+      }
+    ],
+    "physical_rights": "UNVERIFIED",
+    "principal_id": "wallet_unit:0x0000000000000000000000000000000000000001",
+    "profile_tag": "news",
+    "proposed_action": "KEEP:1",
+    "reason": "NO_IMPROVEMENT_STRICTLY_ABOVE_EPSILON",
+    "received_signal_ids": [
+      "synthetic_news"
+    ],
+    "scenario_basis": "SCENARIO_ASSUMPTION",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000020,
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  }
+]

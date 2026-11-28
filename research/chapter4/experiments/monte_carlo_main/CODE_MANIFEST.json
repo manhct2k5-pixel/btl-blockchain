@@ -1,0 +1,19 @@
+{
+  "baseline/catalog.py": "92dc7ac1e5ab950897516a0119727fda841c3277aa1398037a42e846c31e6095",
+  "baseline/engine.py": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+  "chapter4/behavior/behavior.py": "077bec86450d251cbc4836e941a832aea5a822ec797e89206ae4e71f04bd1497",
+  "chapter4/experiments/attack_model/attack_core.py": "1efa03e2fb3f69942dba5bc4a04bb152900318117b0ad90afc2aa6698c38681d",
+  "chapter4/experiments/attack_model/metrics.py": "1760fc0cffe1225676fa13b7833f6890cabd2c16deae03df4e07790d6b381962",
+  "chapter4/experiments/attack_model/qv_numeric_v2.py": "70228e84307b1954787b7256d23795aae509dc894f663af03648959a64136143",
+  "chapter4/experiments/monte_carlo_main/main_generator.py": "3c8632b4883f853e607f41ae8bf66d9cf3ae810709845f2cede1d00afbe51a59",
+  "chapter4/experiments/monte_carlo_main/main_metrics.py": "eac8d7839e1951803675b8cee0469b5d74112d15b620aa3e9a3c255606c82968",
+  "chapter4/experiments/monte_carlo_main/main_patch.py": "32bf508ade1cd5272b72f375d9fb85c8d24fa211c0b6d2d1de8e5e4577c97903",
+  "chapter4/experiments/monte_carlo_main/run_main.py": "7900f156d3c85976c3a79001e9d3b18115f66620686c3d7787f029b5de6b235c",
+  "chapter4/experiments/monte_carlo_main/tests/test_main_mc.py": "684313aa63c9e2161353f716e5b2424ae1d9c1145bbe3f50255b36c0ed0e1673",
+  "chapter4/experiments/monte_carlo_main/verify_main.py": "221d0b2203b4d7e3e7541bf7aefd1e9cd5198897d9702847ef6002aa9ef560ba",
+  "chapter4/initialization/model.py": "d4faea3bb478d413ee9ab0812afe31984b3a3df41a7f1681883640c81d699f16",
+  "chapter4/mechanisms/quadratic_voting/qv_mechanism.py": "b308d1b52567e6493ed2fde3a3312759a68c9dd6d4f2a79e9b8bedead35324e4",
+  "chapter4/mechanisms/token_weighted/mechanism.py": "4e14958bd6a1db14df2746f9dff62ce6d341e5652cc4e9bcd43461f78159792f",
+  "chapter4/mechanisms/vote_escrow_capping/escrow.py": "6572e4f3b89b583cfd0b304e3d0c63f5c7330f7a2da0017e3596c8901ff5662c",
+  "chapter4/mechanisms/vote_escrow_capping/policies.py": "0439501ea643de609af030b138d27ee28548d50d08c7c88bf7be438861efbad9"
+}

@@ -1,0 +1,25 @@
+{
+  "exact_sqrt_verified": true,
+  "original_data_intact": true,
+  "scope_counts": {
+    "attack_model": 50,
+    "audit_tests": 3,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "status": "PASSED",
+  "strict_fail_closed_enforced": true,
+  "total_tests": 400,
+  "type_a_reweighting_verified": true,
+  "type_b_resimulation_verified": true,
+  "vp_conservation_verified": true
+}

@@ -1,0 +1,8 @@
+{
+  "baseline_regression_tests_passed": 45,
+  "engine_file": "D:\\BTL_Blockchain\\baseline\\engine.py",
+  "engine_import_verified": true,
+  "engine_sha256": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+  "initial_issue": "New runner initially shadowed preparation run_baseline in regression imports",
+  "resolution": "Renamed new runner to run_token_weighted.py; preparation module and tests unchanged"
+}

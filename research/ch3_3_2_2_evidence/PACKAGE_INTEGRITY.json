@@ -1,0 +1,20 @@
+{
+  "version": "0.4.82",
+  "sha1_verified": true,
+  "sha512_verified": true,
+  "matches_strategy_yarn_lock_integrity": true,
+  "executed": false,
+  "members_read": [
+    "package/package.json",
+    "package/src/utils.ts",
+    "package/src/utils/blockfinder.ts",
+    "package/src/utils/multicaller.ts",
+    "package/src/utils/web3.ts"
+  ],
+  "source_bytes_equal_gitHead": {
+    "src/utils.ts": true,
+    "src/utils/blockfinder.ts": true,
+    "src/utils/multicaller.ts": true,
+    "src/utils/web3.ts": true
+  }
+}

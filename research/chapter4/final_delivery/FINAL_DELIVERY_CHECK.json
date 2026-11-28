@@ -1,0 +1,25 @@
+{
+  "demos_passed": 5,
+  "no_new_experimental_worlds": true,
+  "numbering_and_image_links_checked": true,
+  "original_model_code_unchanged": true,
+  "prior_files_sha256_unchanged": 1967,
+  "repository_tests": 505,
+  "required_documents": [
+    "CH4_INTEGRATED_DRAFT.md",
+    "CH4_CROSS_SECTION_AUDIT.md",
+    "CH4_NUMERICAL_REFERENCE.md",
+    "CH4_FIGURE_REGISTER.md",
+    "CH4_CITATION_REVIEW.md",
+    "CH4_LIMITATIONS.md",
+    "APP_RELEASE_CHECK.md",
+    "DEMO_PRESENTATION_SCRIPT.md",
+    "FINAL_RESEARCH_REVIEW.md",
+    "README.md",
+    "REPRODUCIBILITY_MANIFEST.json"
+  ],
+  "runtime_ui_executions": 24,
+  "status": "COMPLETE",
+  "word_content_ready_not_typeset": true,
+  "zip_crc_and_file_hashes_checked": true
+}

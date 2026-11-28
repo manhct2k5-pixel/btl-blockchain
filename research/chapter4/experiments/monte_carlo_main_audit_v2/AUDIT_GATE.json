@@ -1,0 +1,23 @@
+{
+  "main_mc_verified_ran": true,
+  "original_data_intact": true,
+  "qv_exact_sqrt_verified": true,
+  "scope_counts": {
+    "attack_model": 50,
+    "audit_tests": 3,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "split_non_split_parity_verified": true,
+  "status": "PASSED",
+  "strict_fail_closed_enforced": true,
+  "total_tests": 380
+}

@@ -1,0 +1,3 @@
+group,proposals,legacy_published_votes,legacy_observed_votes,legacy_gap,current_recovered_votes,small_votes_identified,interpretation
+closed_at_legacy_export,1669,101286,52239,49047,101286,49047,Exact count and VP reconciliation; all missing votes have VP <= 5.
+active_at_legacy_export,20,1638,663,975,2392,970,"Small current votes timestamped by legacy max vote time are evidence, not an exact historical snapshot. Superseded messages were not recovered."

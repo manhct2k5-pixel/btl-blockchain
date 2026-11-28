@@ -1,0 +1,65 @@
+{
+  "Monte_Carlo": false,
+  "attack_or_defense_simulated": false,
+  "engine_file": "D:\\BTL_Blockchain\\baseline\\engine.py",
+  "engine_sha256": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+  "historical": {
+    "baseline_matches": 1023,
+    "budget_uncertainty": 10,
+    "chapter3_metric_links": 1023,
+    "default_gap": 49,
+    "official_matches": 1016,
+    "official_mismatches": 7,
+    "outcomes": {
+      "ACCEPTED": 412,
+      "FINISHED": 5,
+      "REJECTED": 606
+    },
+    "positive_raw_ties": 0,
+    "proposals": 1023,
+    "replacement_history_status": "UNIDENTIFIED",
+    "votes": 63662,
+    "wallets": 6004,
+    "winner_equals_threshold": 0,
+    "zero_total": 1
+  },
+  "metric_rows": 1025,
+  "other_mechanisms_implemented": false,
+  "protected_prior_files_unchanged": 1391,
+  "sensitivity_analysis_performed": false,
+  "source_counts": {
+    "B_binding": 1023,
+    "B_binding_outside_C": 17,
+    "B_binding_votes": 63662,
+    "B_binding_wallets": 6004,
+    "C_proposals": 1006,
+    "C_votes": 60804,
+    "C_wallets": 5921,
+    "current_delegation_rows_ignored": 1451,
+    "historical_delegation_edges_verified": 0,
+    "influence_edges_verified": 0,
+    "source_proposals": 2852,
+    "source_votes": 177729
+  },
+  "source_integrity": {
+    "normalized_checksums_verified": 11,
+    "raw_checksums_verified": 912
+  },
+  "synthetic": {
+    "agents": 4,
+    "baseline_behavior_unchanged": true,
+    "committed_action_counts": {
+      "KEEP": 2,
+      "REPLACE": 1,
+      "VOTE": 3,
+      "WAIT": 3
+    },
+    "contexts": 5,
+    "decisions": 9,
+    "empirically_validated": false,
+    "final_votes": 3,
+    "proposals": 2,
+    "replacement_outcome_change_batches": 0,
+    "replacements": 1
+  }
+}

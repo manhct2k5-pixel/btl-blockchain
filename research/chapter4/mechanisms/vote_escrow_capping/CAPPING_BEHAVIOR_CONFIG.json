@@ -1,0 +1,1062 @@
+{
+  "agents": [
+    "0x0000000000000000000000000000000000000001",
+    "0x0000000000000000000000000000000000000002",
+    "0x0000000000000000000000000000000000000003",
+    "0x0000000000000000000000000000000000000004"
+  ],
+  "behavior": {
+    "allow_assumed_rights": true,
+    "budget_conflict_policy": "CANCEL_ALL_SPENDING_OF_OVERBOOKED_PRINCIPAL",
+    "contexts": [
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "can_replace": true,
+        "cash_to_utility": {},
+        "components": [
+          "10"
+        ],
+        "decision_times": [
+          1700000001,
+          1700000020
+        ],
+        "epsilon": "0",
+        "network": "1",
+        "profiles": {
+          "initial": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          },
+          "news": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          }
+        },
+        "review_on_signal": true,
+        "scenario_rights": "GRANTED",
+        "snapshot_block": 42,
+        "snapshot_id": "SYNTHETIC_BINARY",
+        "utility_scope": "DECLARED_EXPRESSIVE_STATES_NO_EXECUTION_CLAIM",
+        "utility_unit": "individual_chi",
+        "valid_from": 1700000000,
+        "valid_until": 1700000100,
+        "values": {
+          "favorable": "3",
+          "unfavorable": "-3",
+          "zero": "0"
+        },
+        "vp": "10",
+        "wallet_id": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "can_replace": true,
+        "cash_to_utility": {},
+        "components": [
+          "5"
+        ],
+        "decision_times": [
+          1700000001
+        ],
+        "epsilon": "0",
+        "network": "1",
+        "profiles": {
+          "initial": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          },
+          "news": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          }
+        },
+        "review_on_signal": true,
+        "scenario_rights": "GRANTED",
+        "snapshot_block": 42,
+        "snapshot_id": "SYNTHETIC_BINARY",
+        "utility_scope": "DECLARED_EXPRESSIVE_STATES_NO_EXECUTION_CLAIM",
+        "utility_unit": "individual_chi",
+        "valid_from": 1700000000,
+        "valid_until": 1700000100,
+        "values": {
+          "favorable": "3",
+          "unfavorable": "-3",
+          "zero": "0"
+        },
+        "vp": "5",
+        "wallet_id": "0x0000000000000000000000000000000000000002"
+      },
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "can_replace": true,
+        "cash_to_utility": {},
+        "components": [
+          "3"
+        ],
+        "decision_times": [
+          1700000001
+        ],
+        "epsilon": "0",
+        "network": "1",
+        "profiles": {
+          "initial": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          },
+          "news": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          }
+        },
+        "review_on_signal": true,
+        "scenario_rights": "GRANTED",
+        "snapshot_block": 42,
+        "snapshot_id": "SYNTHETIC_BINARY",
+        "utility_scope": "DECLARED_EXPRESSIVE_STATES_NO_EXECUTION_CLAIM",
+        "utility_unit": "individual_chi",
+        "valid_from": 1700000000,
+        "valid_until": 1700000100,
+        "values": {
+          "favorable": "3",
+          "unfavorable": "-3",
+          "zero": "0"
+        },
+        "vp": "3",
+        "wallet_id": "0x0000000000000000000000000000000000000003"
+      },
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "can_replace": true,
+        "cash_to_utility": {},
+        "components": [
+          "6"
+        ],
+        "decision_times": [
+          1700000001
+        ],
+        "epsilon": "0",
+        "network": "1",
+        "profiles": {
+          "initial": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          },
+          "news": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "1",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          }
+        },
+        "review_on_signal": true,
+        "scenario_rights": "GRANTED",
+        "snapshot_block": 42,
+        "snapshot_id": "SYNTHETIC_MULTI",
+        "utility_scope": "DECLARED_EXPRESSIVE_STATES_NO_EXECUTION_CLAIM",
+        "utility_unit": "individual_chi",
+        "valid_from": 1700000000,
+        "valid_until": 1700000100,
+        "values": {
+          "favorable": "3",
+          "unfavorable": "-3",
+          "zero": "0"
+        },
+        "vp": "6",
+        "wallet_id": "0x0000000000000000000000000000000000000004"
+      },
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "can_replace": true,
+        "cash_to_utility": {},
+        "components": [
+          "0"
+        ],
+        "decision_times": [
+          1700000001
+        ],
+        "epsilon": "0",
+        "network": "1",
+        "profiles": {
+          "initial": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          },
+          "news": {
+            "KEEP:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "KEEP:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:1": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "REPLACE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:1": {
+              "beliefs": {
+                "favorable": "1",
+                "unfavorable": "0",
+                "zero": "0"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:2": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "VOTE:3": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            },
+            "WAIT": {
+              "beliefs": {
+                "favorable": "0",
+                "unfavorable": "0",
+                "zero": "1"
+              },
+              "cash_outflow": {},
+              "resource_cost_utility": "0",
+              "risk_loss_utility": "0"
+            }
+          }
+        },
+        "review_on_signal": true,
+        "scenario_rights": "DENIED",
+        "snapshot_block": 42,
+        "snapshot_id": "SYNTHETIC_MULTI",
+        "utility_scope": "DECLARED_EXPRESSIVE_STATES_NO_EXECUTION_CLAIM",
+        "utility_unit": "individual_chi",
+        "valid_from": 1700000000,
+        "valid_until": 1700000100,
+        "values": {
+          "favorable": "3",
+          "unfavorable": "-3",
+          "zero": "0"
+        },
+        "vp": "0",
+        "wallet_id": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "information_policy": "EXOGENOUS_TAGS_STRICT_RECEIPT",
+    "positive_vp_policy": "REQUIRE_POSITIVE_VP_FOR_ACTIVE_BALLOT",
+    "scenario_id": "BASELINE_SMALL_SYNTHETIC_TEST",
+    "seed": 19,
+    "signals": [
+      {
+        "basis": "SCENARIO_ASSUMPTION",
+        "priority": 1,
+        "published_at": 1700000009,
+        "received_at": 1700000010,
+        "signal_id": "synthetic_news",
+        "snapshot_id": "SYNTHETIC_BINARY",
+        "source_id": "EXOGENOUS_TEST_INPUT",
+        "tag": "news"
+      }
+    ],
+    "transfers_policy": "NONE_BASELINE"
+  },
+  "proposals": [
+    {
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1699999990,
+      "end": 1700000100,
+      "network": "1",
+      "rule_family": "threshold",
+      "snapshot_block": 42,
+      "snapshot_id": "SYNTHETIC_BINARY",
+      "snapshot_timestamp": 1699999980,
+      "start": 1700000000,
+      "threshold": "10"
+    },
+    {
+      "choices": [
+        "for",
+        "against",
+        "invalid question/options"
+      ],
+      "created": 1699999990,
+      "end": 1700000100,
+      "network": "1",
+      "rule_family": "invalid_votes",
+      "snapshot_block": 42,
+      "snapshot_id": "SYNTHETIC_MULTI",
+      "snapshot_timestamp": 1699999980,
+      "start": 1700000000,
+      "threshold": "5"
+    }
+  ],
+  "resources": {
+    "budgets_by_principal": {},
+    "owner_map": {}
+  },
+  "schema_version": "4.1.2-synthetic-v1",
+  "source_label": "SYNTHETIC_TEST_ONLY"
+}

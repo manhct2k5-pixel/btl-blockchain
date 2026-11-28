@@ -1,0 +1,38 @@
+{
+  "25000": {
+    "eligible": 709,
+    "attempted": 388,
+    "success": 75,
+    "split_success": 52,
+    "non_split_success": 23,
+    "gini_sum": 0.0,
+    "hhi_sum": 0.0
+  },
+  "50000": {
+    "eligible": 709,
+    "attempted": 388,
+    "success": 59,
+    "split_success": 40,
+    "non_split_success": 19,
+    "gini_sum": 0.0,
+    "hhi_sum": 0.0
+  },
+  "100000": {
+    "eligible": 709,
+    "attempted": 388,
+    "success": 36,
+    "split_success": 19,
+    "non_split_success": 17,
+    "gini_sum": 0.0,
+    "hhi_sum": 0.0
+  },
+  "200000": {
+    "eligible": 709,
+    "attempted": 388,
+    "success": 22,
+    "split_success": 4,
+    "non_split_success": 18,
+    "gini_sum": 0.0,
+    "hhi_sum": 0.0
+  }
+}

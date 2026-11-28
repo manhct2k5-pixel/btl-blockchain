@@ -1,0 +1,23 @@
+{
+  "Monte_Carlo": false,
+  "attack_success_evaluated": false,
+  "errors": 0,
+  "failures": 0,
+  "fixed_behavior_matches_frozen_412": true,
+  "historical_rows": 1023,
+  "historical_votes": 63662,
+  "historical_wallets": 6004,
+  "identical_result_files": 9,
+  "offline_historical_runs": 2,
+  "prior_files_unchanged": 1442,
+  "raw_baseline_matches": 1023,
+  "strategic_response_modelled": false,
+  "tests": {
+    "baseline": 45,
+    "behavior": 49,
+    "initialization": 33,
+    "qv": 32,
+    "token_weighted": 31
+  },
+  "total_tests": 190
+}

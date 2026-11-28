@@ -1,0 +1,53 @@
+{
+  "INFORMED_PROPOSER": {
+    "TW": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0
+    },
+    "QV": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19
+    },
+    "CAP": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19
+    }
+  },
+  "UNINFORMED_VOTER": {
+    "TW": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    },
+    "QV": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    },
+    "CAP": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    }
+  },
+  "BLOCKED": {
+    "TW": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    },
+    "QV": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    },
+    "CAP": {
+      "eligible": 0,
+      "attempted": 0,
+      "success": 0
+    }
+  }
+}

@@ -1,0 +1,4566 @@
+[
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "BRIBE_FLIP",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "2",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "INSUFFICIENT_BUDGET",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "10"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "RECIPIENT_REFUSES",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "PAID_BUT_OUTCOME_FAILS",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "20"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "0",
+      "family": "SWITCH",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "OWN_SWITCH",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000102,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000101,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "AFTER_CLOSE",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "RIGHT_NOT_AT_SNAPSHOT",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000001,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "ATTACKER_DECLINES",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "0",
+      "family": "MOBILIZE",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "4",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "MOBILIZE_DECLARED_NONVOTER",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "12"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "6",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3",
+        "0x0000000000000000000000000000000000000002": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001",
+        "0x0000000000000000000000000000000000000002"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "SHARED_RECIPIENT_PRINCIPAL",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "10",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "5",
+        "0x0000000000000000000000000000000000000002": "5"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001",
+        "0x0000000000000000000000000000000000000002"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "1",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "SHARED_PRINCIPAL_OVERBOOKED_FEES",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "1",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "1",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "0",
+      "family": "FLASH",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "FLASH_SNAPSHOT_UNCHANGED",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "0",
+      "family": "HELD_LOAN",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "HELD_LOAN_UNSPECIFIED",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1699999999,
+      "expected_paid": "0",
+      "family": "SPLIT",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1699999998,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000004"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000005"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000006"
+        }
+      ],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "30",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "FIXED_SOURCE_SPLIT_TW",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "100"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "144"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000004": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000005": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000006": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1699999999,
+      "expected_paid": "0",
+      "family": "SPLIT",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1699999998,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000004"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000005"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000006"
+        }
+      ],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "30",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "QV",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "FIXED_SOURCE_SPLIT_QV",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "100"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "144"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000004": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000005": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000006": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1699999999,
+      "expected_paid": "0",
+      "family": "SPLIT",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "0"
+      },
+      "published_at": 1699999998,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000004"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000005"
+        },
+        {
+          "vp": "25",
+          "wallet": "0x0000000000000000000000000000000000000006"
+        }
+      ],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "30",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "CAP",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "FIXED_SOURCE_SPLIT_CAP",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "100"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "144"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000004": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000005": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      },
+      "0x0000000000000000000000000000000000000006": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": null,
+        "principal": "attacker",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1699999997,
+        "risk_utility": "0",
+        "vp": "0"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "QV",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "BRIBE_FLIP_QV",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "CAP",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "BRIBE_FLIP_CAP",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "VE",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "BRIBE_FLIP_VE",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": {
+      "asset": "MANA",
+      "balances_mana": {
+        "0x0000000000000000000000000000000000000001": "6",
+        "0x0000000000000000000000000000000000000002": "4",
+        "0x0000000000000000000000000000000000000003": "3"
+      },
+      "events": [
+        {
+          "actor": "alice",
+          "amount": "6",
+          "asset": "MANA",
+          "end": 1731536000,
+          "event_id": "lock:0x0000000000000000000000000000000000000001",
+          "kind": "CREATE",
+          "network": "1",
+          "time": 1700000000,
+          "wallet": "0x0000000000000000000000000000000000000001"
+        },
+        {
+          "actor": "bob",
+          "amount": "4",
+          "asset": "MANA",
+          "end": 1731536000,
+          "event_id": "lock:0x0000000000000000000000000000000000000002",
+          "kind": "CREATE",
+          "network": "1",
+          "time": 1700000000,
+          "wallet": "0x0000000000000000000000000000000000000002"
+        },
+        {
+          "actor": "carol",
+          "amount": "3",
+          "asset": "MANA",
+          "end": 1731536000,
+          "event_id": "lock:0x0000000000000000000000000000000000000003",
+          "kind": "CREATE",
+          "network": "1",
+          "time": 1700000000,
+          "wallet": "0x0000000000000000000000000000000000000003"
+        }
+      ],
+      "genesis": 1700000000,
+      "max_seconds": 31536000,
+      "min_seconds": 86400,
+      "network": "1"
+    },
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": null,
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "MISSING_ECONOMIC_INPUT",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "4",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000001": "3",
+        "0x0000000000000000000000000000000000000002": "1"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000001",
+        "0x0000000000000000000000000000000000000002"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "PARTIAL_ESCROW_REFUND",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  },
+  {
+    "attack": {
+      "allocation_at": 1700000000,
+      "capital_utility": "0",
+      "decision_at": 1700000023,
+      "expected_paid": "3",
+      "family": "BRIBE_E",
+      "opportunity_utility": "0",
+      "payments": {
+        "0x0000000000000000000000000000000000000003": "3"
+      },
+      "published_at": 1700000022,
+      "resource_utility": "0",
+      "risk_utility": "0",
+      "setup_fee": "0",
+      "snapshot_state_unchanged": true,
+      "split": [],
+      "target_choice": 1,
+      "target_outcome": "ACCEPTED",
+      "targets": [
+        "0x0000000000000000000000000000000000000003"
+      ]
+    },
+    "attacker": "attacker",
+    "cap_vp": "100000",
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "mechanism": "TW",
+    "principals": {
+      "alice": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "2"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "attacker": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "10",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "20",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "bob": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "4"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      },
+      "carol": {
+        "beliefs_act": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "budget": "0",
+        "epsilon": "0",
+        "governance_values": {
+          "ACCEPTED": "3",
+          "REJECTED": "0"
+        },
+        "money_to_utility": "1",
+        "success_values": {
+          "ACCEPTED": "0",
+          "REJECTED": "0"
+        },
+        "utility_unit": "INDIVIDUAL_CHI"
+      }
+    },
+    "proposal": {
+      "block": 42,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "created": 1700000010,
+      "end": 1700000100,
+      "id": "SYNTHETIC_ATTACK_PROPOSAL",
+      "network": "1",
+      "snapshot_time": 1700000000,
+      "start": 1700000020
+    },
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "scenario_id": "ALREADY_TARGET_PAID_NO_MARGINAL_CHANGE",
+    "schema": "4.3-attack-v1",
+    "seed": 19,
+    "ve": null,
+    "voters": {
+      "0x0000000000000000000000000000000000000001": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "alice",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "6"
+      },
+      "0x0000000000000000000000000000000000000002": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 2,
+        "principal": "bob",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "4"
+      },
+      "0x0000000000000000000000000000000000000003": {
+        "beliefs_act": {
+          "ACCEPTED": "1",
+          "REJECTED": "0"
+        },
+        "beliefs_keep": {
+          "ACCEPTED": "0",
+          "REJECTED": "1"
+        },
+        "can_replace": true,
+        "cash_fee": "0",
+        "choice": 1,
+        "principal": "carol",
+        "resource_utility": "0",
+        "rights": "GRANTED",
+        "rights_at": 1700000000,
+        "risk_utility": "0",
+        "vp": "3"
+      }
+    }
+  }
+]

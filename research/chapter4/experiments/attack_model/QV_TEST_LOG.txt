@@ -1,0 +1,39 @@
+test_actual_engine_and_protected_inputs (test_qv.QVTests.test_actual_engine_and_protected_inputs) ... ok
+test_bad_numeric_inputs (test_qv.QVTests.test_bad_numeric_inputs) ... ok
+test_behavior_fixed_views_choices_resources_and_replacement (test_qv.QVTests.test_behavior_fixed_views_choices_resources_and_replacement) ... ok
+test_common_policy_control_isolates_weight_change (test_qv.QVTests.test_common_policy_control_isolates_weight_change) ... ok
+test_component_provenance_mismatch_rejected (test_qv.QVTests.test_component_provenance_mismatch_rejected) ... ok
+test_decimal_perfect_roots (test_qv.QVTests.test_decimal_perfect_roots) ... ok
+test_determinism_and_order (test_qv.QVTests.test_determinism_and_order) ... ok
+test_disparate_vp_hand_oracle (test_qv.QVTests.test_disparate_vp_hand_oracle) ... ok
+test_distribution_hand_oracle (test_qv.QVTests.test_distribution_hand_oracle) ... ok
+test_duplicate_wallet_and_version_atomic (test_qv.QVTests.test_duplicate_wallet_and_version_atomic) ... ok
+test_equal_two_wallets (test_qv.QVTests.test_equal_two_wallets) ... ok
+test_future_ballot_or_evaluation_forbidden (test_qv.QVTests.test_future_ballot_or_evaluation_forbidden) ... ok
+test_irrational_exact_proportional_tie (test_qv.QVTests.test_irrational_exact_proportional_tie) ... ok
+test_multichoice_scores_but_no_semantic_imputation (test_qv.QVTests.test_multichoice_scores_but_no_semantic_imputation) ... ok
+test_near_boundary_beyond_display_precision (test_qv.QVTests.test_near_boundary_beyond_display_precision) ... ok
+test_no_normalization_or_component_double_counting (test_qv.QVTests.test_no_normalization_or_component_double_counting) ... ok
+test_old_governance_rejects_qv (test_qv.QVTests.test_old_governance_rejects_qv) ... ok
+test_one_wallet_hand_oracle (test_qv.QVTests.test_one_wallet_hand_oracle) ... ok
+test_precision_limit_returns_unassessed_not_tie (test_qv.QVTests.test_precision_limit_returns_unassessed_not_tie) ... ok
+test_raw_vp_components_not_added_again (test_qv.QVTests.test_raw_vp_components_not_added_again) ... ok
+test_replacement_cannot_mint_snapshot_vp (test_qv.QVTests.test_replacement_cannot_mint_snapshot_vp) ... ok
+test_replacement_explicit_and_historical_not_inferred (test_qv.QVTests.test_replacement_explicit_and_historical_not_inferred) ... ok
+test_replacement_moves_score_not_count_or_vp (test_qv.QVTests.test_replacement_moves_score_not_count_or_vp) ... ok
+test_rounded_totals_alone_not_decisive (test_qv.QVTests.test_rounded_totals_alone_not_decisive) ... ok
+test_snapshot_network_and_rights_not_fabricated (test_qv.QVTests.test_snapshot_network_and_rights_not_fabricated) ... ok
+test_special_family_exclusion_independent_of_favorable_score (test_qv.QVTests.test_special_family_exclusion_independent_of_favorable_score) ... ok
+test_split_fixed_vp_changes_outcome_hand_oracle (test_qv.QVTests.test_split_fixed_vp_changes_outcome_hand_oracle) ... ok
+test_sqrt_interval_rational_oracle (test_qv.QVTests.test_sqrt_interval_rational_oracle) ... ok
+test_strict_zero_gap_boundary_two_sides (test_qv.QVTests.test_strict_zero_gap_boundary_two_sides) ... ok
+test_transformed_tie_with_distinct_raw_totals (test_qv.QVTests.test_transformed_tie_with_distinct_raw_totals) ... ok
+test_units_and_old_threshold_rejected (test_qv.QVTests.test_units_and_old_threshold_rejected) ... ok
+test_zero_vp_and_empty (test_qv.QVTests.test_zero_vp_and_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 2.158s
+
+OK
+
+COUNT=32

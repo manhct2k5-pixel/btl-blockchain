@@ -1,0 +1,25 @@
+{
+  "Monte_Carlo": false,
+  "attack_or_defense_simulated": false,
+  "behavior_tests": 49,
+  "committed_action_counts": {
+    "KEEP": 2,
+    "REPLACE": 1,
+    "VOTE": 3,
+    "WAIT": 3
+  },
+  "empirical_behavior_validation": false,
+  "errors": 0,
+  "failures": 0,
+  "historical_predictions_evaluated": 0,
+  "identical_output_files": 8,
+  "initialization_api_modified": false,
+  "initialization_regression_tests": 33,
+  "network_disabled_during_runs": true,
+  "protected_prior_files_unchanged": 1350,
+  "real_wallets_behavior_simulated": 0,
+  "synthetic_agents": 4,
+  "synthetic_contexts": 5,
+  "synthetic_decisions": 9,
+  "synthetic_proposals": 2
+}

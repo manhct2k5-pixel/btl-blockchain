@@ -1,0 +1,17 @@
+{
+  "code_hash": "75530b0a1b6807274b76dfc3207a7d12f1d7735c57de0fdf94853799f1bec223",
+  "contract_hash": "c72eaab7612c5d4e704dac2589921d5f0f606f03b5f82d066ae6ebaf208374d0",
+  "status": "PASSED",
+  "tests": {
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "pilot": 30,
+    "qv": 32,
+    "token_weighted": 31,
+    "ve_cap": 52
+  }
+}

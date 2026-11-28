@@ -1,0 +1,38 @@
+{
+  "early_checkpoints": {
+    "2021_05": {
+      "sha": "381434bafc270e4980ce3d1b7106c8275ce9b035",
+      "date": "2021-05-23T15:22:20Z",
+      "cutoff": "2021-05-24T15:29:03Z"
+    },
+    "2021_06": {
+      "sha": "19534cdfda9ba8db9f40fca1593a46d9646bcfca",
+      "date": "2021-06-03T16:41:23Z",
+      "cutoff": "2021-06-03T19:05:28Z"
+    },
+    "2021_07": {
+      "sha": "348efebe223c9cb1b1ca62ee33ab666001cb107e",
+      "date": "2021-07-20T18:57:00Z",
+      "cutoff": "2021-07-20T22:47:38Z"
+    }
+  },
+  "release_0_4_82": {
+    "gitHead": "99c649c9c0cc96edb1f150045b3cf92a9d9cc744",
+    "version": "0.4.82",
+    "dist": {
+      "shasum": "5e37e7075fbacba9e4bed0fcc67461bf9f9d5751",
+      "tarball": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+      "fileCount": 63,
+      "integrity": "sha512-JQPemFSPST+z4TPkpUTpzGzXJPJemp/xuDd2VY8btw7/SWtBZ+LupuLfzrNQzssELr0I5GkJJwUX5yyphnWuDg==",
+      "signatures": [
+        {
+          "sig": "MEYCIQDckKMQWr2C2YoDAdPBn6rhdxAlp6xisEzJ43nknk0JsQIhAIHWyIL9CRjLtqfdlMhiis7BPtQM1QrlVdAq4Dz3hTAE",
+          "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+        }
+      ],
+      "unpackedSize": 1378611,
+      "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkTV6lACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp0Wg/6A7hSIEhCKVYHwnDxvmumJvTsoI1ame1000tRJE3c308FjSjL\r\nu9SIv2RTC9yrmZU1T9xWkU29SwbIFKWa8gipXeWOj30PCZis/XXkm7v7DFcf\r\nH0JPOneqWtYD870FcJgNe8PRVircfcOiML4YsHo63yyTwGFX/D9diPGtCcPA\r\nGdD+P/Jvc37sgcDgW65Q8z+6qV+iLogBui2RGhsTRpQvP9fx25njadaRy2ER\r\nLOqYOb2M2cAUWFVT75Y2jfCiVUrvl60mUbxYepc2jJJVGnqfi7UiPvzyBXn9\r\n+vDVWZczQRgYQCLLBJCHgD2hvhu4n8kc7B2oNVoM5jvPlJwTN1cB3e3Lb1TW\r\nXkUTPjv9A1o1c6bUd2c1SuxE0/ylr+TeF2Oe9pUxZoqHSwF2xyyid9bDHASv\r\nalpXEYoL45a3C+GN4aN9zqOCxxvs6yC0o7t8B9eTw2DldWYUvbtG24FzQB0v\r\nrRpDtVD8aNmi0a3/XkTpISi/Uz16mQJRx+t50S5hVkEVpXrAl74xrw9uAiho\r\nIVSwYA7oFVYFksflYQwjTyqnRiQYtcfpx9NDhaVz2BZMSqLhcBnn0xTXaXkP\r\nxGG6HZRRbcGZtG99VH5WqisS5khPm9KQ4GP+4ZDxNhEd/A1JgncBkyg+VSsf\r\n+rnUVWGxDZcfbps/TLaMu0da/uLAhrFpt5M=\r\n=GHi3\r\n-----END PGP SIGNATURE-----\r\n"
+    }
+  },
+  "deployment_verified": false
+}

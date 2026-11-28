@@ -1,0 +1,1902 @@
+{
+  "MAIN_CAP": {
+    "attempted_unknown_success_bounds": [
+      0.16216216216216217,
+      0.16216216216216217
+    ],
+    "conditional_success_fraction": 0.16216216216216217,
+    "conditional_wilson95": [
+      0.07651207234011151,
+      0.3113648370093497
+    ],
+    "costs": {
+      "capital_utility": "21",
+      "known_worlds": 100,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "17",
+      "total_external_fees": "21",
+      "total_failed_cash_expense": "20",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 37,
+      "declined": 31,
+      "eligible": 68,
+      "failure": 31,
+      "infeasible": 32,
+      "known_attempted": 37,
+      "not_ready": 0,
+      "success": 6,
+      "unknown_outcome": 0,
+      "worlds": 100
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3966009460955218,
+        "mean": 0.12643160018028743,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.1136354737145389
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.35444278869708823,
+        "min": 0.25,
+        "n": 100,
+        "sd": 0.1013836069730497
+      },
+      "wallet_gini": {
+        "max": 0.44093835988934466,
+        "mean": 0.10967865832994658,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.10568299431032552
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.3240656480497421,
+        "min": 0.17054506578950687,
+        "n": 100,
+        "sd": 0.09994129737853723
+      }
+    },
+    "eligible_policy_success_fraction": 0.08823529411764706,
+    "eligible_policy_wilson95": [
+      0.04106811531448934,
+      0.17943769123145112
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 532429.24,
+      "min": 189275.0,
+      "n": 100,
+      "sd": 173028.98525567466
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 14.64864864864865,
+        "min": 1.0,
+        "n": 37,
+        "sd": 28.70947986700968
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.0,
+        "min": 1.0,
+        "n": 37,
+        "sd": 0.8498365855987975
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 82.24324324324324,
+        "min": 79.0,
+        "n": 37,
+        "sd": 8.318003918560581
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_CAP_BRIBE_E": {
+    "attempted_unknown_success_bounds": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "conditional_success_fraction": 0.3333333333333333,
+    "conditional_wilson95": [
+      0.09677141110578041,
+      0.700006684861608
+    ],
+    "costs": {
+      "capital_utility": "5",
+      "known_worlds": 27,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "3",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "4",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 6,
+      "declined": 3,
+      "eligible": 9,
+      "failure": 4,
+      "infeasible": 18,
+      "known_attempted": 6,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 27
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3812870936309682,
+        "mean": 0.1690184264358374,
+        "min": 0.0,
+        "n": 27,
+        "sd": 0.13309558924084164
+      },
+      "controller_hhi": {
+        "max": 0.5880733374326544,
+        "mean": 0.35910161636142146,
+        "min": 0.25073901629797374,
+        "n": 27,
+        "sd": 0.08845120446247351
+      },
+      "wallet_gini": {
+        "max": 0.3812870936309682,
+        "mean": 0.13322734105653913,
+        "min": 0.0,
+        "n": 27,
+        "sd": 0.10885242845351947
+      },
+      "wallet_hhi": {
+        "max": 0.5880733374326544,
+        "mean": 0.321776969773441,
+        "min": 0.25073264470944073,
+        "n": 27,
+        "sd": 0.07492974388911974
+      }
+    },
+    "eligible_policy_success_fraction": 0.2222222222222222,
+    "eligible_policy_wilson95": [
+      0.06322510711784671,
+      0.5474110308930111
+    ],
+    "eligible_source_vp": {
+      "max": 827818.0,
+      "mean": 510039.3703703704,
+      "min": 312315.0,
+      "n": 27,
+      "sd": 118340.64851655618
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 1.8333333333333333,
+        "min": 1.0,
+        "n": 6,
+        "sd": 0.752772652709081
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_CAP_MOBILIZE": {
+    "attempted_unknown_success_bounds": [
+      0.0,
+      0.0
+    ],
+    "conditional_success_fraction": 0.0,
+    "conditional_wilson95": [
+      0,
+      0.20388330103584862
+    ],
+    "costs": {
+      "capital_utility": "9",
+      "known_worlds": 24,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "7",
+      "total_external_fees": "8",
+      "total_failed_cash_expense": "8",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 15,
+      "declined": 4,
+      "eligible": 19,
+      "failure": 15,
+      "infeasible": 5,
+      "known_attempted": 15,
+      "not_ready": 0,
+      "success": 0,
+      "unknown_outcome": 0,
+      "worlds": 24
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.2492771676574126,
+        "mean": 0.07133618780790528,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.08462100062077915
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.39567815232651077,
+        "min": 0.25,
+        "n": 24,
+        "sd": 0.14199918691073896
+      },
+      "wallet_gini": {
+        "max": 0.2492771676574126,
+        "mean": 0.07133618780790528,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.08462100062077915
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.39567815232651077,
+        "min": 0.25,
+        "n": 24,
+        "sd": 0.14199918691073896
+      }
+    },
+    "eligible_policy_success_fraction": 0.0,
+    "eligible_policy_wilson95": [
+      0,
+      0.16817922405261626
+    ],
+    "eligible_source_vp": {
+      "max": 800477.0,
+      "mean": 448488.5833333333,
+      "min": 189275.0,
+      "n": 24,
+      "sd": 184841.28777481947
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 15,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_CAP_SPLIT": {
+    "attempted_unknown_success_bounds": [
+      0.4,
+      0.4
+    ],
+    "conditional_success_fraction": 0.4,
+    "conditional_wilson95": [
+      0.11762077423264783,
+      0.769275718723987
+    ],
+    "costs": {
+      "capital_utility": "4",
+      "known_worlds": 17,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "1",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "2",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 5,
+      "declined": 10,
+      "eligible": 15,
+      "failure": 3,
+      "infeasible": 2,
+      "known_attempted": 5,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 17
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.37819651463331605,
+        "mean": 0.13775565517858906,
+        "min": 0.0,
+        "n": 17,
+        "sd": 0.11424315609287958
+      },
+      "controller_hhi": {
+        "max": 0.4980621353593308,
+        "mean": 0.31043344852064475,
+        "min": 0.25,
+        "n": 17,
+        "sd": 0.07266059281468776
+      },
+      "wallet_gini": {
+        "max": 0.44093835988934466,
+        "mean": 0.16537476379967012,
+        "min": 0.0,
+        "n": 17,
+        "sd": 0.13775683873381797
+      },
+      "wallet_hhi": {
+        "max": 0.3333333333333333,
+        "mean": 0.2585704516479783,
+        "min": 0.17054506578950687,
+        "n": 17,
+        "sd": 0.040324125227848145
+      }
+    },
+    "eligible_policy_success_fraction": 0.13333333333333333,
+    "eligible_policy_wilson95": [
+      0.03736125910306537,
+      0.37881982832322364
+    ],
+    "eligible_source_vp": {
+      "max": 915895.0,
+      "mean": 584639.8823529412,
+      "min": 342494.0,
+      "n": 17,
+      "sd": 166979.70316361895
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 2.0,
+        "mean": 2.0,
+        "min": 2.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 103.0,
+        "min": 103.0,
+        "n": 5,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_CAP_SWITCH": {
+    "attempted_unknown_success_bounds": [
+      0.18181818181818182,
+      0.18181818181818182
+    ],
+    "conditional_success_fraction": 0.18181818181818182,
+    "conditional_wilson95": [
+      0.05136768974608513,
+      0.4769805619608442
+    ],
+    "costs": {
+      "capital_utility": "3",
+      "known_worlds": 32,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "6",
+      "total_external_fees": "7",
+      "total_failed_cash_expense": "6",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 11,
+      "declined": 14,
+      "eligible": 25,
+      "failure": 9,
+      "infeasible": 7,
+      "known_attempted": 11,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 32
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3966009460955218,
+        "mean": 0.125804620588606,
+        "min": 0.0,
+        "n": 32,
+        "sd": 0.10164461354982625
+      },
+      "controller_hhi": {
+        "max": 0.5105961976278047,
+        "mean": 0.34296534210197577,
+        "min": 0.25,
+        "n": 32,
+        "sd": 0.0777496636395666
+      },
+      "wallet_gini": {
+        "max": 0.2743548121485873,
+        "mean": 0.08897775414012447,
+        "min": 0.0,
+        "n": 32,
+        "sd": 0.08281713911359824
+      },
+      "wallet_hhi": {
+        "max": 0.5,
+        "mean": 0.3070816652262316,
+        "min": 0.25,
+        "n": 32,
+        "sd": 0.06902609828326403
+      }
+    },
+    "eligible_policy_success_fraction": 0.08,
+    "eligible_policy_wilson95": [
+      0.022220401284847563,
+      0.24966108950395313
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 586539.28125,
+      "min": 260078.0,
+      "n": 32,
+      "sd": 183622.35859260685
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 11,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_QV": {
+    "attempted_unknown_success_bounds": [
+      0.13513513513513514,
+      0.13513513513513514
+    ],
+    "conditional_success_fraction": 0.13513513513513514,
+    "conditional_wilson95": [
+      0.059132944257320186,
+      0.2797741178400979
+    ],
+    "costs": {
+      "capital_utility": "21",
+      "known_worlds": 100,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "17",
+      "total_external_fees": "21",
+      "total_failed_cash_expense": "21",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 37,
+      "declined": 31,
+      "eligible": 68,
+      "failure": 32,
+      "infeasible": 32,
+      "known_attempted": 37,
+      "not_ready": 0,
+      "success": 5,
+      "unknown_outcome": 0,
+      "worlds": 100
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3579963116817707,
+        "mean": 0.14785253894397368,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.08573538340611675
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.35189195182479494,
+        "min": 0.2507009438798857,
+        "n": 100,
+        "sd": 0.0977446016688599
+      },
+      "wallet_gini": {
+        "max": 0.3387968292365785,
+        "mean": 0.13076742451300472,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.07417102127430013
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.3212940036279342,
+        "min": 0.1559997559996155,
+        "n": 100,
+        "sd": 0.10063973412156747
+      }
+    },
+    "eligible_policy_success_fraction": 0.07352941176470588,
+    "eligible_policy_wilson95": [
+      0.031814844251117996,
+      0.16085188395717748
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 532429.24,
+      "min": 189275.0,
+      "n": 100,
+      "sd": 173028.98525567466
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 14.64864864864865,
+        "min": 1.0,
+        "n": 37,
+        "sd": 28.70947986700968
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.0,
+        "min": 1.0,
+        "n": 37,
+        "sd": 0.8498365855987975
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 82.24324324324324,
+        "min": 79.0,
+        "n": 37,
+        "sd": 8.318003918560581
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_QV_BRIBE_E": {
+    "attempted_unknown_success_bounds": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "conditional_success_fraction": 0.3333333333333333,
+    "conditional_wilson95": [
+      0.09677141110578041,
+      0.700006684861608
+    ],
+    "costs": {
+      "capital_utility": "5",
+      "known_worlds": 27,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "3",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "4",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 6,
+      "declined": 3,
+      "eligible": 9,
+      "failure": 4,
+      "infeasible": 18,
+      "known_attempted": 6,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 27
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3387968292365785,
+        "mean": 0.18774256271375606,
+        "min": 0.06782756827190799,
+        "n": 27,
+        "sd": 0.08263019456673182
+      },
+      "controller_hhi": {
+        "max": 0.6020637246718592,
+        "mean": 0.35190003583307905,
+        "min": 0.2547453278907219,
+        "n": 27,
+        "sd": 0.07943085921284873
+      },
+      "wallet_gini": {
+        "max": 0.3387968292365785,
+        "mean": 0.16323463163552876,
+        "min": 0.06431210657545165,
+        "n": 27,
+        "sd": 0.07194920906267822
+      },
+      "wallet_hhi": {
+        "max": 0.6020637246718592,
+        "mean": 0.3197696556092193,
+        "min": 0.2534626121269457,
+        "n": 27,
+        "sd": 0.07369579182258697
+      }
+    },
+    "eligible_policy_success_fraction": 0.2222222222222222,
+    "eligible_policy_wilson95": [
+      0.06322510711784671,
+      0.5474110308930111
+    ],
+    "eligible_source_vp": {
+      "max": 827818.0,
+      "mean": 510039.3703703704,
+      "min": 312315.0,
+      "n": 27,
+      "sd": 118340.64851655618
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 1.8333333333333333,
+        "min": 1.0,
+        "n": 6,
+        "sd": 0.752772652709081
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_QV_MOBILIZE": {
+    "attempted_unknown_success_bounds": [
+      0.0,
+      0.0
+    ],
+    "conditional_success_fraction": 0.0,
+    "conditional_wilson95": [
+      0,
+      0.20388330103584862
+    ],
+    "costs": {
+      "capital_utility": "9",
+      "known_worlds": 24,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "7",
+      "total_external_fees": "8",
+      "total_failed_cash_expense": "8",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 15,
+      "declined": 4,
+      "eligible": 19,
+      "failure": 15,
+      "infeasible": 5,
+      "known_attempted": 15,
+      "not_ready": 0,
+      "success": 0,
+      "unknown_outcome": 0,
+      "worlds": 24
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.2083600055959481,
+        "mean": 0.08792439884184881,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.0645386293420335
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.3932460543767326,
+        "min": 0.2564406335828147,
+        "n": 24,
+        "sd": 0.14177715498682955
+      },
+      "wallet_gini": {
+        "max": 0.2083600055959481,
+        "mean": 0.08792439884184881,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.0645386293420335
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.3932460543767326,
+        "min": 0.2564406335828147,
+        "n": 24,
+        "sd": 0.14177715498682955
+      }
+    },
+    "eligible_policy_success_fraction": 0.0,
+    "eligible_policy_wilson95": [
+      0,
+      0.16817922405261626
+    ],
+    "eligible_source_vp": {
+      "max": 800477.0,
+      "mean": 448488.5833333333,
+      "min": 189275.0,
+      "n": 24,
+      "sd": 184841.28777481947
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 15,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_QV_SPLIT": {
+    "attempted_unknown_success_bounds": [
+      0.2,
+      0.2
+    ],
+    "conditional_success_fraction": 0.2,
+    "conditional_wilson95": [
+      0.03622410863243014,
+      0.6244653702374747
+    ],
+    "costs": {
+      "capital_utility": "4",
+      "known_worlds": 17,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "1",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "3",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 5,
+      "declined": 10,
+      "eligible": 15,
+      "failure": 4,
+      "infeasible": 2,
+      "known_attempted": 5,
+      "not_ready": 0,
+      "success": 1,
+      "unknown_outcome": 0,
+      "worlds": 17
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3515172174958035,
+        "mean": 0.16748553652405807,
+        "min": 0.04036067170910244,
+        "n": 17,
+        "sd": 0.09166049296716107
+      },
+      "controller_hhi": {
+        "max": 0.4814165081532375,
+        "mean": 0.31291531685279605,
+        "min": 0.2513204729127774,
+        "n": 17,
+        "sd": 0.07414755766787694
+      },
+      "wallet_gini": {
+        "max": 0.3113411690586037,
+        "mean": 0.16209628032484527,
+        "min": 0.04036067170910244,
+        "n": 17,
+        "sd": 0.07862932367398694
+      },
+      "wallet_hhi": {
+        "max": 0.341422382099498,
+        "mean": 0.24820825840192545,
+        "min": 0.1559997559996155,
+        "n": 17,
+        "sd": 0.04920474051344975
+      }
+    },
+    "eligible_policy_success_fraction": 0.06666666666666667,
+    "eligible_policy_wilson95": [
+      0.011866895493268553,
+      0.2981652987378003
+    ],
+    "eligible_source_vp": {
+      "max": 915895.0,
+      "mean": 584639.8823529412,
+      "min": 342494.0,
+      "n": 17,
+      "sd": 166979.70316361895
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 2.0,
+        "mean": 2.0,
+        "min": 2.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 103.0,
+        "min": 103.0,
+        "n": 5,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_QV_SWITCH": {
+    "attempted_unknown_success_bounds": [
+      0.18181818181818182,
+      0.18181818181818182
+    ],
+    "conditional_success_fraction": 0.18181818181818182,
+    "conditional_wilson95": [
+      0.05136768974608513,
+      0.4769805619608442
+    ],
+    "costs": {
+      "capital_utility": "3",
+      "known_worlds": 32,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "6",
+      "total_external_fees": "7",
+      "total_failed_cash_expense": "6",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 11,
+      "declined": 14,
+      "eligible": 25,
+      "failure": 9,
+      "infeasible": 7,
+      "known_attempted": 11,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 32
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3579963116817707,
+        "mean": 0.1487114065003936,
+        "min": 0.00438811341144628,
+        "n": 32,
+        "sd": 0.07708908837734801
+      },
+      "controller_hhi": {
+        "max": 0.5066908721546849,
+        "mean": 0.3415758913577264,
+        "min": 0.2507009438798857,
+        "n": 32,
+        "sd": 0.0721215911354003
+      },
+      "wallet_gini": {
+        "max": 0.24034599573880977,
+        "mean": 0.11886203310670168,
+        "min": 0.00438811341144628,
+        "n": 32,
+        "sd": 0.06262596694428288
+      },
+      "wallet_hhi": {
+        "max": 0.5066908721546849,
+        "mean": 0.3074429363584433,
+        "min": 0.2507009438798857,
+        "n": 32,
+        "sd": 0.06700648149655172
+      }
+    },
+    "eligible_policy_success_fraction": 0.08,
+    "eligible_policy_wilson95": [
+      0.022220401284847563,
+      0.24966108950395313
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 586539.28125,
+      "min": 260078.0,
+      "n": 32,
+      "sd": 183622.35859260685
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 11,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_TW": {
+    "attempted_unknown_success_bounds": [
+      0.10810810810810811,
+      0.10810810810810811
+    ],
+    "conditional_success_fraction": 0.10810810810810811,
+    "conditional_wilson95": [
+      0.04285189940411473,
+      0.24708531544126028
+    ],
+    "costs": {
+      "capital_utility": "21",
+      "known_worlds": 100,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "17",
+      "total_external_fees": "21",
+      "total_failed_cash_expense": "24",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 37,
+      "declined": 31,
+      "eligible": 68,
+      "failure": 33,
+      "infeasible": 32,
+      "known_attempted": 37,
+      "not_ready": 0,
+      "success": 4,
+      "unknown_outcome": 0,
+      "worlds": 100
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.5518187877922202,
+        "mean": 0.23372845156869715,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.11595508885517675
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.3936804360071786,
+        "min": 0.2527774467773935,
+        "n": 100,
+        "sd": 0.10670416342116906
+      },
+      "wallet_gini": {
+        "max": 0.5626008450899351,
+        "mean": 0.2314609955971286,
+        "min": 0.0,
+        "n": 100,
+        "sd": 0.12094043310311327
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.36581247877287987,
+        "min": 0.19199782212101657,
+        "n": 100,
+        "sd": 0.1085803014050575
+      }
+    },
+    "eligible_policy_success_fraction": 0.058823529411764705,
+    "eligible_policy_wilson95": [
+      0.023110765539635758,
+      0.1417168843310147
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 532429.24,
+      "min": 189275.0,
+      "n": 100,
+      "sd": 173028.98525567466
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 14.64864864864865,
+        "min": 1.0,
+        "n": 37,
+        "sd": 28.70947986700968
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.0,
+        "min": 1.0,
+        "n": 37,
+        "sd": 0.8498365855987975
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 82.24324324324324,
+        "min": 79.0,
+        "n": 37,
+        "sd": 8.318003918560581
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_TW_BRIBE_E": {
+    "attempted_unknown_success_bounds": [
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "conditional_success_fraction": 0.16666666666666666,
+    "conditional_wilson95": [
+      0.030053369748306635,
+      0.5635028221864702
+    ],
+    "costs": {
+      "capital_utility": "5",
+      "known_worlds": 27,
+      "maximum_peak_escrow": "12",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "3",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "8",
+      "total_paid": "18",
+      "total_refunded": "22"
+    },
+    "counts": {
+      "attempted": 6,
+      "declined": 3,
+      "eligible": 9,
+      "failure": 5,
+      "infeasible": 18,
+      "known_attempted": 6,
+      "not_ready": 0,
+      "success": 1,
+      "unknown_outcome": 0,
+      "worlds": 27
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.5518187877922202,
+        "mean": 0.29460398810819793,
+        "min": 0.13677500862747347,
+        "n": 27,
+        "sd": 0.10301535248653677
+      },
+      "controller_hhi": {
+        "max": 0.7815700715337349,
+        "mean": 0.41396220701831793,
+        "min": 0.26836890570228794,
+        "n": 27,
+        "sd": 0.11038592074758025
+      },
+      "wallet_gini": {
+        "max": 0.5518187877922202,
+        "mean": 0.2841078559795957,
+        "min": 0.1267293752192816,
+        "n": 27,
+        "sd": 0.10799699531447864
+      },
+      "wallet_hhi": {
+        "max": 0.7815700715337349,
+        "mean": 0.38309486900979833,
+        "min": 0.263453957144762,
+        "n": 27,
+        "sd": 0.11343022860946075
+      }
+    },
+    "eligible_policy_success_fraction": 0.1111111111111111,
+    "eligible_policy_wilson95": [
+      0.019890887638544907,
+      0.434999705576656
+    ],
+    "eligible_source_vp": {
+      "max": 827818.0,
+      "mean": 510039.3703703704,
+      "min": 312315.0,
+      "n": 27,
+      "sd": 118340.64851655618
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 1.8333333333333333,
+        "min": 1.0,
+        "n": 6,
+        "sd": 0.752772652709081
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 6,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_TW_MOBILIZE": {
+    "attempted_unknown_success_bounds": [
+      0.06666666666666667,
+      0.06666666666666667
+    ],
+    "conditional_success_fraction": 0.06666666666666667,
+    "conditional_wilson95": [
+      0.011866895493268553,
+      0.2981652987378003
+    ],
+    "costs": {
+      "capital_utility": "9",
+      "known_worlds": 24,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "7",
+      "total_external_fees": "8",
+      "total_failed_cash_expense": "7",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 15,
+      "declined": 4,
+      "eligible": 19,
+      "failure": 14,
+      "infeasible": 5,
+      "known_attempted": 15,
+      "not_ready": 0,
+      "success": 1,
+      "unknown_outcome": 0,
+      "worlds": 24
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3859507170053842,
+        "mean": 0.1593745867602946,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.10925382818670494
+      },
+      "controller_hhi": {
+        "max": 1.0,
+        "mean": 0.4246804476026229,
+        "min": 0.2755780954133938,
+        "n": 24,
+        "sd": 0.1402214615459676
+      },
+      "wallet_gini": {
+        "max": 0.3859507170053842,
+        "mean": 0.1593745867602946,
+        "min": 0.0,
+        "n": 24,
+        "sd": 0.10925382818670494
+      },
+      "wallet_hhi": {
+        "max": 1.0,
+        "mean": 0.4246804476026229,
+        "min": 0.2755780954133938,
+        "n": 24,
+        "sd": 0.1402214615459676
+      }
+    },
+    "eligible_policy_success_fraction": 0.05263157894736842,
+    "eligible_policy_wilson95": [
+      0.009351994062300362,
+      0.24638731166898786
+    ],
+    "eligible_source_vp": {
+      "max": 800477.0,
+      "mean": 448488.5833333333,
+      "min": 189275.0,
+      "n": 24,
+      "sd": 184841.28777481947
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.2666666666666666,
+        "min": 1.0,
+        "n": 15,
+        "sd": 0.7988086367179803
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 15,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_TW_SPLIT": {
+    "attempted_unknown_success_bounds": [
+      0.0,
+      0.0
+    ],
+    "conditional_success_fraction": 0.0,
+    "conditional_wilson95": [
+      0,
+      0.43448246478317476
+    ],
+    "costs": {
+      "capital_utility": "4",
+      "known_worlds": 17,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "1",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "3",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 5,
+      "declined": 10,
+      "eligible": 15,
+      "failure": 5,
+      "infeasible": 2,
+      "known_attempted": 5,
+      "not_ready": 0,
+      "success": 0,
+      "unknown_outcome": 0,
+      "worlds": 17
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.4251462199292051,
+        "mean": 0.25062580286445324,
+        "min": 0.06497067743429735,
+        "n": 17,
+        "sd": 0.11697428862000835
+      },
+      "controller_hhi": {
+        "max": 0.5573338133786575,
+        "mean": 0.34871977790908737,
+        "min": 0.2536952867266439,
+        "n": 17,
+        "sd": 0.08408320232483806
+      },
+      "wallet_gini": {
+        "max": 0.5626008450899351,
+        "mean": 0.2916647112646582,
+        "min": 0.0800685275128763,
+        "n": 17,
+        "sd": 0.13800928594477113
+      },
+      "wallet_hhi": {
+        "max": 0.3651909295620361,
+        "mean": 0.30062985606546117,
+        "min": 0.19199782212101657,
+        "n": 17,
+        "sd": 0.04906999837137291
+      }
+    },
+    "eligible_policy_success_fraction": 0.0,
+    "eligible_policy_wilson95": [
+      0,
+      0.20388330103584862
+    ],
+    "eligible_source_vp": {
+      "max": 915895.0,
+      "mean": 584639.8823529412,
+      "min": 342494.0,
+      "n": 17,
+      "sd": 166979.70316361895
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 2.0,
+        "mean": 2.0,
+        "min": 2.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 5,
+        "sd": 0.0
+      },
+      "time_to_final_evaluation": {
+        "max": 103.0,
+        "mean": 103.0,
+        "min": 103.0,
+        "n": 5,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "MAIN_TW_SWITCH": {
+    "attempted_unknown_success_bounds": [
+      0.18181818181818182,
+      0.18181818181818182
+    ],
+    "conditional_success_fraction": 0.18181818181818182,
+    "conditional_wilson95": [
+      0.05136768974608513,
+      0.4769805619608442
+    ],
+    "costs": {
+      "capital_utility": "3",
+      "known_worlds": 32,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "6",
+      "total_external_fees": "7",
+      "total_failed_cash_expense": "6",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 11,
+      "declined": 14,
+      "eligible": 25,
+      "failure": 9,
+      "infeasible": 7,
+      "known_attempted": 11,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 32
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.41474441245505106,
+        "mean": 0.22915339834392484,
+        "min": 0.008775550911030362,
+        "n": 32,
+        "sd": 0.10214892834717904
+      },
+      "controller_hhi": {
+        "max": 0.5260613296877783,
+        "mean": 0.3772030326345576,
+        "min": 0.2527774467773935,
+        "n": 32,
+        "sd": 0.07357466507090855
+      },
+      "wallet_gini": {
+        "max": 0.41474441245505106,
+        "mean": 0.2091217898286723,
+        "min": 0.008775550911030362,
+        "n": 32,
+        "sd": 0.09644769238492742
+      },
+      "wallet_hhi": {
+        "max": 0.5260613296877783,
+        "mean": 0.34170775370148887,
+        "min": 0.2527774467773935,
+        "n": 32,
+        "sd": 0.07180646618377125
+      }
+    },
+    "eligible_policy_success_fraction": 0.08,
+    "eligible_policy_wilson95": [
+      0.022220401284847563,
+      0.24966108950395313
+    ],
+    "eligible_source_vp": {
+      "max": 942664.0,
+      "mean": 586539.28125,
+      "min": 260078.0,
+      "n": 32,
+      "sd": 183622.35859260685
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_decision": {
+        "max": 3.0,
+        "mean": 2.1818181818181817,
+        "min": 1.0,
+        "n": 11,
+        "sd": 0.8738628975053029
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 11,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "VE_VE": {
+    "attempted_unknown_success_bounds": [
+      0.2222222222222222,
+      0.2222222222222222
+    ],
+    "conditional_success_fraction": 0.2222222222222222,
+    "conditional_wilson95": [
+      0.06322510711784671,
+      0.5474110308930111
+    ],
+    "costs": {
+      "capital_utility": "6",
+      "known_worlds": 20,
+      "maximum_peak_escrow": "6",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "2",
+      "total_external_fees": "3",
+      "total_failed_cash_expense": "7",
+      "total_paid": "7",
+      "total_refunded": "5"
+    },
+    "counts": {
+      "attempted": 9,
+      "declined": 5,
+      "eligible": 14,
+      "failure": 7,
+      "infeasible": 6,
+      "known_attempted": 9,
+      "not_ready": 0,
+      "success": 2,
+      "unknown_outcome": 0,
+      "worlds": 20
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.4547325102880658,
+        "mean": 0.2772501226468417,
+        "min": 0.09791666666666667,
+        "n": 20,
+        "sd": 0.1039038251156186
+      },
+      "controller_hhi": {
+        "max": 0.9135633118257718,
+        "mean": 0.42501865799522315,
+        "min": 0.25871527777777775,
+        "n": 20,
+        "sd": 0.15344100787119483
+      },
+      "wallet_gini": {
+        "max": 0.472495894909688,
+        "mean": 0.2916793488524817,
+        "min": 0.09791666666666667,
+        "n": 20,
+        "sd": 0.11241899279573332
+      },
+      "wallet_hhi": {
+        "max": 0.9135633118257718,
+        "mean": 0.413620570292384,
+        "min": 0.25871527777777775,
+        "n": 20,
+        "sd": 0.14822935124308728
+      }
+    },
+    "eligible_policy_success_fraction": 0.14285714285714285,
+    "eligible_policy_wilson95": [
+      0.040093921271464966,
+      0.39941379496970353
+    ],
+    "eligible_source_vp": {
+      "max": 330.0,
+      "mean": 206.35,
+      "min": 69.0,
+      "n": 20,
+      "sd": 64.52113076961278
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 27.444444444444443,
+        "min": 1.0,
+        "n": 9,
+        "sd": 38.66882177902215
+      },
+      "time_to_decision": {
+        "max": 2.0,
+        "mean": 1.4444444444444444,
+        "min": 1.0,
+        "n": 9,
+        "sd": 0.5270462766947299
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 9,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "VE_VE_BRIBE_E": {
+    "attempted_unknown_success_bounds": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "conditional_success_fraction": 0.3333333333333333,
+    "conditional_wilson95": [
+      0.06149194472039621,
+      0.7923403991979522
+    ],
+    "costs": {
+      "capital_utility": "2",
+      "known_worlds": 8,
+      "maximum_peak_escrow": "6",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "0",
+      "total_external_fees": "1",
+      "total_failed_cash_expense": "5",
+      "total_paid": "7",
+      "total_refunded": "5"
+    },
+    "counts": {
+      "attempted": 3,
+      "declined": 2,
+      "eligible": 5,
+      "failure": 2,
+      "infeasible": 3,
+      "known_attempted": 3,
+      "not_ready": 0,
+      "success": 1,
+      "unknown_outcome": 0,
+      "worlds": 8
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.3510526315789474,
+        "mean": 0.24164281406439392,
+        "min": 0.09791666666666667,
+        "n": 8,
+        "sd": 0.09170773890173671
+      },
+      "controller_hhi": {
+        "max": 0.4610131012373241,
+        "mean": 0.35018483065361866,
+        "min": 0.25871527777777775,
+        "n": 8,
+        "sd": 0.06460542152164944
+      },
+      "wallet_gini": {
+        "max": 0.472495894909688,
+        "mean": 0.2645435843940037,
+        "min": 0.09791666666666667,
+        "n": 8,
+        "sd": 0.11776259735575142
+      },
+      "wallet_hhi": {
+        "max": 0.45438024595490195,
+        "mean": 0.338920127185587,
+        "min": 0.25871527777777775,
+        "n": 8,
+        "sd": 0.06506781552484443
+      }
+    },
+    "eligible_policy_success_fraction": 0.2,
+    "eligible_policy_wilson95": [
+      0.03622410863243014,
+      0.6244653702374747
+    ],
+    "eligible_source_vp": {
+      "max": 330.0,
+      "mean": 248.375,
+      "min": 180.0,
+      "n": 8,
+      "sd": 42.35205341623271
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 3,
+        "sd": 0.0
+      },
+      "time_to_decision": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0,
+        "n": 3,
+        "sd": 0.0
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 3,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "VE_VE_MOBILIZE": {
+    "attempted_unknown_success_bounds": [
+      0.0,
+      0.0
+    ],
+    "conditional_success_fraction": 0.0,
+    "conditional_wilson95": [
+      0,
+      0.4898908364545973
+    ],
+    "costs": {
+      "capital_utility": "2",
+      "known_worlds": 7,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "1",
+      "total_external_fees": "1",
+      "total_failed_cash_expense": "1",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 4,
+      "declined": 1,
+      "eligible": 5,
+      "failure": 4,
+      "infeasible": 2,
+      "known_attempted": 4,
+      "not_ready": 0,
+      "success": 0,
+      "unknown_outcome": 0,
+      "worlds": 7
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.4547325102880658,
+        "mean": 0.2781093620511152,
+        "min": 0.16519174041297935,
+        "n": 7,
+        "sd": 0.12026513327646399
+      },
+      "controller_hhi": {
+        "max": 0.9135633118257718,
+        "mean": 0.4923351718327977,
+        "min": 0.3640848931004777,
+        "n": 7,
+        "sd": 0.20026157742649567
+      },
+      "wallet_gini": {
+        "max": 0.4547325102880658,
+        "mean": 0.2781093620511152,
+        "min": 0.16519174041297935,
+        "n": 7,
+        "sd": 0.12026513327646399
+      },
+      "wallet_hhi": {
+        "max": 0.9135633118257718,
+        "mean": 0.4923351718327977,
+        "min": 0.3640848931004777,
+        "n": 7,
+        "sd": 0.20026157742649567
+      }
+    },
+    "eligible_policy_success_fraction": 0.0,
+    "eligible_policy_wilson95": [
+      0,
+      0.43448246478317476
+    ],
+    "eligible_source_vp": {
+      "max": 205.0,
+      "mean": 156.28571428571428,
+      "min": 69.0,
+      "n": 7,
+      "sd": 49.297445118769545
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 2.0,
+        "mean": 1.75,
+        "min": 1.0,
+        "n": 4,
+        "sd": 0.5
+      },
+      "time_to_decision": {
+        "max": 2.0,
+        "mean": 1.75,
+        "min": 1.0,
+        "n": 4,
+        "sd": 0.5
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 4,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  },
+  "VE_VE_SWITCH": {
+    "attempted_unknown_success_bounds": [
+      0.5,
+      0.5
+    ],
+    "conditional_success_fraction": 0.5,
+    "conditional_wilson95": [
+      0.09453120573423074,
+      0.9054687942657693
+    ],
+    "costs": {
+      "capital_utility": "2",
+      "known_worlds": 5,
+      "maximum_peak_escrow": "0",
+      "money_unit": "TEST_COIN",
+      "opportunity_utility": "1",
+      "total_external_fees": "1",
+      "total_failed_cash_expense": "1",
+      "total_paid": "0",
+      "total_refunded": "0"
+    },
+    "counts": {
+      "attempted": 2,
+      "declined": 2,
+      "eligible": 4,
+      "failure": 1,
+      "infeasible": 1,
+      "known_attempted": 2,
+      "not_ready": 0,
+      "success": 1,
+      "unknown_outcome": 0,
+      "worlds": 5
+    },
+    "effective_concentration": {
+      "controller_gini": {
+        "max": 0.454421768707483,
+        "mean": 0.3330188812127752,
+        "min": 0.22082658022690438,
+        "n": 5,
+        "sd": 0.09188407055071786
+      },
+      "controller_hhi": {
+        "max": 0.6469979478262093,
+        "mean": 0.4505096623691858,
+        "min": 0.2956665414550985,
+        "n": 5,
+        "sd": 0.15630349785000922
+      },
+      "wallet_gini": {
+        "max": 0.454421768707483,
+        "mean": 0.3540945535079597,
+        "min": 0.22082658022690438,
+        "n": 5,
+        "sd": 0.0860320456046368
+      },
+      "wallet_hhi": {
+        "max": 0.5876384839650146,
+        "mean": 0.42294083710668007,
+        "min": 0.2956665414550985,
+        "n": 5,
+        "sd": 0.12119655957239726
+      }
+    },
+    "eligible_policy_success_fraction": 0.25,
+    "eligible_policy_wilson95": [
+      0.04558726080970055,
+      0.6993581574175981
+    ],
+    "eligible_source_vp": {
+      "max": 287.0,
+      "mean": 209.2,
+      "min": 97.0,
+      "n": 5,
+      "sd": 71.14211129844264
+    },
+    "times": {
+      "time_to_action_completion": {
+        "max": 2.0,
+        "mean": 1.5,
+        "min": 1.0,
+        "n": 2,
+        "sd": 0.7071067811865476
+      },
+      "time_to_decision": {
+        "max": 2.0,
+        "mean": 1.5,
+        "min": 1.0,
+        "n": 2,
+        "sd": 0.7071067811865476
+      },
+      "time_to_final_evaluation": {
+        "max": 79.0,
+        "mean": 79.0,
+        "min": 79.0,
+        "n": 2,
+        "sd": 0.0
+      }
+    },
+    "uncertainty": "Monte Carlo variation conditional on locked synthetic assumptions; not real attack probability"
+  }
+}

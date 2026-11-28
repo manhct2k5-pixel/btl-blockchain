@@ -1,0 +1,29 @@
+{
+  "Monte_Carlo": false,
+  "all_existing_test_files_executed": true,
+  "assessed": 943,
+  "attack_success_evaluated": false,
+  "byte_identical_result_files": 10,
+  "errors": 0,
+  "excluded": 80,
+  "failures": 0,
+  "frozen_behavior_trace_matches": true,
+  "historical_rows": 1023,
+  "historical_ve_assessed": 0,
+  "offline_full_runs": 2,
+  "prior_files_unchanged": 1491,
+  "sensitivity_analysis": false,
+  "strategic_response_modelled": false,
+  "test_counts": {
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "qv": 32,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "total_tests": 287,
+  "ve_synthetic_scenarios": 12
+}

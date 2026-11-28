@@ -1,0 +1,978 @@
+[
+  {
+    "file": "sources/strategies_commit_2023_04_30.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2023-04-30T23:59:59Z&per_page=1",
+    "http_status": 200,
+    "sha256": "69b47af4289440b94f92577c26cae247d0c465fd4b4525e891e17fcb3cce51fb",
+    "bytes": 4437,
+    "kind": "git_history",
+    "context": "source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:33:20.789682+00:00"
+  },
+  {
+    "file": "sources/erc20-balance-of_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "a788f2499d28a9ec9e0c7c60df9fc7e0a1f970ba68d0f4e1984337f730844b5d",
+    "bytes": 937,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:21.284254+00:00"
+  },
+  {
+    "file": "sources/erc721-with-multiplier_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/erc721-with-multiplier/index.ts",
+    "http_status": 200,
+    "sha256": "648885fe668444c74a36a3149fa363431ac99055898e33c056701ad4e7d4af7e",
+    "bytes": 798,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:21.735934+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "4b415a56fce983eaecf100f3e72728b5ac01c02a4fdf415aec983dd145b63afb",
+    "bytes": 2209,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:22.263618+00:00"
+  },
+  {
+    "file": "sources/multichain_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "151ff2a9772c37cf65f4b914a0e7a54c6b0b7a2cd7aa5af047e46e81d5d851c7",
+    "bytes": 1278,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:22.708938+00:00"
+  },
+  {
+    "file": "sources/delegation_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "49809581ef91ef199b7232011f92ecc26d70f3096e3ee59fb8e7223c18c11681",
+    "bytes": 1550,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:23.222202+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "5c92eca0d2984aba5af3d411882e4a4eeff5ae309a54ca10216a3b1547f5a5e7",
+    "bytes": 3006,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:23.735744+00:00"
+  },
+  {
+    "file": "sources/decentraland-rental-lessors_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/strategies/decentraland-rental-lessors/index.ts",
+    "http_status": 200,
+    "sha256": "9b4afad23e3ae651935d52a7238d021ef49e02a2f5ae59746f84d9389b20ec43",
+    "bytes": 6733,
+    "kind": "historical_strategy",
+    "context": "2023-04-30 repository checkpoint; deployed scoring version unknown",
+    "retrieved_at_utc": "2026-11-18T13:33:24.188926+00:00"
+  },
+  {
+    "file": "sources/src_utils.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/utils.ts",
+    "http_status": 200,
+    "sha256": "7dd95d9991ed45112c20ac0aae72c88521634890fc95cca802807b146955e81a",
+    "bytes": 2347,
+    "kind": "historical_dependency",
+    "context": "strategy import resolution",
+    "retrieved_at_utc": "2026-11-18T13:33:24.696237+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/utils/index.ts",
+    "kind": "historical_dependency",
+    "context": "strategy import resolution",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-18T13:33:25.223086+00:00"
+  },
+  {
+    "file": "sources/package.json",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/package.json",
+    "http_status": 200,
+    "sha256": "2a47a501fbb8362ae9e6f749f7f80fac2a45cd11fad90199b0670972bd838801",
+    "bytes": 2058,
+    "kind": "historical_dependency",
+    "context": "strategy import resolution",
+    "retrieved_at_utc": "2026-11-18T13:33:26.627121+00:00"
+  },
+  {
+    "file": "sources/geth_v1_11_5_api_backend.go",
+    "url": "https://raw.githubusercontent.com/ethereum/go-ethereum/v1.11.5/eth/api_backend.go",
+    "http_status": 200,
+    "sha256": "85c7ad67604122e348e3d0735b458978d1111a5af6343c616e3ab35b5eeb2452",
+    "bytes": 14121,
+    "kind": "execution_client",
+    "context": "reference implementation for block-tagged state; not proof of RPC provider software",
+    "retrieved_at_utc": "2026-11-18T13:33:27.060457+00:00"
+  },
+  {
+    "file": "sources/repo_commit_2021_05.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2021-05-24T15:29:03Z&per_page=1",
+    "http_status": 200,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "kind": "git_history",
+    "context": "2021-05-24T15:29:03Z source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:35:06.386559+00:00"
+  },
+  {
+    "file": "sources/repo_commit_2021_06.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2021-06-03T19:05:28Z&per_page=1",
+    "http_status": 200,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "kind": "git_history",
+    "context": "2021-06-03T19:05:28Z source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:35:06.865360+00:00"
+  },
+  {
+    "file": "sources/repo_commit_2021_07.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2021-07-20T22:47:38Z&per_page=1",
+    "http_status": 200,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "kind": "git_history",
+    "context": "2021-07-20T22:47:38Z source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:35:08.017866+00:00"
+  },
+  {
+    "file": "sources/repo_commit_2022_09.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2022-09-26T21:34:17Z&per_page=1",
+    "http_status": 200,
+    "sha256": "bbbc4aa6a7bbeafba4fff5668c7570a00aef862e2ac3b025cec188eaa11995e8",
+    "bytes": 4480,
+    "kind": "git_history",
+    "context": "2022-09-26T21:34:17Z source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:35:08.546539+00:00"
+  },
+  {
+    "file": "sources/repo_commit_2022_12.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?until=2022-12-19T20:08:55Z&per_page=1",
+    "http_status": 200,
+    "sha256": "332ee90ae4ded411dba1496e0350a4da68355d4b01fc16acc9722f0c46308227",
+    "bytes": 4539,
+    "kind": "git_history",
+    "context": "2022-12-19T20:08:55Z source checkpoint, not production deployment",
+    "retrieved_at_utc": "2026-11-18T13:35:09.119975+00:00"
+  },
+  {
+    "file": "sources/history_erc20-balance-of.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/erc20-balance-of/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "591711b6bcc56bb39af2c46c2c51c9a67a6d6efadb102e9547f6de26a1204d04",
+    "bytes": 16589,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:09.658221+00:00"
+  },
+  {
+    "file": "sources/erc20-balance-of_6b69b766bdef.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/6b69b766bdefdcabe5fd04443c2da3c2e8f57323/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "a788f2499d28a9ec9e0c7c60df9fc7e0a1f970ba68d0f4e1984337f730844b5d",
+    "bytes": 937,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-30T08:02:55Z",
+    "retrieved_at_utc": "2026-11-18T13:35:10.379068+00:00"
+  },
+  {
+    "file": "sources/erc20-balance-of_dd188c9c9941.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/dd188c9c994162c629c13c0908292c52c6bf7075/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "b13b002579290baf9f9dd6834e137df2d7c33e83ad8adc5e586a37a80e7b2153",
+    "bytes": 945,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-08T09:50:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:10.858831+00:00"
+  },
+  {
+    "file": "sources/erc20-balance-of_b6be3af9303e.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/b6be3af9303eaa53dfc3a5310413d2f3dd98640a/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "f7b3d639868408e9dffe60ebe70ca4db421a53c16dae81c00d0237df7dcd4931",
+    "bytes": 1027,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-06T09:49:18Z",
+    "retrieved_at_utc": "2026-11-18T13:35:11.293440+00:00"
+  },
+  {
+    "file": "sources/erc20-balance-of_3b11de40a51a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3b11de40a51a5b5db526cbdc07f965174a4e70c8/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "8750bf083b3ad98de422aa4be2d96b80204bd89ad322a09706a5cadc4edb06b8",
+    "bytes": 1096,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-02T11:50:16Z",
+    "retrieved_at_utc": "2026-11-18T13:35:11.888928+00:00"
+  },
+  {
+    "file": "sources/history_erc721-with-multiplier.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/erc721-with-multiplier/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "accd87e261d7b6067b486f3a2018d8f1eaef3c3e759ecaccad0dfe0db8d14dae",
+    "bytes": 11997,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:12.369384+00:00"
+  },
+  {
+    "file": "sources/erc721-with-multiplier_dd188c9c9941.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/dd188c9c994162c629c13c0908292c52c6bf7075/src/strategies/erc721-with-multiplier/index.ts",
+    "http_status": 200,
+    "sha256": "648885fe668444c74a36a3149fa363431ac99055898e33c056701ad4e7d4af7e",
+    "bytes": 798,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-08T09:50:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:12.819137+00:00"
+  },
+  {
+    "file": "sources/erc721-with-multiplier_b6be3af9303e.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/b6be3af9303eaa53dfc3a5310413d2f3dd98640a/src/strategies/erc721-with-multiplier/index.ts",
+    "http_status": 200,
+    "sha256": "e7842e66cccb1923dcbe754f42d4e99476e0d902c369b034876c55e1ef2e0632",
+    "bytes": 880,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-06T09:49:18Z",
+    "retrieved_at_utc": "2026-11-18T13:35:13.414395+00:00"
+  },
+  {
+    "file": "sources/erc721-with-multiplier_3b11de40a51a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3b11de40a51a5b5db526cbdc07f965174a4e70c8/src/strategies/erc721-with-multiplier/index.ts",
+    "http_status": 200,
+    "sha256": "a73466571611ec3c243f01eb294ebfa61281e26f538071a2165a592550a26a18",
+    "bytes": 949,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-02T11:50:16Z",
+    "retrieved_at_utc": "2026-11-18T13:35:13.874105+00:00"
+  },
+  {
+    "file": "sources/history_decentraland-estate-size.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/decentraland-estate-size/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "c4decf052b96ccab6fd95eb7c7641936f0c042a4c6fcef178a6006df05b62d10",
+    "bytes": 21303,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:14.486816+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_a74b0dde978c.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a74b0dde978c26dfa2683a3f1f2683cb5a38d5f6/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "4b415a56fce983eaecf100f3e72728b5ac01c02a4fdf415aec983dd145b63afb",
+    "bytes": 2209,
+    "kind": "historical_strategy_revision",
+    "context": "2022-10-26T18:15:23Z",
+    "retrieved_at_utc": "2026-11-18T13:35:15.073886+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_088155e62412.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/088155e62412fefe2aedaefe5c931bd0aa3c1e20/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "0f51080938f76fb67dcd560d1c3db6796c018d302c5068e87cf53e82f2c04ae6",
+    "bytes": 1768,
+    "kind": "historical_strategy_revision",
+    "context": "2022-05-22T18:01:46Z",
+    "retrieved_at_utc": "2026-11-18T13:35:15.518003+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_302e152ed8de.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/302e152ed8de00550493b71f41dbbef6b64477cf/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "5ca7cfdde0a0c99e9d1a348fefd5ebfe2c5b82b3ea98f82b28dce8676a475cb4",
+    "bytes": 1767,
+    "kind": "historical_strategy_revision",
+    "context": "2022-05-20T17:29:20Z",
+    "retrieved_at_utc": "2026-11-18T13:35:16.108918+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_dd188c9c9941.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/dd188c9c994162c629c13c0908292c52c6bf7075/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "d2996fdd8afe0312ddadbe612b904538aa64e524e3a207dd863221afb517080e",
+    "bytes": 1532,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-08T09:50:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:16.654993+00:00"
+  },
+  {
+    "file": "sources/decentraland-estate-size_3b11de40a51a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3b11de40a51a5b5db526cbdc07f965174a4e70c8/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "6643555bc50e78792d2f991ff42fe8dd446548346c563a5b372d16bed9c95f82",
+    "bytes": 1614,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-02T11:50:16Z",
+    "retrieved_at_utc": "2026-11-18T13:35:17.082440+00:00"
+  },
+  {
+    "file": "sources/history_multichain.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/multichain/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "c0884823b7427f1f6698b5bcf75d0292abbef31f149f1195d3618591cfaaba5e",
+    "bytes": 55703,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:17.764569+00:00"
+  },
+  {
+    "file": "sources/multichain_11036bde2b8f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/11036bde2b8ff2d4a08c80a85b5dd053d28b0901/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "151ff2a9772c37cf65f4b914a0e7a54c6b0b7a2cd7aa5af047e46e81d5d851c7",
+    "bytes": 1278,
+    "kind": "historical_strategy_revision",
+    "context": "2022-05-13T11:20:29Z",
+    "retrieved_at_utc": "2026-11-18T13:35:18.190569+00:00"
+  },
+  {
+    "file": "sources/multichain_e9f0dc376f2d.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/e9f0dc376f2deca59e9874ff123da256f4eb0691/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "8c76d3cff9b728c05b6e84887c7b7c97f20c58371e6960dd03527c950783d627",
+    "bytes": 1320,
+    "kind": "historical_strategy_revision",
+    "context": "2022-03-05T19:47:08Z",
+    "retrieved_at_utc": "2026-11-18T13:35:18.645085+00:00"
+  },
+  {
+    "file": "sources/multichain_039d0b743f17.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/039d0b743f174a94c9dfc4d4c31ddd9bb654dea1/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "89f4c26e2143c90072c46fbd4921eeb6aae05e242541918b47674e4a451454dc",
+    "bytes": 1971,
+    "kind": "historical_strategy_revision",
+    "context": "2022-02-04T18:08:49Z",
+    "retrieved_at_utc": "2026-11-18T13:35:19.107914+00:00"
+  },
+  {
+    "file": "sources/multichain_688ddfc1a9a2.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/688ddfc1a9a22b64782d43c052dd36d4d42ae374/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "e6760f48c44663e8f5d8ba0825502bd0c4f786ef2c8dd03a35221ce03e9f70d5",
+    "bytes": 1886,
+    "kind": "historical_strategy_revision",
+    "context": "2022-02-03T05:26:58Z",
+    "retrieved_at_utc": "2026-11-18T13:35:19.609685+00:00"
+  },
+  {
+    "file": "sources/multichain_e038100c749a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/e038100c749adffad12eb3b0cb6ed4f732edc97c/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "d0c1cb408ef168edc298dd91f18f8284b0185677b21fe550d7c966813993a5a6",
+    "bytes": 1902,
+    "kind": "historical_strategy_revision",
+    "context": "2022-01-31T19:07:59Z",
+    "retrieved_at_utc": "2026-11-18T13:35:20.148370+00:00"
+  },
+  {
+    "file": "sources/multichain_4052f42328ee.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/4052f42328ee90dcdf3f18067c2151c7f1fb038e/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "7086b4dd294a3a346775d3cbb2755ccd7578c724c9f072ad9e787104abd05bae",
+    "bytes": 3705,
+    "kind": "historical_strategy_revision",
+    "context": "2022-01-02T18:06:13Z",
+    "retrieved_at_utc": "2026-11-18T13:35:20.756865+00:00"
+  },
+  {
+    "file": "sources/multichain_a8c02b5bab7f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8c02b5bab7f1bfbf2f8aa70023f1304dcba616c/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "ffe1cc52b459d2d63200c4edf5c9936e7a53356945d97db9f3d76f6232fc54aa",
+    "bytes": 3673,
+    "kind": "historical_strategy_revision",
+    "context": "2021-12-27T18:59:36Z",
+    "retrieved_at_utc": "2026-11-18T13:35:21.252528+00:00"
+  },
+  {
+    "file": "sources/multichain_bd2e3c785255.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/bd2e3c78525599cc7921f9cb10c2b46b48be9466/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "27b0ed41c09fececb36c7268db483843e2ecc7cda5609061dfa186cfa5bc0243",
+    "bytes": 2715,
+    "kind": "historical_strategy_revision",
+    "context": "2021-11-11T09:41:58Z",
+    "retrieved_at_utc": "2026-11-18T13:35:21.727092+00:00"
+  },
+  {
+    "file": "sources/multichain_bd1ec8f08653.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/bd1ec8f08653d405a6daa59ae9728ad827241d39/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "77dacffa230cea755ec80a0b2c32e9e24763f7478dab3564fa2419df36ee18bf",
+    "bytes": 2674,
+    "kind": "historical_strategy_revision",
+    "context": "2021-11-11T07:30:46Z",
+    "retrieved_at_utc": "2026-11-18T13:35:22.292342+00:00"
+  },
+  {
+    "file": "sources/multichain_40260e7cb21e.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/40260e7cb21e479a5d690a30ad3533a194854f55/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "98a536fc9adbe7f0928328da01e7628c3d0e824cdf6b2f2c58df1f7c52c9a292",
+    "bytes": 2481,
+    "kind": "historical_strategy_revision",
+    "context": "2021-11-10T17:19:49Z",
+    "retrieved_at_utc": "2026-11-18T13:35:22.766519+00:00"
+  },
+  {
+    "file": "sources/multichain_6b69b766bdef.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/6b69b766bdefdcabe5fd04443c2da3c2e8f57323/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "215d87e8f63160a866dd5d207ff0b316c8b5d6f728033c475421480424585c04",
+    "bytes": 2397,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-30T08:02:55Z",
+    "retrieved_at_utc": "2026-11-18T13:35:23.221314+00:00"
+  },
+  {
+    "file": "sources/multichain_dd188c9c9941.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/dd188c9c994162c629c13c0908292c52c6bf7075/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "11b960ef82ddd6e1161a3772c01f880c6a3132675f3b3bad73c2bb0b3aac9288",
+    "bytes": 2402,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-08T09:50:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:23.842922+00:00"
+  },
+  {
+    "file": "sources/multichain_3b11de40a51a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3b11de40a51a5b5db526cbdc07f965174a4e70c8/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "eb32e244ff64af7f5fb86991e17838f9df1b7e601ff31f991b7357bd8aa2a21a",
+    "bytes": 2484,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-02T11:50:16Z",
+    "retrieved_at_utc": "2026-11-18T13:35:24.327954+00:00"
+  },
+  {
+    "file": "sources/history_delegation.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/delegation/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "acfaac9ab39681f0dd4ccfae4a92af8d359d19e8cf14ea20c39d44dae6cdfa8d",
+    "bytes": 36450,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:25.019602+00:00"
+  },
+  {
+    "file": "sources/delegation_699ab6eb8af6.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/699ab6eb8af6b64eb9877347395afc7b6bdceccb/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "49809581ef91ef199b7232011f92ecc26d70f3096e3ee59fb8e7223c18c11681",
+    "bytes": 1550,
+    "kind": "historical_strategy_revision",
+    "context": "2022-10-11T06:24:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:25.538623+00:00"
+  },
+  {
+    "file": "sources/delegation_858f4f00dbb7.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/858f4f00dbb79417d72ba35e9d5fe47bd85fd7e3/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "d1959d7b6f5a151c2f8af44c0c2a4728b4c484ae82c65de830e3847086fc3f6c",
+    "bytes": 1508,
+    "kind": "historical_strategy_revision",
+    "context": "2022-07-31T12:35:55Z",
+    "retrieved_at_utc": "2026-11-18T13:35:26.101164+00:00"
+  },
+  {
+    "file": "sources/delegation_a5603cbfd8b6.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a5603cbfd8b6748d2bed4b853784eb68cb5bdfb8/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "390cba447c489a7fbbf4e0ddf9b096234c8c4f232ab0bc20d6baae8afef35e75",
+    "bytes": 1115,
+    "kind": "historical_strategy_revision",
+    "context": "2022-01-31T08:19:49Z",
+    "retrieved_at_utc": "2026-11-18T13:35:26.570921+00:00"
+  },
+  {
+    "file": "sources/delegation_0cb7f0f9d849.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/0cb7f0f9d8495f8fa86aed4fc7c2bd9ef16a96eb/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "1f2bbc05f3fe60f285ebb48b7c919b6aff8af773812aabab51af3c86eaf86641",
+    "bytes": 1095,
+    "kind": "historical_strategy_revision",
+    "context": "2022-01-28T08:57:25Z",
+    "retrieved_at_utc": "2026-11-18T13:35:27.190696+00:00"
+  },
+  {
+    "file": "sources/delegation_d296fc098f1e.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/d296fc098f1ea75f7d685476ae0533d2f04ae6b4/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "11df343dfc4e5ea4086b441de8da9df76a87c22cdcdbb4bca6ab435ca2eaf7e4",
+    "bytes": 1025,
+    "kind": "historical_strategy_revision",
+    "context": "2021-10-16T19:10:26Z",
+    "retrieved_at_utc": "2026-11-18T13:35:27.671224+00:00"
+  },
+  {
+    "file": "sources/delegation_d2e78d33f4b0.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/d2e78d33f4b0bf1fe93d64edd8507e8a71a4451b/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "3bfdbbb0cd53e4eaaacae06f401761a5204020e56ea0a82a67a029d2e3b2f24a",
+    "bytes": 1072,
+    "kind": "historical_strategy_revision",
+    "context": "2021-09-13T19:58:34Z",
+    "retrieved_at_utc": "2026-11-18T13:35:28.389110+00:00"
+  },
+  {
+    "file": "sources/delegation_3f43678fb7b7.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3f43678fb7b7b58b03e6a13a3b42bcfa960c4a50/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "7dd4b587db5e671d04d1533d2200a02777b1e7546e12267e739f6bab14a53d25",
+    "bytes": 1072,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-11T10:34:40Z",
+    "retrieved_at_utc": "2026-11-18T13:35:28.990702+00:00"
+  },
+  {
+    "file": "sources/delegation_dd188c9c9941.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/dd188c9c994162c629c13c0908292c52c6bf7075/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "05d7eb071ddf2131860e2da68116c9a396f13a9ce5e1b48e7783e01d7eaef5eb",
+    "bytes": 1064,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-08T09:50:06Z",
+    "retrieved_at_utc": "2026-11-18T13:35:29.449632+00:00"
+  },
+  {
+    "file": "sources/delegation_3b11de40a51a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/3b11de40a51a5b5db526cbdc07f965174a4e70c8/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "ee130ce49cf6560cf50b288de9e08e74750be624c66b3f091540bbbb20dfab69",
+    "bytes": 1146,
+    "kind": "historical_strategy_revision",
+    "context": "2021-08-02T11:50:16Z",
+    "retrieved_at_utc": "2026-11-18T13:35:29.921569+00:00"
+  },
+  {
+    "file": "sources/history_decentraland-wearable-rarity.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/decentraland-wearable-rarity/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "c742a2b8258aae18d25f4a017a049140df0353fb094fb7fda1ef09830958b4cb",
+    "bytes": 23023,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:30.542667+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_a74b0dde978c.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a74b0dde978c26dfa2683a3f1f2683cb5a38d5f6/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "5c92eca0d2984aba5af3d411882e4a4eeff5ae309a54ca10216a3b1547f5a5e7",
+    "bytes": 3006,
+    "kind": "historical_strategy_revision",
+    "context": "2022-10-26T18:15:23Z",
+    "retrieved_at_utc": "2026-11-18T13:35:31.011005+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_c4159c13a3d5.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/c4159c13a3d529d1fe796ae9d5da6ce6c4d8401c/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "6f0fdbf886160ff57716fc52293599ba975883304fc2e0d21d23452351a93b6f",
+    "bytes": 2510,
+    "kind": "historical_strategy_revision",
+    "context": "2022-10-25T18:36:36Z",
+    "retrieved_at_utc": "2026-11-18T13:35:31.507716+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_16c7c916079c.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/16c7c916079c987e6a8704562009e55c37642f17/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "bfa2800a359f2da40d5125288b62da941c93f16b28d746b7dc45ea7778f4d945",
+    "bytes": 2474,
+    "kind": "historical_strategy_revision",
+    "context": "2022-07-15T03:14:04Z",
+    "retrieved_at_utc": "2026-11-18T13:35:31.998173+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_088155e62412.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/088155e62412fefe2aedaefe5c931bd0aa3c1e20/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "869a77f6d13db8290405b9ed8fc074a4b600676ab3d5482425b7730eb251e769",
+    "bytes": 2482,
+    "kind": "historical_strategy_revision",
+    "context": "2022-05-22T18:01:46Z",
+    "retrieved_at_utc": "2026-11-18T13:35:32.597706+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_302e152ed8de.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/302e152ed8de00550493b71f41dbbef6b64477cf/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "ad4e1713a66404741cfd633579506167ce3b792ae60e4f28561f7fa5e950ea76",
+    "bytes": 2406,
+    "kind": "historical_strategy_revision",
+    "context": "2022-05-20T17:29:20Z",
+    "retrieved_at_utc": "2026-11-18T13:35:33.264389+00:00"
+  },
+  {
+    "file": "sources/history_decentraland-rental-lessors.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot-strategies/commits?path=src/strategies/decentraland-rental-lessors/index.ts&since=2021-05-23T00:00:00Z&until=2023-05-01T00:00:00Z&per_page=100",
+    "http_status": 200,
+    "sha256": "59c9c68acddb6be8cc24d79161d23334ab1b34501f55caf76c7b7d826dc634ac",
+    "bytes": 5602,
+    "kind": "git_path_history",
+    "context": "changes of strategy entrypoint, not full dependency/deployment history",
+    "retrieved_at_utc": "2026-11-18T13:35:33.777945+00:00"
+  },
+  {
+    "file": "sources/decentraland-rental-lessors_b438efc9d6e7.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/b438efc9d6e7424a968655d88424e6349865f5e7/src/strategies/decentraland-rental-lessors/index.ts",
+    "http_status": 200,
+    "sha256": "9b4afad23e3ae651935d52a7238d021ef49e02a2f5ae59746f84d9389b20ec43",
+    "bytes": 6733,
+    "kind": "historical_strategy_revision",
+    "context": "2022-11-13T18:20:30Z",
+    "retrieved_at_utc": "2026-11-18T13:35:34.285436+00:00"
+  },
+  {
+    "file": "sources/decentraland-wearable-rarity_1572dfc3d46a.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/1572dfc3d46a81d7af361e544a6de39865aa54d7/src/strategies/decentraland-wearable-rarity/index.ts",
+    "http_status": 200,
+    "sha256": "bfa2800a359f2da40d5125288b62da941c93f16b28d746b7dc45ea7778f4d945",
+    "bytes": 2474,
+    "kind": "historical_checkpoint_strategy",
+    "context": "2022_09 checkpoint only",
+    "retrieved_at_utc": "2026-11-18T13:35:34.763705+00:00"
+  },
+  {
+    "file": "sources/decentraland-rental-lessors_ee343fa0d6e2.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/ee343fa0d6e25b13dc1b3f980cd26da0bf51b692/src/strategies/decentraland-rental-lessors/index.ts",
+    "http_status": 200,
+    "sha256": "9b4afad23e3ae651935d52a7238d021ef49e02a2f5ae59746f84d9389b20ec43",
+    "bytes": 6733,
+    "kind": "historical_checkpoint_strategy",
+    "context": "2022_12 checkpoint only",
+    "retrieved_at_utc": "2026-11-18T13:35:35.269618+00:00"
+  },
+  {
+    "file": "sources/delegation_utils_a8555ec5aa1f.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/src/utils/delegation.ts",
+    "http_status": 200,
+    "sha256": "f4032d34987633c53e4fe180827b0f7580691dd6c62e174686d172761710962d",
+    "bytes": 2101,
+    "kind": "historical_dependency",
+    "context": "getDelegations source",
+    "retrieved_at_utc": "2026-11-18T13:35:35.761476+00:00"
+  },
+  {
+    "file": "sources/strategies_yarn_a8555ec5aa1f.lock",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-strategies/a8555ec5aa1f7b332f4134b065ffba9de7196c89/yarn.lock",
+    "http_status": 200,
+    "sha256": "a1f34a33db4e12dff2113942437eb7bc1d48353f85a99ccfaa5905e4adeaa2c0",
+    "bytes": 198435,
+    "kind": "historical_dependency",
+    "context": "resolved snapshot.js version",
+    "retrieved_at_utc": "2026-11-18T13:35:36.312579+00:00"
+  },
+  {
+    "file": "sources/snapshotjs_commit_2021_05.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot.js/commits?until=2021-05-24T15:29:03Z&per_page=1",
+    "http_status": 200,
+    "sha256": "42a14e37cf9ece3d5c6a1a153cf9011171a3fd22896120265988f4c766ec86d0",
+    "bytes": 3365,
+    "kind": "old_scoring_repo_history",
+    "context": "2021-05-24T15:29:03Z",
+    "retrieved_at_utc": "2026-11-18T13:36:47.477928+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_erc20-balance-of_381434bafc27.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/381434bafc270e4980ce3d1b7106c8275ce9b035/src/strategies/erc20-balance-of/index.ts",
+    "http_status": 200,
+    "sha256": "ec7aeb1dec2435937bab9998bdfa9aa1d081c128d9c517924c200290baf0c58a",
+    "bytes": 763,
+    "kind": "old_scoring_source",
+    "context": "2021_05 repository checkpoint; deployment unknown",
+    "retrieved_at_utc": "2026-11-18T13:36:47.936151+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_erc721-with-multiplier_381434bafc27.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/381434bafc270e4980ce3d1b7106c8275ce9b035/src/strategies/erc721-with-multiplier/index.ts",
+    "http_status": 200,
+    "sha256": "648885fe668444c74a36a3149fa363431ac99055898e33c056701ad4e7d4af7e",
+    "bytes": 798,
+    "kind": "old_scoring_source",
+    "context": "2021_05 repository checkpoint; deployment unknown",
+    "retrieved_at_utc": "2026-11-18T13:36:48.425600+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_decentraland-estate-size_381434bafc27.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/381434bafc270e4980ce3d1b7106c8275ce9b035/src/strategies/decentraland-estate-size/index.ts",
+    "http_status": 200,
+    "sha256": "0e1ea33eb6d380aa5c4459fc10455e96a9a3093cdae849ea3991eefbe17868dc",
+    "bytes": 1641,
+    "kind": "old_scoring_source",
+    "context": "2021_05 repository checkpoint; deployment unknown",
+    "retrieved_at_utc": "2026-11-18T13:36:48.996815+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_src_utils.ts_381434bafc27",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/381434bafc270e4980ce3d1b7106c8275ce9b035/src/utils.ts",
+    "http_status": 200,
+    "sha256": "f94ab196ec05c2c2566f91b5f4428b9dd0ed4cdadbbcc6e16db9a33fadb8d48d",
+    "bytes": 5938,
+    "kind": "old_scoring_dependency",
+    "context": "2021_05",
+    "retrieved_at_utc": "2026-11-18T13:36:49.510851+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/381434bafc270e4980ce3d1b7106c8275ce9b035/src/utils/delegation.ts",
+    "kind": "old_scoring_dependency",
+    "error": "HTTP Error 404: Not Found",
+    "context": "2021_05"
+  },
+  {
+    "file": "sources/snapshotjs_commit_2021_06.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot.js/commits?until=2021-06-03T19:05:28Z&per_page=1",
+    "http_status": 200,
+    "sha256": "10e94834e03bf68ba42fcf06aacedb154f581171bfd1b53b2e23288683a44c59",
+    "bytes": 4381,
+    "kind": "old_scoring_repo_history",
+    "context": "2021-06-03T19:05:28Z",
+    "retrieved_at_utc": "2026-11-18T13:36:50.530000+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_multichain_19534cdfda9b.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/19534cdfda9ba8db9f40fca1593a46d9646bcfca/src/strategies/multichain/index.ts",
+    "http_status": 200,
+    "sha256": "5e4fc7c9233171275be48cafcceb14d4598e513146acaa5fe7f0cc3a569a1f71",
+    "bytes": 2389,
+    "kind": "old_scoring_source",
+    "context": "2021_06 repository checkpoint; deployment unknown",
+    "retrieved_at_utc": "2026-11-18T13:36:50.989242+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_src_utils.ts_19534cdfda9b",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/19534cdfda9ba8db9f40fca1593a46d9646bcfca/src/utils.ts",
+    "http_status": 200,
+    "sha256": "092b40f92e43c9db6a6f29d9f8465abd4aa3316c7e511bfaa9329db47005c410",
+    "bytes": 6106,
+    "kind": "old_scoring_dependency",
+    "context": "2021_06",
+    "retrieved_at_utc": "2026-11-18T13:36:51.492712+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/19534cdfda9ba8db9f40fca1593a46d9646bcfca/src/utils/delegation.ts",
+    "kind": "old_scoring_dependency",
+    "error": "HTTP Error 404: Not Found",
+    "context": "2021_06"
+  },
+  {
+    "file": "sources/snapshotjs_commit_2021_07.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot.js/commits?until=2021-07-20T22:47:38Z&per_page=1",
+    "http_status": 200,
+    "sha256": "d62d586527576e1e8a708986f6e2a49819fe0a4da98ca3790dd3a4dcbc5c184f",
+    "bytes": 3342,
+    "kind": "old_scoring_repo_history",
+    "context": "2021-07-20T22:47:38Z",
+    "retrieved_at_utc": "2026-11-18T13:36:52.392213+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_delegation_348efebe223c.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/348efebe223c9cb1b1ca62ee33ab666001cb107e/src/strategies/delegation/index.ts",
+    "http_status": 200,
+    "sha256": "e3c7e9938c45934a8583984014af4f760d0d1b13747d0a274694299a61d43366",
+    "bytes": 1072,
+    "kind": "old_scoring_source",
+    "context": "2021_07 repository checkpoint; deployment unknown",
+    "retrieved_at_utc": "2026-11-18T13:36:53.003135+00:00"
+  },
+  {
+    "file": "sources/old_snapshotjs_src_utils.ts_348efebe223c",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/348efebe223c9cb1b1ca62ee33ab666001cb107e/src/utils.ts",
+    "http_status": 200,
+    "sha256": "8d05e50ff3bc5d0a284df24aaf4176aaec760df624c222a135209007dec96420",
+    "bytes": 5507,
+    "kind": "old_scoring_dependency",
+    "context": "2021_07",
+    "retrieved_at_utc": "2026-11-18T13:36:53.481537+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/348efebe223c9cb1b1ca62ee33ab666001cb107e/src/utils/delegation.ts",
+    "kind": "old_scoring_dependency",
+    "error": "HTTP Error 404: Not Found",
+    "context": "2021_07"
+  },
+  {
+    "file": "sources/snapshotjs_release_0_4_82.json",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/0.4.82",
+    "http_status": 200,
+    "sha256": "ba2527a52197404b3dc1797807eabc7982ec59080d2252d028503a7c762004bc",
+    "bytes": 3800,
+    "kind": "published_package_metadata",
+    "context": "dependency fixed in 2023 strategy yarn.lock, not proof of production deployment",
+    "retrieved_at_utc": "2026-11-18T13:36:54.340027+00:00"
+  },
+  {
+    "file": "sources/snapshotjs_release_tree.json",
+    "url": "https://api.github.com/repos/snapshot-labs/snapshot.js/git/trees/99c649c9c0cc96edb1f150045b3cf92a9d9cc744?recursive=1",
+    "http_status": 200,
+    "sha256": "118d9147f7bdc7073c796117b127aea95ca10d47898dfb1bc98b9c504bfa1ae6",
+    "bytes": 19220,
+    "kind": "dependency_tree",
+    "context": "",
+    "retrieved_at_utc": "2026-11-18T13:36:54.953675+00:00"
+  },
+  {
+    "file": "sources/sdk_src_utils_blockfinder.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/99c649c9c0cc96edb1f150045b3cf92a9d9cc744/src/utils/blockfinder.ts",
+    "http_status": 200,
+    "sha256": "a704aefc2969f97e852e0af9343bac1c299b653e8dddb424861c0cca3ba6ddef",
+    "bytes": 848,
+    "kind": "historical_sdk_dependency",
+    "context": "snapshot.js 0.4.82 gitHead",
+    "retrieved_at_utc": "2026-11-18T13:36:55.468883+00:00"
+  },
+  {
+    "file": "sources/sdk_src_utils_multicaller.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/99c649c9c0cc96edb1f150045b3cf92a9d9cc744/src/utils/multicaller.ts",
+    "http_status": 200,
+    "sha256": "8398f924110f909d6fb144d3acce7dda40934b569b48e56f8bb3d1fbe573a6f7",
+    "bytes": 1065,
+    "kind": "historical_sdk_dependency",
+    "context": "snapshot.js 0.4.82 gitHead",
+    "retrieved_at_utc": "2026-11-18T13:36:56.144243+00:00"
+  },
+  {
+    "file": "sources/sdk_src_utils.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/99c649c9c0cc96edb1f150045b3cf92a9d9cc744/src/utils.ts",
+    "http_status": 200,
+    "sha256": "966d6d07fb8d90160f396d9bafd5f8d7039d68e9799267489475b24ca8fbf0bf",
+    "bytes": 11386,
+    "kind": "historical_sdk_dependency",
+    "context": "snapshot.js 0.4.82 gitHead",
+    "retrieved_at_utc": "2026-11-18T13:37:55.026409+00:00"
+  },
+  {
+    "file": "sources/sdk_src_utils_web3.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/99c649c9c0cc96edb1f150045b3cf92a9d9cc744/src/utils/web3.ts",
+    "http_status": 200,
+    "sha256": "af1e41214b32e4b44064086225fec8e9e5d295ba68cccf907e69b15dbc213d40",
+    "bytes": 413,
+    "kind": "historical_sdk_dependency",
+    "context": "snapshot.js 0.4.82 gitHead",
+    "retrieved_at_utc": "2026-11-18T13:37:55.637079+00:00"
+  },
+  {
+    "file": "sources/old_delegation_plugin_utils_348efebe223c.ts",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/348efebe223c9cb1b1ca62ee33ab666001cb107e/src/plugins/delegation/utils.ts",
+    "http_status": 200,
+    "sha256": "91512150c64e7eb64bf2cf69da9abdfc55c5475b27f0ed4c65dc64b46a0e57db",
+    "bytes": 1739,
+    "kind": "old_scoring_dependency",
+    "context": "2021-07 repository checkpoint",
+    "retrieved_at_utc": "2026-11-18T13:37:56.190521+00:00"
+  },
+  {
+    "file": "sources/snapshotjs_0_4_82.tgz",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "http_status": 200,
+    "sha256": "f3f4785a5ae8565b60002868a65f1a0af7ae09cceae7b226bc84800bc8d6e43b",
+    "bytes": 303307,
+    "kind": "published_package_archive",
+    "context": "read only, not installed or executed",
+    "retrieved_at_utc": "2026-11-18T13:37:57.034575+00:00"
+  },
+  {
+    "file": "sources/release_package_package.json",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "archive_member": "package/package.json",
+    "sha256": "a34f3a7c344e693cf9c4194e1b7e99c3b17500d34b20b00e418fac3421fec858",
+    "bytes": 1866,
+    "kind": "verified_release_archive_member",
+    "parent_integrity": "sha512-JQPemFSPST+z4TPkpUTpzGzXJPJemp/xuDd2VY8btw7/SWtBZ+LupuLfzrNQzssELr0I5GkJJwUX5yyphnWuDg=="
+  },
+  {
+    "file": "sources/release_package_src_utils.ts",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "archive_member": "package/src/utils.ts",
+    "sha256": "966d6d07fb8d90160f396d9bafd5f8d7039d68e9799267489475b24ca8fbf0bf",
+    "bytes": 11386,
+    "kind": "verified_release_archive_source_member"
+  },
+  {
+    "file": "sources/release_package_src_utils_blockfinder.ts",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "archive_member": "package/src/utils/blockfinder.ts",
+    "sha256": "a704aefc2969f97e852e0af9343bac1c299b653e8dddb424861c0cca3ba6ddef",
+    "bytes": 848,
+    "kind": "verified_release_archive_source_member"
+  },
+  {
+    "file": "sources/release_package_src_utils_multicaller.ts",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "archive_member": "package/src/utils/multicaller.ts",
+    "sha256": "8398f924110f909d6fb144d3acce7dda40934b569b48e56f8bb3d1fbe573a6f7",
+    "bytes": 1065,
+    "kind": "verified_release_archive_source_member"
+  },
+  {
+    "file": "sources/release_package_src_utils_web3.ts",
+    "url": "https://registry.npmjs.org/@snapshot-labs/snapshot.js/-/snapshot.js-0.4.82.tgz",
+    "archive_member": "package/src/utils/web3.ts",
+    "sha256": "af1e41214b32e4b44064086225fec8e9e5d295ba68cccf907e69b15dbc213d40",
+    "bytes": 413,
+    "kind": "verified_release_archive_source_member"
+  },
+  {
+    "file": "sources/aave_v2_commit_2023_04_30.json",
+    "url": "https://api.github.com/repos/aave/protocol-v2/commits?until=2023-04-30T23:59:59Z&per_page=1",
+    "http_status": 200,
+    "sha256": "6df359f4fedcf86a4e948e883fde420c7efc776ddf726336c786f67c747d532d",
+    "bytes": 4347,
+    "kind": "protocol_history",
+    "context": "reference source, not confirmed deployment or MANA reserve",
+    "retrieved_at_utc": "2026-11-18T13:40:49.266024+00:00"
+  },
+  {
+    "file": "sources/aave_v2_LendingPool_ce53c4a8c862.sol",
+    "url": "https://raw.githubusercontent.com/aave/protocol-v2/ce53c4a8c8620125063168620eba0a8a92854eb8/contracts/protocol/lendingpool/LendingPool.sol",
+    "http_status": 200,
+    "sha256": "9777cfba3a787ce4e328f32bdacde9d55ebc65b2e210fba725ceacfa6a1dc9ed",
+    "bytes": 32457,
+    "kind": "historical_protocol_source",
+    "context": "flashLoan mode NONE repayment branch; fees not calibrated",
+    "retrieved_at_utc": "2026-11-18T13:40:49.978600+00:00"
+  },
+  {
+    "file": "sources/aave_flash_loan_docs.html",
+    "url": "https://aave.com/docs/aave-v3/guides/flash-loans",
+    "http_status": 200,
+    "sha256": "8dade8113e5ba108910a55d5a0006a950789aff8d25f688f560540d0c3a41b27",
+    "bytes": 311195,
+    "kind": "official_documentation",
+    "context": "current reference semantics only; not historical deployment proof",
+    "retrieved_at_utc": "2026-11-18T13:40:50.368200+00:00"
+  },
+  {
+    "file": "sources/ethereum_json_rpc_docs.html",
+    "url": "https://ethereum.org/developers/docs/apis/json-rpc/",
+    "http_status": 200,
+    "sha256": "fd2f16c8d5b76e7a7c0c9153ce476ead392f6bff1e72f8c4ce1063dacf01cb4c",
+    "bytes": 1353176,
+    "kind": "official_documentation",
+    "context": "current reference semantics only; not historical deployment proof",
+    "retrieved_at_utc": "2026-11-18T13:40:50.888679+00:00"
+  },
+  {
+    "file": "sources/thegraph_query_docs.html",
+    "url": "https://thegraph.com/docs/en/subgraphs/querying/graphql-api/",
+    "http_status": 200,
+    "sha256": "a8ded7500e3a9ed18ea67250d77e771d4c56232d5f9ba2ef7013b6aeaf890ea6",
+    "bytes": 917330,
+    "kind": "official_documentation",
+    "context": "current reference semantics only; not historical deployment proof",
+    "retrieved_at_utc": "2026-11-18T13:40:52.011399+00:00"
+  }
+]

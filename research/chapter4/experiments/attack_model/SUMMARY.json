@@ -1,0 +1,33 @@
+{
+  "Monte_Carlo": false,
+  "all_results_repeated_equal_in_one_process": true,
+  "attack_probability_claimed": false,
+  "counts": {
+    "attempted": 15,
+    "eligible": 16,
+    "eligible_declined": 1,
+    "failure": 5,
+    "infeasible": 4,
+    "not_ready": 2,
+    "outcome_known_attempted": 15,
+    "outcome_unknown_attempted": 0,
+    "success": 10,
+    "total": 22
+  },
+  "current_technical_gate": {
+    "event_order": "PRE_SNAPSHOT_ALLOCATION; FUNDING; STRICTLY_LATER_SIMULTANEOUS_RESPONSE; FINAL_TALLY; SETTLEMENT",
+    "missing_values_not_zero": true,
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "old_qv_not_modified": true,
+    "patch_sha256": "70228e84307b1954787b7256d23795aae509dc894f663af03648959a64136143",
+    "prior_files_unchanged": 1552,
+    "same_process_repeat_checks": true,
+    "status": "PASSED",
+    "tests": 9
+  },
+  "fixture_scenarios": 22,
+  "large_scale_experiment_executed": false,
+  "prior_files_unchanged": 1552,
+  "python": "3.12.10",
+  "rng_used": false
+}

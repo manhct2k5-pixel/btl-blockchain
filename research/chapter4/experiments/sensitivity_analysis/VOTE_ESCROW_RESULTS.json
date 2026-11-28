@@ -1,0 +1,17 @@
+{
+  "0.25": {
+    "eligible": 128,
+    "attempted": 61,
+    "success": 7
+  },
+  "0.5": {
+    "eligible": 128,
+    "attempted": 61,
+    "success": 7
+  },
+  "1.0": {
+    "eligible": 128,
+    "attempted": 61,
+    "success": 7
+  }
+}

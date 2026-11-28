@@ -1,0 +1,423 @@
+{
+  "all_missing_raw": {
+    "Member": 0,
+    "Snapshot ID": 0,
+    "Created": 0,
+    "Proposal Title": 0,
+    "Choice #": 0,
+    "Choice": 2,
+    "Vote Weight": 0,
+    "Total VP": 0,
+    "MANA VP": 0,
+    "Names VP": 0,
+    "LAND VP": 0,
+    "Delegated VP": 0,
+    "L1 Wearables VP": 0,
+    "Rental VP": 0
+  },
+  "matched_proposals": 1687,
+  "unmatched_wallets": 283,
+  "vp_below_one": 0,
+  "count_totals": {
+    "published": "102924",
+    "observed_matched": 52902.0,
+    "missing_relative_to_published": 50022.0
+  },
+  "vp_diffs": {
+    "positive": 0,
+    "negative": 1556,
+    "abs_quantiles": {
+      "0.5": 9.895935142063536,
+      "0.9": 60.46719142664226,
+      "0.99": 126.22095661025489,
+      "1.0": 239.80157851730476
+    }
+  },
+  "core_valid_votes": 52902,
+  "float_changes": {
+    "Vote Weight": {
+      "exact": 521,
+      "max_abs": 9.996344030316351e-17
+    },
+    "MANA VP": {
+      "exact": 15,
+      "max_abs": 8.100345481182325e-17
+    },
+    "Total VP": {
+      "exact": 0,
+      "max_abs": 0.0
+    }
+  },
+  "stages": [
+    {
+      "file": "data/processed/duplicate_votes.csv",
+      "votes": 0,
+      "proposals": 0,
+      "wallets": 0,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/invalid_identity.csv",
+      "votes": 0,
+      "proposals": 0,
+      "wallets": 0,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/invalid_vp.csv",
+      "votes": 0,
+      "proposals": 0,
+      "wallets": 0,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/unmatched_votes.csv",
+      "votes": 631,
+      "proposals": 129,
+      "wallets": 283,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_binary.csv",
+      "votes": 37752,
+      "proposals": 1166,
+      "wallets": 3687,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_binary_candidate.csv",
+      "votes": 38088,
+      "proposals": 1175,
+      "wallets": 3707,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_binary_completed_candidate.csv",
+      "votes": 37713,
+      "proposals": 1165,
+      "wallets": 3685,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_binary_final.csv",
+      "votes": 37713,
+      "proposals": 1165,
+      "wallets": 3685,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_clean.csv",
+      "votes": 52239,
+      "proposals": 1667,
+      "wallets": 4099,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_joined_validated.csv",
+      "votes": 52902,
+      "proposals": 1687,
+      "wallets": 4116,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/processed/votes_unmatched.csv",
+      "votes": 631,
+      "proposals": 129,
+      "wallets": 283,
+      "duplicate_keys": 0
+    },
+    {
+      "file": "data/raw/votes.csv",
+      "votes": 53533,
+      "proposals": 1816,
+      "wallets": 4133,
+      "duplicate_keys": 0
+    }
+  ],
+  "binary_old_only_ids": [
+    "QmfAdm4kP578M4VL9ENdZhW4wBt7FuRxQXX81drBNnQKUG"
+  ],
+  "binary_new_only_ids": [],
+  "binary_old_only_meta": [
+    {
+      "Proposal ID": "0a7109a0-5d80-11ec-8188-4352ce3d30e7",
+      "Snapshot ID": "QmfAdm4kP578M4VL9ENdZhW4wBt7FuRxQXX81drBNnQKUG",
+      "Author": "0xf43db99e2fa0f7394a524c474102597077482e11",
+      "Type": "poll",
+      "Title": "Add more LANDs to reduce market price",
+      "Started": "2021-12-15T08:21:00.402Z",
+      "Ended": "2021-12-22T08:21:00.400Z",
+      "Threshold": 0,
+      "Status": "rejected",
+      "Forum Topic": 3695,
+      "Total VP": 1055021.550705597,
+      "MANA VP": 61608.27038247254,
+      "LAND VP": 648000,
+      "NAMES VP": 30300,
+      "DELEGATED VP": 315113.2803231245,
+      "Votes": 41
+    }
+  ],
+  "numeric_label_conflicts": [
+    {
+      "Snapshot ID": "QmXuR27iueHRh8Dxi7qJuSfK3n4BHBRJXzDiddibg4cCjc",
+      "Choice #": 3,
+      "Choice": "No",
+      "count": 12
+    },
+    {
+      "Snapshot ID": "QmbrJYkD7CX5heQgfZJRw8tyry1KBviaaMswif97UeTDpx",
+      "Choice #": 4,
+      "Choice": "no",
+      "count": 12
+    },
+    {
+      "Snapshot ID": "QmTkzM2hVrAagfw5qwJp1LMZxAobPCDHz8NSpUnGAwYhpj",
+      "Choice #": 5,
+      "Choice": "NO",
+      "count": 6
+    },
+    {
+      "Snapshot ID": "QmbrJYkD7CX5heQgfZJRw8tyry1KBviaaMswif97UeTDpx",
+      "Choice #": 3,
+      "Choice": "yes",
+      "count": 3
+    }
+  ],
+  "final_observed_one_option": 287,
+  "final_internal_count_match": 1165,
+  "final_both_match": 83,
+  "binding_final": {
+    "proposals": 995,
+    "votes": 32431
+  },
+  "weight": {
+    "observed": {
+      "max_abs": 0.6491252308297746,
+      "within_1e_6": 31490,
+      "n": 52902
+    },
+    "published": {
+      "max_abs": 4.263256414560601e-14,
+      "within_1e_6": 52902,
+      "n": 52902
+    }
+  },
+  "price": {
+    "min": "2018-05-07 00:00:00",
+    "max": "2023-05-08 00:00:00",
+    "missing_days": 0,
+    "duplicate_dates": 0,
+    "missing_by_column": {
+      "Date": 0,
+      "Open": 2,
+      "High": 2,
+      "Low": 2,
+      "Close": 2,
+      "Adj Close": 2,
+      "Volume": 2,
+      "_date": 0
+    },
+    "invalid_ohlc": 0
+  },
+  "votes_without_price": 0,
+  "zip_matches": [
+    {
+      "name": "dao-delegation-replication-main/.gitignore",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/DATA.md",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/LICENSE",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/README.md",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/code/01_import.do",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/code/02_build_dataset.do",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/code/03_tables.do",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/data/raw/MANA-USD.csv",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/data/raw/proposals.csv",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/data/raw/votes.csv",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table1_descriptive_statistics.doc",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table1_descriptive_statistics.txt",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table2_correlations.doc",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table3_main_results.rtf",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table4_mediation.rtf",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table5_decomposition.rtf",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table6_lagged_vp.rtf",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/output/tables/Table7_delegation_change.rtf",
+      "exists": true,
+      "same": true
+    },
+    {
+      "name": "dao-delegation-replication-main/run_all.do",
+      "exists": true,
+      "same": true
+    }
+  ],
+  "raw_final_metadata_mismatch": {
+    "Proposal ID": 0,
+    "Type": 0,
+    "Status": 0,
+    "Threshold": 0
+  },
+  "literal_na_choices": [
+    {
+      "Snapshot ID": "QmfAdm4kP578M4VL9ENdZhW4wBt7FuRxQXX81drBNnQKUG",
+      "Member": "0x1919Dc4558b0B5a47654DCaA448436F2952C967b",
+      "Choice #": 3,
+      "Choice": "N/A",
+      "source_record": 9784
+    },
+    {
+      "Snapshot ID": "QmfAdm4kP578M4VL9ENdZhW4wBt7FuRxQXX81drBNnQKUG",
+      "Member": "0x37319DA0aDB7eb68787d29Ceb1fc3fd42F816dD2",
+      "Choice #": 3,
+      "Choice": "N/A",
+      "source_record": 9807
+    }
+  ],
+  "title_mismatch_count": 149,
+  "thresholds_by_type": {
+    "ban_name": [
+      0,
+      500000
+    ],
+    "catalyst": [
+      500000
+    ],
+    "draft": [
+      1000000
+    ],
+    "governance": [
+      6000000
+    ],
+    "grant": [
+      0,
+      1000000,
+      2000000,
+      2200000,
+      2400000,
+      2640000,
+      2748000,
+      2892000,
+      3100000,
+      3180000,
+      3360000,
+      3416000,
+      3600000,
+      3960000,
+      4000000,
+      4192000,
+      4200000,
+      4300000,
+      4440000,
+      4600000,
+      4800000,
+      6000000,
+      7200000,
+      7600000,
+      8000000,
+      8660000,
+      9116000,
+      10800000
+    ],
+    "linked_wearables": [
+      4000000
+    ],
+    "poi": [
+      0,
+      500000
+    ],
+    "poll": [
+      0,
+      500000
+    ]
+  },
+  "final_binding_both_match": 68,
+  "missing_price_rows": [
+    {
+      "Date": "5/6/2023",
+      "Open": NaN,
+      "High": NaN,
+      "Low": NaN,
+      "Close": NaN,
+      "Adj Close": NaN,
+      "Volume": NaN,
+      "_date": "2023-05-06"
+    },
+    {
+      "Date": "5/7/2023",
+      "Open": NaN,
+      "High": NaN,
+      "Low": NaN,
+      "Close": NaN,
+      "Adj Close": NaN,
+      "Volume": NaN,
+      "_date": "2023-05-07"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "baseline/catalog.py": "92dc7ac1e5ab950897516a0119727fda841c3277aa1398037a42e846c31e6095",
+  "baseline/engine.py": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+  "chapter4/behavior/behavior.py": "077bec86450d251cbc4836e941a832aea5a822ec797e89206ae4e71f04bd1497",
+  "chapter4/experiments/attack_model/attack_core.py": "1efa03e2fb3f69942dba5bc4a04bb152900318117b0ad90afc2aa6698c38681d",
+  "chapter4/experiments/attack_model/metrics.py": "1760fc0cffe1225676fa13b7833f6890cabd2c16deae03df4e07790d6b381962",
+  "chapter4/experiments/attack_model/qv_numeric_v2.py": "70228e84307b1954787b7256d23795aae509dc894f663af03648959a64136143",
+  "chapter4/experiments/monte_carlo_pilot/pilot_metrics.py": "95ecfb4c55e96c3da4fd6ed7636094db22c1e177eb5489ef740a5a0dba7b2287",
+  "chapter4/experiments/monte_carlo_pilot/pilot_patch_v2.py": "9bced60f341642e6a18717d45b1d8daa9987e28cc65c6a8370ac951f9ba705f2",
+  "chapter4/experiments/monte_carlo_pilot/prepare_pilot.py": "8f3325f965365f29379a7eceb1d562eddbca3cde545c96e07a5a639166b54154",
+  "chapter4/experiments/monte_carlo_pilot/run_pilot.py": "d0ec3dfc272fb96fdf2139efdf97e2cff883fab91ad3873600201a446cacb1ce",
+  "chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py": "6e76faccac0ae1e39297c4185633f3f91dbef914c5d488e5dc7f8d5ec6e02673",
+  "chapter4/experiments/monte_carlo_pilot/verify_pilot.py": "23985d7053bda0370e6dfd5df9ce3f8bcb129fa706a1ad4e57ed9a88b1958810",
+  "chapter4/experiments/monte_carlo_pilot/world_generator.py": "64c0440805ea916f244498ab990f3be39bf73b52ec7e6901ec5a25a3d80e6349",
+  "chapter4/initialization/model.py": "d4faea3bb478d413ee9ab0812afe31984b3a3df41a7f1681883640c81d699f16",
+  "chapter4/mechanisms/quadratic_voting/qv_mechanism.py": "b308d1b52567e6493ed2fde3a3312759a68c9dd6d4f2a79e9b8bedead35324e4",
+  "chapter4/mechanisms/token_weighted/mechanism.py": "4e14958bd6a1db14df2746f9dff62ce6d341e5652cc4e9bcd43461f78159792f",
+  "chapter4/mechanisms/vote_escrow_capping/escrow.py": "6572e4f3b89b583cfd0b304e3d0c63f5c7330f7a2da0017e3596c8901ff5662c",
+  "chapter4/mechanisms/vote_escrow_capping/policies.py": "0439501ea643de609af030b138d27ee28548d50d08c7c88bf7be438861efbad9"
+}

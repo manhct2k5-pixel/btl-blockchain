@@ -1,0 +1,56 @@
+[
+  {
+    "choice": 1,
+    "components": [
+      "10"
+    ],
+    "created": 1700000001,
+    "network": "1",
+    "origin": "SCENARIO_ASSUMED",
+    "permission_basis": "SCENARIO_GRANTED",
+    "physical_rights_verified": false,
+    "snapshot_block": 42,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "source_ref": "DECLARED_BEHAVIOR_CONFIG",
+    "vote_id": "BASELINE_SMALL_SYNTHETIC_TEST:SYNTHETIC_BINARY:0x0000000000000000000000000000000000000001:1700000001",
+    "vp": "10",
+    "vp_state": "final",
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "choice": 2,
+    "components": [
+      "3"
+    ],
+    "created": 1700000011,
+    "network": "1",
+    "origin": "SCENARIO_ASSUMED",
+    "permission_basis": "SCENARIO_GRANTED",
+    "physical_rights_verified": false,
+    "snapshot_block": 42,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "source_ref": "DECLARED_BEHAVIOR_CONFIG",
+    "vote_id": "BASELINE_SMALL_SYNTHETIC_TEST:SYNTHETIC_BINARY:0x0000000000000000000000000000000000000003:1700000011",
+    "vp": "3",
+    "vp_state": "final",
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "choice": 1,
+    "components": [
+      "6"
+    ],
+    "created": 1700000001,
+    "network": "1",
+    "origin": "SCENARIO_ASSUMED",
+    "permission_basis": "SCENARIO_GRANTED",
+    "physical_rights_verified": false,
+    "snapshot_block": 42,
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "source_ref": "DECLARED_BEHAVIOR_CONFIG",
+    "vote_id": "BASELINE_SMALL_SYNTHETIC_TEST:SYNTHETIC_MULTI:0x0000000000000000000000000000000000000004:1700000001",
+    "vp": "6",
+    "vp_state": "final",
+    "wallet_id": "0x0000000000000000000000000000000000000004"
+  }
+]

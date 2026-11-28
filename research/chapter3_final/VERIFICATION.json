@@ -1,0 +1,219 @@
+{
+  "source_files_unchanged": 1273,
+  "read_files": 1202,
+  "non_json_raw_cache_bodies": [
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_clients_SnapshotApi_ts_54c614c92945.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_entities_Proposal_jobs_ts_7c95145c881e.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_entities_Proposal_outcome_ts_fd6d681a3f05.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_entities_Proposal_outcomeUtils_ts_997e652ddb9e.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_entities_Proposal_types_ts_82b3443a7a89.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_entities_Snapshot_utils_ts_ead45eb4a726.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_2023_src_services_SnapshotService_ts_6a1b543175e5.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\governance_current_outcome_e1914dc1a3e5.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_grant_constants_a65fff31b24a.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_0476346c7895227afa93cc892cd8be4c8fa9acc1_9c1987859807.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_0731a47e1902e6fdfe842157fdd08e7490a243e1_a7904a7d4f4f.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_173cee84f1d1040713e009512b54e6d87f5c85a3_e98a9224d572.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_206fed2a6617faef0b2229d50d1424ae7e4b2ec8_2cb4bf353656.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_4bc07befaf6bc11aea47a54e59b5675f237d8959_94faa1f1a8ca.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_51c4835c3708ffe0cd04cd7e1aaea0967a7a0418_e5fabae3199c.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_5e28acc6cfd9c18ec69a6805d2ffb57eed663a21_0a74a2d41523.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_5e6b0182fa98680e4e919e4c6692556d20320b76_4e63e8343864.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_7846e827a1b7c884a94aac3685937278f5cc6436_ec7e372158c1.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_83ffa82f2acbe408481760b580a46d4091ba46aa_dfe7dab1c890.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_8932e972fa3b32fa3c3cd37fb6a7b7f707ecca8a_7eb91cefef95.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_8b1e29b50cbfcb142a569cc7dc9a1ea3aa8bc4b5_7e1f67b3d462.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_8daa5752ab83719fd763a21bd180217426fde06b_461c63988c8d.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_922f3edb14e85772d6126c6c3fd90b3b551b13cd_8d90c95e7e74.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_9dca8654765086f4530692f4d2ec315fc9c7b6f5_1e9a762667cc.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_b1c650563dbbcc3c798abffb59fe5e6b85aba8da_4f1718d2e001.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_bca408730f7e8bec80040e96af1f8a7f92996adf_19e6a8c7fc6b.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_d5542bf4ac9ba02299c4fb3935d73d9831439f1b_325754a89c12.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_e05af5e6d6295e75665a8e8cd65e42ec5f59cf9f_77d3252088dc.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\historical_rule_f445561e643e582557f6dbc13e9c358d303cddf6_d7095c64b1da.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\hub_src_graphql_operations_vote_ts_f8bef1a0827f.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\hub_src_graphql_operations_votes_ts_ac9a3c0fa995.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\outcome_utils_0476346c7895227afa93cc892cd8be4c8fa9acc1_a8f8e8fefaad.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\outcome_utils_5e28acc6cfd9c18ec69a6805d2ffb57eed663a21_2ee74b810b36.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\outcome_utils_7846e827a1b7c884a94aac3685937278f5cc6436_58b8892fa6a7.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\snapshot_change_vote_docs_8005e49a335f.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\snapshot_vote_docs_b485ec6fd262.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_2023_src_export-proposals_ts_afae68abb2fb.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_2023_src_export-votes_ts_7e678220086e.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_2023_src_utils_ts_e7d1e869f573.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_2023_src_vp-utils_ts_f36c23076ed0.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_archive_proposals_csv_c1a1af77c3ed.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_archive_votes_csv_2f4d32bfdcfe.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_README_md_d400805b4ba0.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_export-members_ts_c37e48750a4d.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_export-proposals_ts_1d7e3f2c36f5.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_export-votes_ts_2eb7d187dd7d.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_fetchCoingeckoPrices_ts_0897d09e822c.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_utils_ts_dff1bb202ee0.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "file": "data_enrichment\\raw_downloads\\transparency_src_vp-utils_ts_db70e1e6f5a2.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "source_integrity": {
+    "normalized_checksums_verified": 11,
+    "raw_checksums_verified": 912
+  },
+  "formula_fixture_checks": {
+    "asset_split_identity": true,
+    "escrow_not_double_counted": true,
+    "recipient_deviation_identity": true,
+    "E6_has_no_pure_NE": true,
+    "E7_mixed_indifference": true,
+    "strict_boundary_not_minimum": true,
+    "continuous_rejection_tie_no_best_offer": true
+  },
+  "previous_result_manifests_verified": 2,
+  "old_files_written": false,
+  "network_used_by_script": false,
+  "ABM_or_Monte_Carlo_executed": false
+}

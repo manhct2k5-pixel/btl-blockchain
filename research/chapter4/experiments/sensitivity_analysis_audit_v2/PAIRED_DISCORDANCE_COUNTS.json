@@ -1,0 +1,30 @@
+{
+  "OTHER": {
+    "CAP_vs_TW": {
+      "both_non_success": 431,
+      "both_success": 13,
+      "mechanism_only": 4,
+      "tw_only": 4
+    },
+    "QV_vs_TW": {
+      "both_non_success": 433,
+      "both_success": 14,
+      "mechanism_only": 2,
+      "tw_only": 3
+    }
+  },
+  "SPLIT": {
+    "CAP_vs_TW": {
+      "both_non_success": 238,
+      "both_success": 0,
+      "mechanism_only": 19,
+      "tw_only": 0
+    },
+    "QV_vs_TW": {
+      "both_non_success": 238,
+      "both_success": 0,
+      "mechanism_only": 19,
+      "tw_only": 0
+    }
+  }
+}

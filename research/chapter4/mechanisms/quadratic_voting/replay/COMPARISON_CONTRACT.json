@@ -1,0 +1,58 @@
+{
+  "baseline_belief_profiles_preserved_in_config": true,
+  "baseline_config_sha256": "ad4af974364e6f87315bd8a93a41e76d2e739fbeb7ff4faa9e31539a8e972c68",
+  "behavioral_design": "Rerun agents; specify how mechanism changes subjective beliefs/feasibility without changing preferences or initial resources",
+  "behavioral_requires_declared_mechanism_dependent_belief_rule": true,
+  "candidate_thresholds_automatically_valid_for_new_weights": false,
+  "common_fixed_fields": [
+    "proposal_scope",
+    "agents",
+    "snapshot_vp",
+    "rights_assumptions",
+    "values",
+    "epsilon",
+    "resources",
+    "decision_times",
+    "information_policy",
+    "signals",
+    "seed"
+  ],
+  "common_policy_control": "Raw VP majority under identical new policy isolates weighting conditional on fixed ballots",
+  "credit_scope": "Independent wallet/proposal full-budget single choice; no currency, no across-proposal depletion",
+  "differences_from_historical": [
+    "weight transformation",
+    "explicit new outcome/no-quorum policy",
+    "predeclared eligibility screen"
+  ],
+  "fixed_behavior_only": true,
+  "formula": "score_i=sqrt(VP_i / 1 VP); S_k=sum(score_i where choice_i=k)",
+  "identity_policy": "Wallet-level; no verified controllers or anti-Sybil gate",
+  "mechanical_design": "Freeze committed ballots; change weighting only after specifying compatible outcome/threshold policy",
+  "mechanical_frozen_fields": [
+    "committed_ballots"
+  ],
+  "mechanism_dependent_beliefs_implemented": false,
+  "normalization": "NONE_NO_BACK_SCALING_TO_RAW_VP",
+  "outcome_assumptions": "Binary Yes>No, tie/zero reject, no quorum; special families excluded before scoring",
+  "outcome_policy": "HYPOTHETICAL_BINARY_STRICT_SCORE_MAJORITY_NO_QUORUM_V1",
+  "parent_contract": "chapter4\\mechanisms\\token_weighted\\COMPARISON_CONTRACT.json",
+  "parent_contract_sha256": "135a3789b7eb9f013807644d822c6c9398e46742aab04015211bc8bda53ea114",
+  "reference_vp": "1 VP",
+  "source_code_hashes": {
+    "baseline/engine.py": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+    "chapter4/behavior/behavior.py": "077bec86450d251cbc4836e941a832aea5a822ec797e89206ae4e71f04bd1497",
+    "chapter4/initialization/model.py": "d4faea3bb478d413ee9ab0812afe31984b3a3df41a7f1681883640c81d699f16",
+    "chapter4/mechanisms/quadratic_voting/prepare_qv.py": "e9793d778cf5247d736a24f470e51934778200420a637e4951c189b39db55422",
+    "chapter4/mechanisms/quadratic_voting/qv_behavior_adapter.py": "9e82ec609cb6114371ba902f6e2b9d9787a6f7e95d558663c8dfaed18798dc34",
+    "chapter4/mechanisms/quadratic_voting/qv_mechanism.py": "b308d1b52567e6493ed2fde3a3312759a68c9dd6d4f2a79e9b8bedead35324e4",
+    "chapter4/mechanisms/quadratic_voting/run_qv.py": "f522c7a12e8873e6b1a8624ca385b9240f0276b44930f7fb02292dbc6cbb02a4",
+    "chapter4/mechanisms/quadratic_voting/verify_qv.py": "21593de01fb965901054b2012933f4c8731214e76240f3912e0109d603fbc1a1",
+    "chapter4/mechanisms/token_weighted/behavior_adapter.py": "9ed22fa38fc52dda8116a2a69b1924592da18f789e64c3eba39c31b766844b53",
+    "chapter4/mechanisms/token_weighted/mechanism.py": "4e14958bd6a1db14df2746f9dff62ce6d341e5652cc4e9bcd43461f78159792f"
+  },
+  "status": "QV_RESTRICTED_MECHANICAL_COUNTERFACTUAL_ONLY",
+  "threshold": "Zero difference in score points, not historical winning VP floor",
+  "variant": "WALLET_SQRT_SINGLE_CHOICE_V1",
+  "weight_policy": "WALLET_SQRT_SINGLE_CHOICE_V1",
+  "weight_unit": "SQRT_CREDIT_POINT"
+}

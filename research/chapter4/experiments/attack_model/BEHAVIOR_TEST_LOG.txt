@@ -1,0 +1,56 @@
+test_assumed_vp_requires_policy_opt_in (test_behavior.BehaviorTests.test_assumed_vp_requires_policy_opt_in) ... ok
+test_choice_outside_metadata_refused (test_behavior.BehaviorTests.test_choice_outside_metadata_refused) ... ok
+test_configuration_order_not_information_priority (test_behavior.BehaviorTests.test_configuration_order_not_information_priority) ... ok
+test_conflicting_initial_vp_not_silently_overridden (test_behavior.BehaviorTests.test_conflicting_initial_vp_not_silently_overridden) ... ok
+test_decision_uses_increment_not_positive_utility_level (test_behavior.BehaviorTests.test_decision_uses_increment_not_positive_utility_level) ... ok
+test_denied_right_does_not_vote (test_behavior.BehaviorTests.test_denied_right_does_not_vote) ... ok
+test_duplicate_context_or_schedule_refused (test_behavior.BehaviorTests.test_duplicate_context_or_schedule_refused) ... ok
+test_empty_scope_is_not_ready (test_behavior.BehaviorTests.test_empty_scope_is_not_ready) ... ok
+test_end_is_inclusive (test_behavior.BehaviorTests.test_end_is_inclusive) ... ok
+test_epsilon_strict_and_not_double_charged (test_behavior.BehaviorTests.test_epsilon_strict_and_not_double_charged) ... ok
+test_equal_to_baseline_keeps_baseline (test_behavior.BehaviorTests.test_equal_to_baseline_keeps_baseline) ... ok
+test_evidence_layer_never_upgraded (test_behavior.BehaviorTests.test_evidence_layer_never_upgraded) ... ok
+test_exact_receipt_second_not_yet_visible (test_behavior.BehaviorTests.test_exact_receipt_second_not_yet_visible) ... ok
+test_exact_threshold_accepts (test_behavior.BehaviorTests.test_exact_threshold_accepts) ... ok
+test_explicit_no_cash_allows_unknown_budget (test_behavior.BehaviorTests.test_explicit_no_cash_allows_unknown_budget) ... ok
+test_history_replay_mode_cannot_be_behavior_world (test_behavior.BehaviorTests.test_history_replay_mode_cannot_be_behavior_world) ... ok
+test_insufficient_known_budget_invalidates_action (test_behavior.BehaviorTests.test_insufficient_known_budget_invalidates_action) ... ok
+test_invalid_finite_parameters (test_behavior.BehaviorTests.test_invalid_finite_parameters) ... ok
+test_missing_currency_not_zero (test_behavior.BehaviorTests.test_missing_currency_not_zero) ... ok
+test_missing_epsilon_refused (test_behavior.BehaviorTests.test_missing_epsilon_refused) ... ok
+test_missing_value_or_probability_refused (test_behavior.BehaviorTests.test_missing_value_or_probability_refused) ... ok
+test_money_conversion_cost_and_debit_once (test_behavior.BehaviorTests.test_money_conversion_cost_and_debit_once) ... ok
+test_negative_increment_waits (test_behavior.BehaviorTests.test_negative_increment_waits) ... ok
+test_no_automatic_learning_when_review_disabled (test_behavior.BehaviorTests.test_no_automatic_learning_when_review_disabled) ... ok
+test_no_future_outcome_or_participant_list_in_views (test_behavior.BehaviorTests.test_no_future_outcome_or_participant_list_in_views) ... ok
+test_no_tin_tout_or_strategic_defaults (test_behavior.BehaviorTests.test_no_tin_tout_or_strategic_defaults) ... ok
+test_positive_choice_tie_uses_metadata_index (test_behavior.BehaviorTests.test_positive_choice_tie_uses_metadata_index) ... ok
+test_positive_increment_votes (test_behavior.BehaviorTests.test_positive_increment_votes) ... ok
+test_probabilities_do_not_default_to_uniform (test_behavior.BehaviorTests.test_probabilities_do_not_default_to_uniform) ... ok
+test_rational_inputs_and_expected_utility_hand_example (test_behavior.BehaviorTests.test_rational_inputs_and_expected_utility_hand_example) ... ok
+test_received_new_information_triggers_review (test_behavior.BehaviorTests.test_received_new_information_triggers_review) ... ok
+test_repeated_run_not_allowed (test_behavior.BehaviorTests.test_repeated_run_not_allowed) ... ok
+test_replacement_denied (test_behavior.BehaviorTests.test_replacement_denied) ... ok
+test_replacement_subtracts_old_and_preserves_count (test_behavior.BehaviorTests.test_replacement_subtracts_old_and_preserves_count) ... ok
+test_retained_oracle_does_not_drive_choice (test_behavior.BehaviorTests.test_retained_oracle_does_not_drive_choice) ... ok
+test_same_config_seed_identical_results (test_behavior.BehaviorTests.test_same_config_seed_identical_results) ... ok
+test_same_second_no_view_after_others_commit (test_behavior.BehaviorTests.test_same_second_no_view_after_others_commit) ... ok
+test_schedule_before_or_after_window_refused (test_behavior.BehaviorTests.test_schedule_before_or_after_window_refused) ... ok
+test_seed_and_unit_required (test_behavior.BehaviorTests.test_seed_and_unit_required) ... ok
+test_shared_account_enough_cash_spends_without_minting (test_behavior.BehaviorTests.test_shared_account_enough_cash_spends_without_minting) ... ok
+test_shared_account_oversubscription_cancels_spenders (test_behavior.BehaviorTests.test_shared_account_oversubscription_cancels_spenders) ... ok
+test_three_choices_keep_invalid_as_choice (test_behavior.BehaviorTests.test_three_choices_keep_invalid_as_choice) ... ok
+test_unknown_budget_for_positive_cash_refuses (test_behavior.BehaviorTests.test_unknown_budget_for_positive_cash_refuses) ... ok
+test_unknown_budget_stays_null (test_behavior.BehaviorTests.test_unknown_budget_stays_null) ... ok
+test_unknown_right_refuses_run_not_default_zero (test_behavior.BehaviorTests.test_unknown_right_refuses_run_not_default_zero) ... ok
+test_unsupported_governance_metadata_not_ready_before_any_action (test_behavior.BehaviorTests.test_unsupported_governance_metadata_not_ready_before_any_action) ... ok
+test_vp_is_not_money_or_utility (test_behavior.BehaviorTests.test_vp_is_not_money_or_utility) ... ok
+test_wrong_block_network_refused (test_behavior.BehaviorTests.test_wrong_block_network_refused) ... ok
+test_zero_vp_does_not_vote (test_behavior.BehaviorTests.test_zero_vp_does_not_vote) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.553s
+
+OK
+
+COUNT=49

@@ -1,0 +1,6 @@
+{
+  "config_sha256": "48f37e2351e81b98e2e8b1165fa75dec4c12a6bfbf8dea4f6ed2ecd8807f56db",
+  "historical_preannouncement_verified": false,
+  "parameter_determined_at_utc": "2026-11-19T09:38:49.613425+00:00",
+  "timestamp_basis": "FILESYSTEM_MTIME_OF_CONFIG_PREPARED_BEFORE_FIRST_CAPPING_OUTCOME_NOT_A_CHAIN_TIMESTAMP"
+}

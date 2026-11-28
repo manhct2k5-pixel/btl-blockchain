@@ -1,0 +1,58 @@
+{
+  "Monte_Carlo": false,
+  "belief_model": "EXOGENOUS_ACTION_PROFILES_NOT_MECHANISM_RESPONSIVE",
+  "blockchain_transactions": false,
+  "comparison": "NO_ATTACK_VS_ATTACK_WITHIN_SAME_MECHANISM",
+  "endogenous_differences": [
+    "actor_actions",
+    "payments",
+    "funded_escrow",
+    "capped_or_sqrt_effective_weights_after_declared_allocation"
+  ],
+  "external_method_references": [
+    "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "https://docs.python.org/3/library/random.html"
+  ],
+  "held_constant": [
+    "initial_principal_assets",
+    "money_budgets",
+    "preferences",
+    "snapshot_reference",
+    "rights_assumptions",
+    "baseline_action_plan",
+    "exogenous_belief_profiles",
+    "outsider_rho",
+    "seed"
+  ],
+  "historical_attack_roles_assigned": false,
+  "mechanism_policy": "HYPOTHETICAL_COMMON_BINARY_STRICT_MAJORITY_NO_QUORUM_V1",
+  "original_qv_helper_unchanged": true,
+  "parent_contracts": {
+    "chapter4/mechanisms/quadratic_voting/COMPARISON_CONTRACT.json": "30295ec303f8f8954299bbe243c87d554d3341f581e908dba2ffc7d3be56d570",
+    "chapter4/mechanisms/token_weighted/COMPARISON_CONTRACT.json": "135a3789b7eb9f013807644d822c6c9398e46742aab04015211bc8bda53ea114",
+    "chapter4/mechanisms/vote_escrow_capping/COMPARISON_CONTRACT.json": "e639a176ffc2b36d6282ed6f89db7d73760554a54d575df4183470b0849fb440"
+  },
+  "payment_model": "FULLY_COLLATERALIZED_OPT_IN_FINAL_VALID_ACTION_NOT_OUTCOME",
+  "payoff_solution": "ABM_STRICT_DELTA_GT_EPSILON_NOT_NASH_NOT_SPNE",
+  "qv_formula_variant": "WALLET_SQRT_SINGLE_CHOICE_V1",
+  "qv_implementation_version": "QV_NUMERIC_TYPED_CACHE_V2",
+  "same_second_policy": "PRE_SNAPSHOT_ALLOCATION; INITIAL_VOTES; FUNDING; STRICTLY_LATER_RESPONSE_BATCH; SETTLEMENT_AND_FINAL_EVALUATION",
+  "schema": "4.3-attack-comparison-v1",
+  "scope": "FINITE_SYNTHETIC_SOFTWARE_FIXTURES_ONLY",
+  "settlement_verifier": "PERFECT_SYNTHETIC_ASSUMPTION_NOT_DEPLOYED_CONTRACT",
+  "shared_budget_conflict": "CANCEL_ALL_SPENDERS_OF_OVERBOOKED_PRINCIPAL",
+  "source_code_hashes": {
+    "chapter4/experiments/attack_model/attack_core.py": "1efa03e2fb3f69942dba5bc4a04bb152900318117b0ad90afc2aa6698c38681d",
+    "chapter4/experiments/attack_model/fixtures.py": "8e44c9b3ed43b4ab93aeb25fa5d097c15f474d3638658c3f8245931d2066b669",
+    "chapter4/experiments/attack_model/metrics.py": "1760fc0cffe1225676fa13b7833f6890cabd2c16deae03df4e07790d6b381962",
+    "chapter4/experiments/attack_model/prepare_inputs.py": "7bc8730830e2ca43498c2deda0d137598970fc091e9f94469534e4416143fc21",
+    "chapter4/experiments/attack_model/qv_numeric_v2.py": "70228e84307b1954787b7256d23795aae509dc894f663af03648959a64136143",
+    "chapter4/experiments/attack_model/run_attack_validation.py": "8fa162f4885796d2e9af9c0de09d0d4a03c3681ddfb84f879ee30eabf9a54dc0",
+    "chapter4/experiments/attack_model/technical_gate.py": "3e77b1f797e68a3917c9c7386865040f52221dfc24c4d69ff85bcf54d41f6467",
+    "chapter4/experiments/attack_model/tests/test_attack_model.py": "57e4d49d1deed74883a1f285a81e38e69f6aaf26e95a468f9af66f0c184892d4",
+    "chapter4/experiments/attack_model/tests/test_numeric_patch.py": "7118275e4c77dd4efacd845981f906be4b976d564636511532976e614d2a3ba0",
+    "chapter4/experiments/attack_model/verify_attack_model.py": "cda8d70a6843fac0449e8863599b79d56d22f63d7548d9e2790d999ef902e79a"
+  },
+  "split_special_case": "Same pre-allocation resources; allocation changes before snapshot only",
+  "target_fixed_before_decision": true
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "exposure": "EVALUATOR_ONLY_NOT_STRATEGIC_RESPONSE",
+    "outcome": "ACCEPTED",
+    "replacements": 0,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000001,
+    "updates": 2
+  },
+  {
+    "exposure": "EVALUATOR_ONLY_NOT_STRATEGIC_RESPONSE",
+    "outcome": "UNASSESSED_SEMANTICS",
+    "replacements": 0,
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "time": 1700000001,
+    "updates": 1
+  },
+  {
+    "exposure": "EVALUATOR_ONLY_NOT_STRATEGIC_RESPONSE",
+    "outcome": "ACCEPTED",
+    "replacements": 1,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000011,
+    "updates": 1
+  }
+]

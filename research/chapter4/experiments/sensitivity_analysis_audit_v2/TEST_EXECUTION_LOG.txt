@@ -1,0 +1,45 @@
+sensitivity: 20 passed; nonzero discovery; sources SHA256 unchanged
+main_audit_v2: 3 passed; nonzero discovery; sources SHA256 unchanged
+main_mc: 10 passed; nonzero discovery; sources SHA256 unchanged
+pilot: 30 passed; nonzero discovery; sources SHA256 unchanged
+attack_model: 50 passed; nonzero discovery; sources SHA256 unchanged
+initialization: 33 passed; nonzero discovery; sources SHA256 unchanged
+behavior: 49 passed; nonzero discovery; sources SHA256 unchanged
+token_weighted: 31 passed; nonzero discovery; sources SHA256 unchanged
+qv: 32 passed; nonzero discovery; sources SHA256 unchanged
+ve_cap: 52 passed; nonzero discovery; sources SHA256 unchanged
+baseline: 45 passed; nonzero discovery; sources SHA256 unchanged
+ch3_margins: 27 passed; nonzero discovery; sources SHA256 unchanged
+ch3_critical: 18 passed; nonzero discovery; sources SHA256 unchanged
+audit_new: 43 passed
+{
+  "legacy_scope_counts": {
+    "sensitivity": 20,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "attack_model": 50,
+    "initialization": 33,
+    "behavior": 49,
+    "token_weighted": 31,
+    "qv": 32,
+    "ve_cap": 52,
+    "baseline": 45,
+    "ch3_margins": 27,
+    "ch3_critical": 18
+  },
+  "legacy_scopes": 13,
+  "legacy_total": 400,
+  "new_audit_tests": 43,
+  "total_tests": 443,
+  "failures": 0,
+  "errors": 0,
+  "prior_files_unchanged": 1759,
+  "legacy_only": false,
+  "phase": "final",
+  "code_manifest_sha256": "c4c7c32ed70759ed19ddcb5acccc48720f06de32038f2f0cad41a8e6c15d81b1",
+  "audit_contract_sha256": "190b20b019defd25ffdf7cd317dca122af1bad6e2148ab427669945d0106a21d",
+  "no_zero_collection": true,
+  "required_results_fail_closed": true,
+  "existence_not_used_as_immutability_proof": true
+}

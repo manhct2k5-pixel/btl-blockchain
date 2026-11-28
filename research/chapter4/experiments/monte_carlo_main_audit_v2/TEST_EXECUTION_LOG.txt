@@ -1,0 +1,542 @@
+=== OFFICIAL TEST SUITE AUDIT EXECUTION LOG (377 TESTS) ===
+
+------------------------------------------------------------
+SCOPE: MAIN_MC | COLLECTED: 10 | PASSED: 10
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 10 items
+
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_01_pilot_results_preserved_untouched PASSED [ 10%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_02_determinism_same_seed_same_world PASSED [ 20%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_03_split_strict_pre_snapshot_timing PASSED [ 30%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_04_vote_escrow_timing_and_future_extension PASSED [ 40%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_05_source_vp_conservation PASSED [ 50%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_06_money_conservation_and_no_shared_controller_budget_inflation PASSED [ 60%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_07_order_invariance PASSED [ 70%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_08_no_future_information_leakage PASSED [ 80%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_09_declined_not_counted_as_failed_attacks PASSED [ 90%]
+chapter4/experiments/monte_carlo_main/tests/test_main_mc.py::test_10_four_estimands_denominators PASSED [100%]
+
+============================= 10 passed in 13.12s =============================
+
+------------------------------------------------------------
+SCOPE: PILOT | COLLECTED: 30 | PASSED: 30
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 30 items
+
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_attempted_outcomes_unchanged PASSED [  3%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_bribe_completion_is_discharge_not_vote_or_final_substitution PASSED [  6%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_deadline_and_rights_still_enforced PASSED [ 10%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_decline_success_null_policy_false PASSED [ 13%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_flash_and_held_loan_still_not_attack_sources PASSED [ 16%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_mobilize_completion_event PASSED [ 20%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_no_attempt_has_no_completion PASSED [ 23%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_no_final_outcome_in_actor_views PASSED [ 26%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_no_future_money_can_fund_current_fee PASSED [ 30%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_not_ready_not_failure_denominator PASSED [ 33%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_partial_refund_not_double_cost PASSED [ 36%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_split_real_completion_two_seconds PASSED [ 40%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_switch_completion_event PASSED [ 43%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::PatchTests::test_target_never_reselected PASSED [ 46%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_finite_generator_support_and_schema PASSED [ 50%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_mechanism_order_unchanged_inputs_and_results PASSED [ 53%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_parent_files_not_modified PASSED [ 56%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_pilot_limit_no_large_scale PASSED [ 60%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_seed_metadata_complete_and_family_stream_known PASSED [ 63%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_seed_stable_not_python_hash PASSED [ 66%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_split_fixed_source_and_shared_budget PASSED [ 70%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_stream_separation_preferences_not_vp PASSED [ 73%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_target_config_before_outcomes PASSED [ 76%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_ve_asset_first_and_future_extensions_not_effective PASSED [ 80%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::GeneratorTests::test_world_reproducible PASSED [ 83%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::MetricTests::test_cap_no_redistribution PASSED [ 86%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::MetricTests::test_decline_not_failed_attempt PASSED [ 90%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::MetricTests::test_money_system_conservation PASSED [ 93%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::MetricTests::test_paired_matched_differences_not_independent PASSED [ 96%]
+chapter4/experiments/monte_carlo_pilot/tests/test_pilot.py::MetricTests::test_unknown_outcome_stays_unknown PASSED [100%]
+
+============================= 30 passed in 7.32s ==============================
+
+------------------------------------------------------------
+SCOPE: ATTACK_MODEL | COLLECTED: 50 | PASSED: 50
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 50 items
+
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_after_close_blocked PASSED [  2%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_agrees_but_outcome_fails_and_still_paid PASSED [  4%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_already_target_can_be_paid_without_marginal_change PASSED [  6%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_attacker_may_decline_eligible_opportunity PASSED [  8%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_cash_conservation_every_fixture PASSED [ 10%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_denominators_separate_decline_infeasible_missing PASSED [ 12%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_every_mechanism_bribe_same_initial_resources PASSED [ 14%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_flash_returns_no_new_snapshot_vp PASSED [ 16%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_future_bribe_cannot_finance_current_fee PASSED [ 18%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_input_order_not_a_recipient_priority PASSED [ 20%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_insufficient_budget_not_in_success_denominator PASSED [ 22%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_invalid_probabilities_and_negative_money PASSED [ 24%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_mc_precision_plan_does_not_run_trials PASSED [ 26%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_missing_budget_and_payoffs_not_implicit_zero PASSED [ 28%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_missing_snapshot_rights_blocked PASSED [ 30%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_mobilization_uses_declared_positive_unused_rights PASSED [ 32%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_mobilize_cannot_assume_every_nonvoter_has_vp PASSED [ 34%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_no_attack_independent_hand_tally_and_old_governance PASSED [ 36%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_no_final_outcome_or_peer_action_in_decision_views PASSED [ 38%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_partial_refund_is_not_income_or_negative_expense PASSED [ 40%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_previous_files_unchanged PASSED [ 42%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_private_utility_not_derived_from_vp PASSED [ 44%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_recipient_strict_epsilon_boundary PASSED [ 46%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_refusal_and_full_refund PASSED [ 48%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_replacement_permission_not_inferred PASSED [ 50%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_same_second_receipt_rejected PASSED [ 52%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_seed_reproducibility_without_rng PASSED [ 54%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_setup_fee_paid_even_failed_not_double_counted PASSED [ 56%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_shared_principal_overbooked_fee_batch_cancelled PASSED [ 58%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_shared_recipient_principal_no_duplicate_budget PASSED [ 60%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_split_after_snapshot_rejected PASSED [ 62%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_split_cannot_mint_vp PASSED [ 64%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_split_source_conserved_and_shared_budget PASSED [ 66%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_successful_choice_switch_preserves_source_and_count PASSED [ 68%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_timing_not_invented_from_final_outcome PASSED [ 70%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_unknown_outcome_not_false PASSED [ 72%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_unknown_rights_not_zero PASSED [ 74%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_unverified_flash_or_held_loan_not_assigned_success_probability PASSED [ 76%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_ve_missing_assets_not_historical_vp_conversion PASSED [ 78%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_ve_no_future_lock_extension PASSED [ 80%]
+chapter4/experiments/attack_model/tests/test_attack_model.py::AttackModelTests::test_worst_case_escrow_not_expected_cost_funding PASSED [ 82%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_cap_no_redistribution PASSED [ 84%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_formula_no_change_fifty_oracles PASSED [ 86%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_future_ballot_forbidden PASSED [ 88%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_nonfinite_negative PASSED [ 90%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_real_imports PASSED [ 92%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_repeated_mechanisms_same_process PASSED [ 94%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_validation_before_cached_lookup_all_orders PASSED [ 96%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_ve_future_lock_events_not_backdated PASSED [ 98%]
+chapter4/experiments/attack_model/tests/test_numeric_patch.py::NumericPatchTests::test_zero_one_decimal PASSED [100%]
+
+============================= 50 passed in 7.16s ==============================
+
+------------------------------------------------------------
+SCOPE: INITIALIZATION | COLLECTED: 33 | PASSED: 33
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 33 items
+
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_a_no_overrides PASSED [  3%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_actor_roles_not_from_vp PASSED [  6%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_assignment_wrong_block_network_and_claim PASSED [  9%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_b_no_future_incidence_or_votes PASSED [ 12%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_b_rejects_historical_event_queue PASSED [ 15%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_bad_budget_keys_or_values PASSED [ 18%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_bad_components PASSED [ 21%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_budget_shared_by_principal PASSED [ 24%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_changing_future_votes_does_not_change_current_view PASSED [ 27%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_choice_out_of_range PASSED [ 30%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_declared_vp_never_becomes_vote_or_verified_right PASSED [ 33%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_duplicate_normalized_wallet PASSED [ 36%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_duplicate_proposal PASSED [ 39%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_duplicate_vote PASSED [ 42%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_duplicate_wallet_proposal PASSED [ 45%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_end_boundary PASSED [ 48%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_future_rule_or_snapshot PASSED [ 51%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_initial_zero_votes_unknown_budget PASSED [ 54%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_invalid_time_or_fk PASSED [ 57%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_mismatched_block_or_network PASSED [ 60%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_missing_evidence_is_unverified PASSED [ 63%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_missing_versus_declared_zero_budget PASSED [ 66%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_monotone_clock_no_replacement PASSED [ 69%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_no_archive_outcome_in_actor_view PASSED [ 72%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_no_component_double_count PASSED [ 75%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_no_future_proposal PASSED [ 78%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_no_primary_block_on_auxiliary_chain PASSED [ 81%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_no_unsupported_social_or_behavior_fields PASSED [ 84%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_other_wallet_votes_remain_hidden PASSED [ 87%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_proposal_specific_weight PASSED [ 90%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_same_data_seed_export_identical PASSED [ 93%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_same_second_predecision PASSED [ 96%]
+chapter4/initialization/tests/test_initialization.py::InitializationTests::test_scenario_type_validation PASSED [100%]
+
+============================= 33 passed in 0.07s ==============================
+
+------------------------------------------------------------
+SCOPE: BEHAVIOR | COLLECTED: 49 | PASSED: 49
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 49 items
+
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_assumed_vp_requires_policy_opt_in PASSED [  2%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_choice_outside_metadata_refused PASSED [  4%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_configuration_order_not_information_priority PASSED [  6%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_conflicting_initial_vp_not_silently_overridden PASSED [  8%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_decision_uses_increment_not_positive_utility_level PASSED [ 10%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_denied_right_does_not_vote PASSED [ 12%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_duplicate_context_or_schedule_refused PASSED [ 14%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_empty_scope_is_not_ready PASSED [ 16%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_end_is_inclusive PASSED [ 18%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_epsilon_strict_and_not_double_charged PASSED [ 20%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_equal_to_baseline_keeps_baseline PASSED [ 22%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_evidence_layer_never_upgraded PASSED [ 24%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_exact_receipt_second_not_yet_visible PASSED [ 26%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_exact_threshold_accepts PASSED [ 28%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_explicit_no_cash_allows_unknown_budget PASSED [ 30%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_history_replay_mode_cannot_be_behavior_world PASSED [ 32%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_insufficient_known_budget_invalidates_action PASSED [ 34%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_invalid_finite_parameters PASSED [ 36%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_missing_currency_not_zero PASSED [ 38%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_missing_epsilon_refused PASSED [ 40%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_missing_value_or_probability_refused PASSED [ 42%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_money_conversion_cost_and_debit_once PASSED [ 44%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_negative_increment_waits PASSED [ 46%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_no_automatic_learning_when_review_disabled PASSED [ 48%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_no_future_outcome_or_participant_list_in_views PASSED [ 51%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_no_tin_tout_or_strategic_defaults PASSED [ 53%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_positive_choice_tie_uses_metadata_index PASSED [ 55%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_positive_increment_votes PASSED [ 57%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_probabilities_do_not_default_to_uniform PASSED [ 59%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_rational_inputs_and_expected_utility_hand_example PASSED [ 61%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_received_new_information_triggers_review PASSED [ 63%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_repeated_run_not_allowed PASSED [ 65%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_replacement_denied PASSED [ 67%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_replacement_subtracts_old_and_preserves_count PASSED [ 69%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_retained_oracle_does_not_drive_choice PASSED [ 71%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_same_config_seed_identical_results PASSED [ 73%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_same_second_no_view_after_others_commit PASSED [ 75%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_schedule_before_or_after_window_refused PASSED [ 77%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_seed_and_unit_required PASSED [ 79%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_shared_account_enough_cash_spends_without_minting PASSED [ 81%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_shared_account_oversubscription_cancels_spenders PASSED [ 83%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_three_choices_keep_invalid_as_choice PASSED [ 85%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_unknown_budget_for_positive_cash_refuses PASSED [ 87%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_unknown_budget_stays_null PASSED [ 89%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_unknown_right_refuses_run_not_default_zero PASSED [ 91%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_unsupported_governance_metadata_not_ready_before_any_action PASSED [ 93%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_vp_is_not_money_or_utility PASSED [ 95%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_wrong_block_network_refused PASSED [ 97%]
+chapter4/behavior/tests/test_behavior.py::BehaviorTests::test_zero_vp_does_not_vote PASSED [100%]
+
+============================= 49 passed in 1.63s ==============================
+
+------------------------------------------------------------
+SCOPE: TOKEN_WEIGHTED | COLLECTED: 31 | PASSED: 31
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 31 items
+
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_abstain_is_metadata_option_and_rule_specific PASSED [  3%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_accepted_is_not_execution PASSED [  6%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_adapter_preserves_decisions_views_accounts PASSED [  9%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_assumed_rights_opt_in PASSED [ 12%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_atomic_invalid_batch PASSED [ 16%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_atomically_rejected_batch_does_not_consume_id PASSED [ 19%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_before_start_after_end_rejected PASSED [ 22%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_component_dimensions_and_sum PASSED [ 25%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_decimal_weights PASSED [ 29%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_distribution_known_values_and_zero PASSED [ 32%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_duplicate_wallet_or_version PASSED [ 35%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_exact_threshold_and_tie PASSED [ 38%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_gini_pairwise_independent_oracle PASSED [ 41%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_historical_duplicate_not_silently_replaced PASSED [ 45%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_mechanism_guard_does_not_reuse_old_threshold_for_new_unit PASSED [ 48%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_mixed_origin_or_unproven_verified_right PASSED [ 51%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_multi_choice_invalid_option PASSED [ 54%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_negative_nonfinite_weight_component PASSED [ 58%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_no_future_ballot_or_evaluation PASSED [ 61%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_no_vp_across_proposals PASSED [ 64%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_official_label_cannot_adjust_outcome PASSED [ 67%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_open_outcome_is_administrative_only PASSED [ 70%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_pending_or_missing_source_rejected PASSED [ 74%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_replacement_batch_outcome_change PASSED [ 77%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_replacement_does_not_change_snapshot_vp PASSED [ 80%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_replacement_keeps_count_and_moves_weight PASSED [ 83%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_replacement_requires_explicit_permission PASSED [ 87%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_snapshot_network_block_proposal PASSED [ 90%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_sum_final_ballots_not_components_again PASSED [ 93%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_timestamp_end_inclusive PASSED [ 96%]
+chapter4/mechanisms/token_weighted/tests/test_mechanism.py::MechanismTests::test_weight_interface_receives_time_and_snapshot_context PASSED [100%]
+
+============================= 31 passed in 1.31s ==============================
+
+------------------------------------------------------------
+SCOPE: QV | COLLECTED: 32 | PASSED: 32
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 32 items
+
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_actual_engine_and_protected_inputs PASSED [  3%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_bad_numeric_inputs PASSED [  6%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_behavior_fixed_views_choices_resources_and_replacement PASSED [  9%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_common_policy_control_isolates_weight_change PASSED [ 12%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_component_provenance_mismatch_rejected PASSED [ 15%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_decimal_perfect_roots PASSED [ 18%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_determinism_and_order PASSED [ 21%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_disparate_vp_hand_oracle PASSED [ 25%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_distribution_hand_oracle PASSED [ 28%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_duplicate_wallet_and_version_atomic PASSED [ 31%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_equal_two_wallets PASSED [ 34%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_future_ballot_or_evaluation_forbidden PASSED [ 37%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_irrational_exact_proportional_tie PASSED [ 40%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_multichoice_scores_but_no_semantic_imputation PASSED [ 43%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_near_boundary_beyond_display_precision PASSED [ 46%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_no_normalization_or_component_double_counting PASSED [ 50%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_old_governance_rejects_qv PASSED [ 53%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_one_wallet_hand_oracle PASSED [ 56%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_precision_limit_returns_unassessed_not_tie PASSED [ 59%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_raw_vp_components_not_added_again PASSED [ 62%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_replacement_cannot_mint_snapshot_vp PASSED [ 65%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_replacement_explicit_and_historical_not_inferred PASSED [ 68%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_replacement_moves_score_not_count_or_vp PASSED [ 71%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_rounded_totals_alone_not_decisive PASSED [ 75%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_snapshot_network_and_rights_not_fabricated PASSED [ 78%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_special_family_exclusion_independent_of_favorable_score PASSED [ 81%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_split_fixed_vp_changes_outcome_hand_oracle PASSED [ 84%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_sqrt_interval_rational_oracle PASSED [ 87%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_strict_zero_gap_boundary_two_sides PASSED [ 90%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_transformed_tie_with_distinct_raw_totals PASSED [ 93%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_units_and_old_threshold_rejected PASSED [ 96%]
+chapter4/mechanisms/quadratic_voting/tests/test_qv.py::QVTests::test_zero_vp_and_empty PASSED [100%]
+
+============================= 32 passed in 2.24s ==============================
+
+------------------------------------------------------------
+SCOPE: VE_CAP | COLLECTED: 52 | PASSED: 52
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 52 items
+
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_cannot_withdraw_early PASSED [  1%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_create_after_snapshot_has_no_prior_rights PASSED [  3%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_delegation_and_transfer_disabled PASSED [  5%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_duplicate_event_and_time_backwards PASSED [  7%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_duplicate_position_id_rejected PASSED [  9%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_expired_at_boundary PASSED [ 11%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_explicit_asset_controller_required PASSED [ 13%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_extension_after_snapshot_not_backdated PASSED [ 15%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_extension_before_snapshot_increases_rights PASSED [ 17%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_extension_invalid_or_expired PASSED [ 19%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_frozen_rights_do_not_decay_during_proposal PASSED [ 21%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_increase_after_snapshot_ignored PASSED [ 23%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_increase_funded_amount PASSED [ 25%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_invalid_amount_and_asset_units PASSED [ 26%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_invalid_frozen_negative_and_mapping PASSED [ 28%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_linear_decay_exact_oracle PASSED [ 30%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_maximum_duration_hand_oracle PASSED [ 32%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_minimum_lock_is_not_minimum_remaining PASSED [ 34%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_no_lock_explicit_zero PASSED [ 36%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_no_second_lock_before_withdrawal PASSED [ 38%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_opportunity_cost_explicit_units_no_principal_loss PASSED [ 40%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_over_maximum_and_below_minimum_rejected PASSED [ 42%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_snapshot_future_and_wrong_network PASSED [ 44%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_snapshot_map_immutable PASSED [ 46%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_source_vp_not_treated_as_locked_token PASSED [ 48%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_split_same_duration_preserves_total_ve PASSED [ 50%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_unknown_wallet_not_zero_lock PASSED [ 51%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_withdraw_expired_conserves_principal PASSED [ 53%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::VoteEscrowTests::test_zero_duration_rejected PASSED [ 55%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_above_cap PASSED [ 57%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_at_cap PASSED [ 59%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_below_cap PASSED [ 61%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_conservation_and_no_redistribution PASSED [ 63%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_decimal_exact_near_tie PASSED [ 65%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_delegation_cannot_copy_source PASSED [ 67%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_duplicate_ballot_atomic PASSED [ 69%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_multiple_components_not_added_again PASSED [ 71%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_negative_nonfinite_cap_and_unit PASSED [ 73%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_post_delegation_aggregation PASSED [ 75%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_replacement_moves_capped_weight PASSED [ 76%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_split_wallet_same_controller_changes_outcome PASSED [ 78%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::CappingTests::test_zero_cap PASSED [ 80%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_all_twelve_declared_cases_resource_conservation PASSED [ 82%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_behavior_log_views_resources_unchanged PASSED [ 84%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_binary_yes_no_same_policy_across_three_weights PASSED [ 86%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_historical_threshold_and_bad_unit_rejected PASSED [ 88%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_input_order_deterministic PASSED [ 90%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_multiple_choice_unassessed PASSED [ 92%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_no_future_ballot PASSED [ 94%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_no_votes_and_tie PASSED [ 96%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_prior_files_and_actual_imports PASSED [ 98%]
+chapter4/mechanisms/vote_escrow_capping/tests/test_ve_cap.py::IntegrationTests::test_public_ballot_validation_even_with_warm_qv_cache PASSED [100%]
+
+============================= 52 passed in 2.58s ==============================
+
+------------------------------------------------------------
+SCOPE: BASELINE | COLLECTED: 45 | PASSED: 45
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 45 items
+
+baseline/tests/test_baseline.py::InputTests::test_cli_refuses_output_outside_baseline PASSED [  2%]
+baseline/tests/test_baseline.py::InputTests::test_component_count_and_total_checked 
+baseline/tests/test_baseline.py::InputTests::test_component_count_and_total_checked PASSED [  4%]
+baseline/tests/test_baseline.py::InputTests::test_csv_header_and_read_errors PASSED [  6%]
+baseline/tests/test_baseline.py::InputTests::test_decimal_addition_avoids_binary_rounding_in_tally PASSED [  8%]
+baseline/tests/test_baseline.py::InputTests::test_delegated_power_is_already_in_total PASSED [ 11%]
+baseline/tests/test_baseline.py::InputTests::test_duplicate_proposal_rejected PASSED [ 13%]
+baseline/tests/test_baseline.py::InputTests::test_duplicate_vote_id_rejected PASSED [ 15%]
+baseline/tests/test_baseline.py::InputTests::test_label_is_checked_per_proposal PASSED [ 17%]
+baseline/tests/test_baseline.py::InputTests::test_literal_na_is_a_choice_not_null PASSED [ 20%]
+baseline/tests/test_baseline.py::InputTests::test_missing_vote_foreign_key_rejected PASSED [ 22%]
+baseline/tests/test_baseline.py::InputTests::test_nan_infinite_negative_rejected 
+baseline/tests/test_baseline.py::InputTests::test_nan_infinite_negative_rejected PASSED [ 24%]
+baseline/tests/test_baseline.py::InputTests::test_nonintegral_choice_and_boolean_rejected 
+baseline/tests/test_baseline.py::InputTests::test_nonintegral_choice_and_boolean_rejected PASSED [ 26%]
+baseline/tests/test_baseline.py::InputTests::test_same_wallet_second_version_is_not_automatically_added PASSED [ 28%]
+baseline/tests/test_baseline.py::InputTests::test_snapshot_future_and_missing_block_time PASSED [ 31%]
+baseline/tests/test_baseline.py::InputTests::test_voting_window_and_boundaries 
+baseline/tests/test_baseline.py::InputTests::test_voting_window_and_boundaries PASSED [ 33%]
+baseline/tests/test_baseline.py::InputTests::test_wallet_normalization_rejects_case_variants PASSED [ 35%]
+baseline/tests/test_baseline.py::InputTests::test_zero_vp_is_not_deleted PASSED [ 37%]
+baseline/tests/test_baseline.py::RuleTests::test_abstain_not_winner_and_not_added_to_yes PASSED [ 40%]
+baseline/tests/test_baseline.py::RuleTests::test_accept_reject_and_for_against_have_versioned_option_sets PASSED [ 42%]
+baseline/tests/test_baseline.py::RuleTests::test_arbitrary_poll_is_finished_above_threshold PASSED [ 44%]
+baseline/tests/test_baseline.py::RuleTests::test_budget_and_manual_layers_do_not_fix_tally_outcome PASSED [ 46%]
+baseline/tests/test_baseline.py::RuleTests::test_duplicate_labels_follow_each_source_projection PASSED [ 48%]
+baseline/tests/test_baseline.py::RuleTests::test_early_numeric_key_source_bug_is_not_silently_repaired PASSED [ 51%]
+baseline/tests/test_baseline.py::RuleTests::test_invalid_winner_rejects_custom_poll PASSED [ 53%]
+baseline/tests/test_baseline.py::RuleTests::test_invalid_winner_was_not_a_rule_before_added PASSED [ 55%]
+baseline/tests/test_baseline.py::RuleTests::test_javascript_numeric_key_order PASSED [ 57%]
+baseline/tests/test_baseline.py::RuleTests::test_march_17_legacy_yes_no_gap_and_march_24_fix PASSED [ 60%]
+baseline/tests/test_baseline.py::RuleTests::test_missing_reference_does_not_shrink_primary_B_denominator PASSED [ 62%]
+baseline/tests/test_baseline.py::RuleTests::test_no_rule_is_not_defaulted_to_current_version PASSED [ 64%]
+baseline/tests/test_baseline.py::RuleTests::test_no_strip_normalization_is_invented PASSED [ 66%]
+baseline/tests/test_baseline.py::RuleTests::test_official_labels_cannot_change_B_gate_or_formula PASSED [ 68%]
+baseline/tests/test_baseline.py::RuleTests::test_published_scores_poisoning_does_not_change_vote_totals_or_outcome PASSED [ 71%]
+baseline/tests/test_baseline.py::RuleTests::test_threshold_absent_is_not_silently_assumed PASSED [ 73%]
+baseline/tests/test_baseline.py::RuleTests::test_threshold_equality_is_allowed_but_majority_is_strict PASSED [ 75%]
+baseline/tests/test_baseline.py::RuleTests::test_threshold_is_winning_option_not_total_participating PASSED [ 77%]
+baseline/tests/test_baseline.py::RuleTests::test_tie_winner_first_then_last_is_source_semantics PASSED [ 80%]
+baseline/tests/test_baseline.py::RuleTests::test_types_do_not_imply_an_unobserved_threshold 
+baseline/tests/test_baseline.py::RuleTests::test_types_do_not_imply_an_unobserved_threshold PASSED [ 82%]
+baseline/tests/test_baseline.py::RuleTests::test_unknown_prototype_like_label_is_not_executed PASSED [ 84%]
+baseline/tests/test_baseline.py::RuleTests::test_unreviewed_family_is_an_unknown_rule PASSED [ 86%]
+baseline/tests/test_baseline.py::RuleTests::test_version_uses_close_not_future_commit PASSED [ 88%]
+baseline/tests/test_baseline.py::RuleTests::test_zero_and_empty_threshold_rule_reject PASSED [ 91%]
+baseline/tests/test_baseline.py::TemporalTests::test_history_excludes_equal_timestamp_and_future PASSED [ 93%]
+baseline/tests/test_baseline.py::TemporalTests::test_holdout_values_cannot_change_development_sample PASSED [ 95%]
+baseline/tests/test_baseline.py::TemporalTests::test_participant_statistics_have_no_eligible_turnout PASSED [ 97%]
+baseline/tests/test_baseline.py::TemporalTests::test_phase_boundaries PASSED [100%]
+
+=================== 45 passed, 21 subtests passed in 0.07s ====================
+
+------------------------------------------------------------
+SCOPE: CH3_MARGINS | COLLECTED: 27 | PASSED: 27
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 27 items
+
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_abstain_does_not_become_affirmative PASSED [  3%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_addition_does_not_claim_nonvoter_supply PASSED [  7%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_bad_choices_and_targets_raise PASSED [ 11%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_decimal_margin_is_not_rounded_to_one_vp PASSED [ 14%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_duplicate_label_first_index_projection PASSED [ 18%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_exact_threshold_rejection_can_have_infimum_zero PASSED [ 22%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_exhaustive_cell_membership_matches_direct_govern PASSED [ 25%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_invalid_tie_version_changes_closed_endpoint PASSED [ 29%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_large_gap PASSED      [ 33%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_minimum_prefers_closed_direction_at_same_infimum PASSED [ 37%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_no_rule_and_missing_threshold_are_unknown_not_zero PASSED [ 40%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_nonbinary_finished_has_bounded_rejection_interval PASSED [ 44%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_not_enough_transfer_capacity PASSED [ 48%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_official_status_and_delegated_components_are_not_solver_inputs PASSED [ 51%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_reject_to_accept_strict_tie_boundary PASSED [ 55%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_threshold_can_bind_more_than_majority PASSED [ 59%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_transfer_halves_majority_but_addition_does_not PASSED [ 62%]
+ch3_3_3_1/tests/test_margins.py::MarginTests::test_zero_tally_has_zero_unattained_infimum PASSED [ 66%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_bounded_interval_can_have_no_wallet_subset PASSED [ 70%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_bounded_search_does_not_mislabel_greedy_as_optimal PASSED [ 74%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_decimal_wallet_lattice_is_derived_not_one_vp PASSED [ 77%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_exhaustive_wallet_subsets_match_both_algorithms PASSED [ 81%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_indivisible_wallet_overshoots_continuous_bound PASSED [ 85%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_multiple_target_intervals PASSED [ 88%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_negative_weight_refused PASSED [ 92%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_search_exhaustion_can_prove_infeasible PASSED [ 96%]
+ch3_3_3_1/tests/test_margins.py::WalletTests::test_zero_wallets_and_unavailable_ranges PASSED [100%]
+
+============================= 27 passed in 0.92s ==============================
+
+------------------------------------------------------------
+SCOPE: CH3_CRITICAL | COLLECTED: 18 | PASSED: 18
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\OS\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\BTL_Blockchain
+plugins: anyio-4.14.2, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 18 items
+
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_capacity_open_closed_infinite PASSED [  5%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_critical_conditions_no_arbitrary_percent PASSED [ 11%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_duplicate_missing_keys PASSED [ 16%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_empty_and_zero_are_undefined PASSED [ 22%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_equal_weights PASSED [ 27%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_gini_exhaustive_pairwise_oracle PASSED [ 33%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_interval_not_just_lower_bound PASSED [ 38%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_manual_fractional PASSED [ 44%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_multiple_intervals PASSED [ 50%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_negative_rejected PASSED [ 55%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_permutation_and_scale PASSED [ 61%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_quantile_interpolation PASSED [ 66%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_ranks_with_ties PASSED [ 72%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_ratios_and_denominators PASSED [ 77%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_signed_gap PASSED    [ 83%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_single_and_zero_weights PASSED [ 88%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_spearman PASSED      [ 94%]
+ch3_3_3_2/tests/test_analysis.py::MetricTests::test_strict_flag_does_not_mean_infeasible PASSED [100%]
+
+============================= 18 passed in 0.06s ==============================
+
+============================================================
+TOTAL TESTS VERIFIED AND PASSED: 377
+STATUS: STRICT AUDIT VERIFICATION PASSED (100% SUCCESS)
+============================================================

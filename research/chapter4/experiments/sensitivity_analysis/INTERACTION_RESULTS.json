@@ -1,0 +1,90 @@
+{
+  "1": {
+    "25000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0
+    },
+    "50000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0
+    },
+    "100000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0
+    },
+    "200000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0
+    }
+  },
+  "2": {
+    "25000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 35
+    },
+    "50000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 28
+    },
+    "100000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 18
+    },
+    "200000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 4
+    }
+  },
+  "4": {
+    "25000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 52
+    },
+    "50000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 40
+    },
+    "100000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19
+    },
+    "200000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 4
+    }
+  },
+  "8": {
+    "25000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 52
+    },
+    "50000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 40
+    },
+    "100000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19
+    },
+    "200000": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 4
+    }
+  }
+}

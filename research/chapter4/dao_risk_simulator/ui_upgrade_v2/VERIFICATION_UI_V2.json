@@ -1,0 +1,32 @@
+{
+  "app_version": "DAO-RISK-SIMULATOR-1.0",
+  "errors": 0,
+  "failures": 0,
+  "model_fingerprint": "e98ef01b090128fdef0875783be73876a81b236658abe262da55eacd88f1403f",
+  "new_ui_sha256": "61af496aae86f9657b2dcf42b7a44421ac906104f1f049bd4b28ad5a4955c4a0",
+  "previous_release_kept": true,
+  "research_files_unchanged": 2060,
+  "scope_counts": {
+    "app": 62,
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "sensitivity_audit_v2": 43,
+    "token_weighted": 31,
+    "ux_v2": 9,
+    "ve_cap": 52
+  },
+  "service_sha256": "db0a1b1cc02c5eb25588ac41a26c5e87e7209e2be57eb633aaeb5a2b697daace",
+  "skips": 0,
+  "total_tests": 514,
+  "ui_version": "2.0",
+  "zero_collection": false
+}

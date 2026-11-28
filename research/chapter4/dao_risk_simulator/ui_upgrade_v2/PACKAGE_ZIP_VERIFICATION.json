@@ -1,0 +1,13 @@
+{
+  "crc_passed": true,
+  "extracted_file_hashes_match": 169,
+  "extracted_path": "C:\\Users\\OS\\AppData\\Local\\Temp\\dao-ch4-unpacked-f49dj94s\\dao_risk_release",
+  "packaged_health": "ok",
+  "path_traversal_check_passed": true,
+  "runtime_tests_passed": 24,
+  "runtime_tests_pending": false,
+  "ui_version": "2.0",
+  "zip_bytes": 11567356,
+  "zip_path": "D:\\BTL_Blockchain\\chapter4\\dao_risk_simulator\\ui_upgrade_v2\\DAO_Risk_Simulator_UI_V2.zip",
+  "zip_sha256": "ebacadf651dabc4947b7f18b899b00bb796a05b6592aa930dca91585238f250f"
+}

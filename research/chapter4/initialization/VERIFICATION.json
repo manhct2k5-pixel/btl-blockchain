@@ -1,0 +1,14 @@
+{
+  "Monte_Carlo_performed": false,
+  "behavior_or_attack_simulation_performed": false,
+  "errors": 0,
+  "failures": 0,
+  "identical_output_files": 17,
+  "network_disabled_during_verification_replay": true,
+  "proposals_replayed_matching_baseline": 1023,
+  "protected_prior_files_unchanged": 1292,
+  "readiness": "INITIALIZATION_SCAFFOLD_READY_BEHAVIOR_PARAMETERS_UNIDENTIFIED",
+  "retained_events_replayed": 63662,
+  "root_initial_states_independently_inspected": 2,
+  "tests": 33
+}

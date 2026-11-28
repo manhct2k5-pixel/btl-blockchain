@@ -1,0 +1,38 @@
+{
+  "additional_internal_evaluation_widths": [
+    1440,
+    768,
+    375
+  ],
+  "at_utc": "2026-11-19T15:06:58.227514+00:00",
+  "evaluation": "PASS_SAME_PROVIDER_INTERNAL_AGENT_NO_CROSS_PROVIDER_CLAIM",
+  "health": "ok",
+  "model_fingerprint": "8bb8aacf7f7b6bc6dc11fb2509013027faacdc696d88814274fca55e330ab07d",
+  "real_browser_actions": [
+    "Open overview",
+    "Navigate configuration",
+    "Explicit synthetic grant checkbox",
+    "Click run single",
+    "Navigate comparison",
+    "Click paired comparison TW QV CAP",
+    "Inspect rendered results and graph",
+    "Check final overview verified test badge"
+  ],
+  "screenshots": [
+    "screenshots/desktop_overview.png",
+    "screenshots/desktop_comparison.png",
+    "screenshots/mobile_overview.png"
+  ],
+  "snapshot_limitation": "Interactive tree snapshot returned EOF on configuration; doctor passed; semantic actions, rendered text and screenshots succeeded",
+  "url": "http://127.0.0.1:8501",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ]
+  ]
+}

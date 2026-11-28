@@ -1,0 +1,502 @@
+{
+  "baseline\\ABM_INPUT_SPEC.md": {
+    "bytes": 6866,
+    "sha256": "0391f16ca39568d6cc50d4ba3e7136f6a34793d5e0edac4ddfb8337e89a92b8d"
+  },
+  "baseline\\BASELINE_DESIGN.md": {
+    "bytes": 5691,
+    "sha256": "da0eec8c4cb2173b2183d1d32e83472312b900b6d55da2b8f13099623e6020c2"
+  },
+  "baseline\\BASELINE_MISMATCHES.csv": {
+    "bytes": 455661,
+    "sha256": "3f41f1e68780ae96f4ab6984ef4b0f4b2be13d7a0248e85268fa7e08a1feca84",
+    "rows": 1702,
+    "columns": [
+      "snapshot_id",
+      "issue_code",
+      "category",
+      "details",
+      "source_raw_file"
+    ]
+  },
+  "baseline\\BASELINE_RESULTS.md": {
+    "bytes": 14176,
+    "sha256": "bd65b2959d58b59d87e4ba5c98fb43cffc445963e827be16d2500424617bb994"
+  },
+  "baseline\\BASELINE_VALIDATION.csv": {
+    "bytes": 1842044,
+    "sha256": "0a4974383a708c1f8fed6da329ec3104b82028659193c31dd90f1f2eba6ddaa0",
+    "rows": 2852,
+    "columns": [
+      "snapshot_id",
+      "governance_proposal_id",
+      "cohort",
+      "phase",
+      "proposal_type",
+      "created",
+      "voting_end",
+      "computed_votes",
+      "computed_total_vp",
+      "computed_option_vp_json",
+      "snapshot_count_match",
+      "snapshot_total_match",
+      "snapshot_option_match",
+      "snapshot_max_option_abs_error",
+      "snapshot_total_abs_error",
+      "pending_votes",
+      "snapshot_block_timestamp_valid",
+      "level_a_final",
+      "candidate_rule_commit",
+      "candidate_rule_family",
+      "candidate_source_path",
+      "candidate_source_sha256",
+      "rule_error",
+      "default_dependency_gap",
+      "production_deployment_verified",
+      "threshold_effective",
+      "label_projection",
+      "winner_label",
+      "computed_governance_outcome",
+      "official_status_observed",
+      "official_status_as_voting_outcome",
+      "official_status_basis",
+      "level_b_eligible_pre_outcome",
+      "level_b_exclusion_reason",
+      "governance_comparison_available",
+      "governance_match",
+      "level_c_source_selected",
+      "c_selection_uses_outcome",
+      "manual_adjustment_fields_present_current",
+      "manual_fields_updated_at_current",
+      "budget_layer_unverified",
+      "duplicate_choice_labels",
+      "source_raw_file"
+    ]
+  },
+  "baseline\\FORMULA_REVIEW_LOG.md": {
+    "bytes": 1589,
+    "sha256": "48f3a40e502b2f838409da523e0965b0c1255ea8777a3068e0735feaf44eac26"
+  },
+  "baseline\\README.md": {
+    "bytes": 4206,
+    "sha256": "bf08f40ae6ea39e3ccff503dc8572cbec1e1c2a0fe1802d8c35edc9db0be81fd"
+  },
+  "baseline\\RULE_CATALOG.json": {
+    "bytes": 16222,
+    "sha256": "3787c895e5a807852c843e9cfbe117acb51f6a99f63d14cfbe9d6d9d65e39a65"
+  },
+  "CH3_3_1_1_AGENT_MODEL.md": {
+    "bytes": 19173,
+    "sha256": "67c9e623f02f4f7e3ce80a46a09bb2add5a57dccef3b0ebfa51ca455218feb11"
+  },
+  "CH3_3_1_1_REPORT_DRAFT.md": {
+    "bytes": 17031,
+    "sha256": "c6612c75196034b8a82c95ae0e0439ff52c4857cbc983f44e4888185d068f2fe"
+  },
+  "CH3_3_1_1_REVIEW.md": {
+    "bytes": 13612,
+    "sha256": "c970bf609cc85083b50b5cd55a27391cd29a5b4e010e27e7062506210d61bee9"
+  },
+  "CH3_3_1_1_UTILITY_MODEL.md": {
+    "bytes": 16692,
+    "sha256": "a14ff7eed51599b4d2823853ed960b2dd8c1a3f8eab1e6f2425f20b419e1ca7e"
+  },
+  "CH3_3_1_1_VARIABLES.md": {
+    "bytes": 16828,
+    "sha256": "143dd372c3ad69ffd3044473a527da4972afb5751b8068fc1204f3f2c59cc5e8"
+  },
+  "CH3_3_1_2_BUDGET_MODEL.md": {
+    "bytes": 16305,
+    "sha256": "de746948077adae1b6f2f27f09b5e76348b05778ecefdae786d8961b1be91fa6"
+  },
+  "CH3_3_1_2_COST_MODEL.md": {
+    "bytes": 17812,
+    "sha256": "2ede09da7f1deb1ebb2c82b30469239172681b76cb7bc4989fb5f9a11c19705e"
+  },
+  "CH3_3_1_2_DATA_ASSESSMENT.md": {
+    "bytes": 15983,
+    "sha256": "c4a1344103e95a11f2855969f5a17c2ec79aa3b5346e79649d569d513674f2a4"
+  },
+  "CH3_3_1_2_REPORT_DRAFT.md": {
+    "bytes": 17351,
+    "sha256": "11ff156546e2a50ef7a5c6bc8ad8846c3a03977c851f61ece6ea73cf1850a44b"
+  },
+  "CH3_3_1_2_REVIEW.md": {
+    "bytes": 12245,
+    "sha256": "23d6c3672d261a689388f409ebe91f2774a0adf939ffaefec9065f203fe52a4b"
+  },
+  "CH3_3_2_1_DATA_AND_ASSUMPTIONS.md": {
+    "bytes": 11900,
+    "sha256": "60e35e4d85653383907ffcf2bb6d7ff51f42fe812ead4aeae0250af0d6309233"
+  },
+  "CH3_3_2_1_EQUILIBRIUM.md": {
+    "bytes": 17266,
+    "sha256": "127f467cefe87ee7f874610708e9d00889735b2b40c06fb78775ddea39356513"
+  },
+  "CH3_3_2_1_GAME_MODEL.md": {
+    "bytes": 15504,
+    "sha256": "ee631b6cc9721b3a63549874898c72c6948614ef29d8041cd514a05e6ee844b1"
+  },
+  "CH3_3_2_1_PAYOFF_MODEL.md": {
+    "bytes": 11493,
+    "sha256": "8909b66556c791ac4af6188dc28228a6b8c6cb2571e37d8c0182a39f223849e2"
+  },
+  "CH3_3_2_1_REPORT_DRAFT.md": {
+    "bytes": 17579,
+    "sha256": "e498b5c07e8df447e6f7cdeddb27a22c70a013a6666860ec432d26896e0719ac"
+  },
+  "CH3_3_2_1_REVIEW.md": {
+    "bytes": 11376,
+    "sha256": "b0e8032a3e908e9713bf4206bfcb8e5a33851914728e15071c99b1993fba07e7"
+  },
+  "CH3_3_2_2_DATA_AND_EVIDENCE.md": {
+    "bytes": 12504,
+    "sha256": "4bdf3d603a0421b7d517702dd41cffcf6b3069e94d34d08f5677d7c4c5b0ff32"
+  },
+  "CH3_3_2_2_ECONOMIC_MODEL.md": {
+    "bytes": 10079,
+    "sha256": "116edd3c49b05a9c87f2f6ae47400b4e466f928a88722f740fb308c16128091d"
+  },
+  "CH3_3_2_2_FEASIBILITY.md": {
+    "bytes": 13585,
+    "sha256": "ff71707a0be375f0bc157d498825206b9c341ecf137fbcedfa7ecf7a4ac25cb3"
+  },
+  "CH3_3_2_2_FLASH_LOAN_MECHANISM.md": {
+    "bytes": 9552,
+    "sha256": "d23f56ef85ab438f9bc85d93ee3c4e531d8d303bebc23728862c7708e1feb124"
+  },
+  "CH3_3_2_2_REPORT_DRAFT.md": {
+    "bytes": 12526,
+    "sha256": "6e88f566ab0fcbade81d9d762a48cc6dbcddc9c3650a6cb8de8a81b41b425467"
+  },
+  "CH3_3_2_2_REVIEW.md": {
+    "bytes": 10190,
+    "sha256": "a5f5718f08edde8f93f399261a0d68f42757acd3118e4c54335ae3731a50a877"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_COST_ASSESSMENT.md": {
+    "bytes": 3476,
+    "sha256": "5c051a90685d5566be81334ac82d1009e058d64aee1b5473b2fab0ab3818135d"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_REPORT_DRAFT.md": {
+    "bytes": 7085,
+    "sha256": "033bc5d30a865440544a55d13685edff9d5b09a28fad4cccaa7e5e36d1f4c7f6"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_REVIEW.md": {
+    "bytes": 4212,
+    "sha256": "404ee3c4002250d6b4ccc8c5d4ee3c392a7654bab816b851f6044275ed5f9ec7"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_SUMMARY.md": {
+    "bytes": 10043,
+    "sha256": "3057c563b0e5c170b398f0b532bca5478761886d56f8e8723fb944765e3dc00c"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_VP_MARGIN_MODEL.md": {
+    "bytes": 6767,
+    "sha256": "e28ec80305a03a3c3bc4c7650c38d4bce128a94fe96bf1549b9ed928c4568354"
+  },
+  "ch3_3_3_1\\CH3_3_3_1_VP_MARGIN_RESULTS.csv": {
+    "bytes": 5615173,
+    "sha256": "3557ecdb407971fdc95408de5b0d0b9f1a741579d0e622ee86657791264373b9",
+    "rows": 8556,
+    "columns": [
+      "snapshot_id",
+      "proposal_type",
+      "cohort",
+      "created_utc",
+      "voting_end_utc",
+      "phase",
+      "original_outcome",
+      "target_outcome",
+      "target_policy",
+      "candidate_rule_commit",
+      "candidate_rule_family",
+      "threshold_vp",
+      "original_option_vp_json",
+      "original_raw_leaders_json",
+      "original_votes",
+      "original_total_vp",
+      "original_winner_equals_threshold",
+      "level_a_final",
+      "level_b_eligible_pre_outcome",
+      "primary_binding_B",
+      "level_c_source_selected",
+      "production_deployment_verified",
+      "default_definition_gap",
+      "manual_fields_present_current",
+      "budget_layer_unverified",
+      "official_status_observed",
+      "original_governance_match",
+      "source_issue_codes_json",
+      "unit",
+      "money_cost_status",
+      "money_cost_usd",
+      "physical_attack_feasibility_certified",
+      "scenario",
+      "status",
+      "reason",
+      "vp_margin",
+      "bound_kind",
+      "margin_attained",
+      "is_proven_optimum",
+      "is_exact_infimum",
+      "target_verified_by_govern",
+      "proven_infeasible",
+      "problem_class",
+      "scenario_feasibility",
+      "lower_bound_vp",
+      "upper_bound_vp",
+      "source_choice_index",
+      "source_choice_label",
+      "destination_choice_index",
+      "destination_choice_label",
+      "witness_vp",
+      "witness_outcome",
+      "witness_governance_winner",
+      "witness_option_vp_json",
+      "witness_vote_count",
+      "witness_raw_leaders_json",
+      "raw_leader_set_changed",
+      "vote_vp_total_preserved",
+      "selected_wallet_count",
+      "selected_vp_values_json",
+      "witness_vote_id_digest",
+      "boundary_outcome",
+      "boundary_winner_equals_threshold",
+      "search_nodes",
+      "wallet_method"
+    ]
+  },
+  "ch3_3_3_1\\DELIVERY_MANIFEST.json": {
+    "bytes": 2071,
+    "sha256": "a80308f62cdffd666f1924c64d0f894621a730488e450497ad86e5c34984b716"
+  },
+  "ch3_3_3_1\\DIRECTION_INTERVALS.csv": {
+    "bytes": 734634,
+    "sha256": "bb82202494aadfd2e0440b191385bb4ee247ef4aa0586fde12c29aa67c476471",
+    "rows": 4262,
+    "columns": [
+      "snapshot_id",
+      "scenario",
+      "source_choice_index",
+      "destination_choice_index",
+      "target",
+      "target_intervals_json",
+      "infimum_vp",
+      "infimum_attained",
+      "witness_vp",
+      "witness_outcome",
+      "boundary_outcome"
+    ]
+  },
+  "ch3_3_3_1\\GROUP_METRICS.csv": {
+    "bytes": 24718,
+    "sha256": "834ee8f1aa35bc1fd9367f4562a27f898b6d7b8c7319334d1d5ef3c38e6e2c12",
+    "rows": 45,
+    "columns": [
+      "group",
+      "value",
+      "scenario",
+      "proposals",
+      "status_counts_json",
+      "quantiles_by_status_json"
+    ]
+  },
+  "ch3_3_3_1\\margins.py": {
+    "bytes": 8261,
+    "sha256": "48601a84c1db575e97ca47d1b751dc82844ce518fa2397d2a523f366862adcca"
+  },
+  "ch3_3_3_1\\OUTPUT_MANIFEST.json": {
+    "bytes": 407,
+    "sha256": "dd474e46d9610fa41ad2e60b615c72d3e533b0122a9b216e1848dab882f39a2c"
+  },
+  "ch3_3_3_1\\PROTECTED_INPUTS.json": {
+    "bytes": 164309,
+    "sha256": "0a130065ba022cb8b9e537d51a818f5dbd86b90effdabaab24ade9e87c82ff2a"
+  },
+  "ch3_3_3_1\\README.md": {
+    "bytes": 2885,
+    "sha256": "fda60cee7229e293cd9d368ea98d681658de0b29c4839b4d7757e3b128dfcd35"
+  },
+  "ch3_3_3_1\\render_reports.py": {
+    "bytes": 32477,
+    "sha256": "245f6995a5faa3ff21504d2c4e35e93aee078f50c382f9ef7e879c5e9bfaaab7"
+  },
+  "ch3_3_3_1\\replay\\CH3_3_3_1_VP_MARGIN_RESULTS.csv": {
+    "bytes": 5615173,
+    "sha256": "3557ecdb407971fdc95408de5b0d0b9f1a741579d0e622ee86657791264373b9",
+    "rows": 8556,
+    "columns": [
+      "snapshot_id",
+      "proposal_type",
+      "cohort",
+      "created_utc",
+      "voting_end_utc",
+      "phase",
+      "original_outcome",
+      "target_outcome",
+      "target_policy",
+      "candidate_rule_commit",
+      "candidate_rule_family",
+      "threshold_vp",
+      "original_option_vp_json",
+      "original_raw_leaders_json",
+      "original_votes",
+      "original_total_vp",
+      "original_winner_equals_threshold",
+      "level_a_final",
+      "level_b_eligible_pre_outcome",
+      "primary_binding_B",
+      "level_c_source_selected",
+      "production_deployment_verified",
+      "default_definition_gap",
+      "manual_fields_present_current",
+      "budget_layer_unverified",
+      "official_status_observed",
+      "original_governance_match",
+      "source_issue_codes_json",
+      "unit",
+      "money_cost_status",
+      "money_cost_usd",
+      "physical_attack_feasibility_certified",
+      "scenario",
+      "status",
+      "reason",
+      "vp_margin",
+      "bound_kind",
+      "margin_attained",
+      "is_proven_optimum",
+      "is_exact_infimum",
+      "target_verified_by_govern",
+      "proven_infeasible",
+      "problem_class",
+      "scenario_feasibility",
+      "lower_bound_vp",
+      "upper_bound_vp",
+      "source_choice_index",
+      "source_choice_label",
+      "destination_choice_index",
+      "destination_choice_label",
+      "witness_vp",
+      "witness_outcome",
+      "witness_governance_winner",
+      "witness_option_vp_json",
+      "witness_vote_count",
+      "witness_raw_leaders_json",
+      "raw_leader_set_changed",
+      "vote_vp_total_preserved",
+      "selected_wallet_count",
+      "selected_vp_values_json",
+      "witness_vote_id_digest",
+      "boundary_outcome",
+      "boundary_winner_equals_threshold",
+      "search_nodes",
+      "wallet_method"
+    ]
+  },
+  "ch3_3_3_1\\replay\\DIRECTION_INTERVALS.csv": {
+    "bytes": 734634,
+    "sha256": "bb82202494aadfd2e0440b191385bb4ee247ef4aa0586fde12c29aa67c476471",
+    "rows": 4262,
+    "columns": [
+      "snapshot_id",
+      "scenario",
+      "source_choice_index",
+      "destination_choice_index",
+      "target",
+      "target_intervals_json",
+      "infimum_vp",
+      "infimum_attained",
+      "witness_vp",
+      "witness_outcome",
+      "boundary_outcome"
+    ]
+  },
+  "ch3_3_3_1\\replay\\GROUP_METRICS.csv": {
+    "bytes": 24718,
+    "sha256": "834ee8f1aa35bc1fd9367f4562a27f898b6d7b8c7319334d1d5ef3c38e6e2c12",
+    "rows": 45,
+    "columns": [
+      "group",
+      "value",
+      "scenario",
+      "proposals",
+      "status_counts_json",
+      "quantiles_by_status_json"
+    ]
+  },
+  "ch3_3_3_1\\replay\\OUTPUT_MANIFEST.json": {
+    "bytes": 407,
+    "sha256": "dd474e46d9610fa41ad2e60b615c72d3e533b0122a9b216e1848dab882f39a2c"
+  },
+  "ch3_3_3_1\\replay\\SUMMARY.json": {
+    "bytes": 3823,
+    "sha256": "e9e2eb79377aeaaf5172be627861c1977cbd14bc6356bb4cc39c5e9f46093eba"
+  },
+  "ch3_3_3_1\\replay\\WALLET_DIRECTION_CERTIFICATES.csv": {
+    "bytes": 375857,
+    "sha256": "dcf3bef54d860188a48be8792dc22eb031c20ce9168355b42322411e8ca1e25b",
+    "rows": 2182,
+    "columns": [
+      "snapshot_id",
+      "scenario",
+      "source_choice_index",
+      "destination_choice_index",
+      "wallet_pool_size",
+      "method",
+      "search_nodes",
+      "solution_vp",
+      "subset_lattice_lower_bound_vp",
+      "direction_optimality_proven",
+      "target_intervals_json"
+    ]
+  },
+  "ch3_3_3_1\\REPLAY_LOG.txt": {
+    "bytes": 8082,
+    "sha256": "300b710bb6754e0db7ae06fdb180b4f23e70a9d23c935f22f3c58a197638cb59"
+  },
+  "ch3_3_3_1\\run_analysis.py": {
+    "bytes": 23620,
+    "sha256": "dc39c2072dbbe704e244bdce798a935398f08a4ed526591df6ea17d521461160"
+  },
+  "ch3_3_3_1\\SUMMARY.json": {
+    "bytes": 3818,
+    "sha256": "7a89f21d951d25c5ced339beb6995f8a2f6764456c55aeaa300f757024b9c21a"
+  },
+  "ch3_3_3_1\\TEST_LOG.txt": {
+    "bytes": 3515,
+    "sha256": "4859806e1e1b7ca8f2ea2abad5514cdae447102cc780bac4c6f1ab5a62a6b0f8"
+  },
+  "ch3_3_3_1\\tests\\test_margins.py": {
+    "bytes": 10642,
+    "sha256": "2ffe38dc3614483393d6e45bbfda9f0b1006080415d98263ce0d26d2ef87cd29"
+  },
+  "ch3_3_3_1\\VERIFICATION.json": {
+    "bytes": 2802,
+    "sha256": "cf8aab00b711fb6426b3891484695729e804a1a5d71610faa5f63713aab8688a"
+  },
+  "ch3_3_3_1\\verify.py": {
+    "bytes": 4540,
+    "sha256": "4fc60529eee5b20f97b60144f4bd70994635f965f67e714636562dab1c92bec5"
+  },
+  "ch3_3_3_1\\WALLET_DIRECTION_CERTIFICATES.csv": {
+    "bytes": 375857,
+    "sha256": "dcf3bef54d860188a48be8792dc22eb031c20ce9168355b42322411e8ca1e25b",
+    "rows": 2182,
+    "columns": [
+      "snapshot_id",
+      "scenario",
+      "source_choice_index",
+      "destination_choice_index",
+      "wallet_pool_size",
+      "method",
+      "search_nodes",
+      "solution_vp",
+      "subset_lattice_lower_bound_vp",
+      "direction_optimality_proven",
+      "target_intervals_json"
+    ]
+  },
+  "ch3_3_3_1\\wallet_solver.py": {
+    "bytes": 6680,
+    "sha256": "5afc1d4e9718793388bda894568898dba3c350eb2703d15c499307a64076dbe3"
+  }
+}

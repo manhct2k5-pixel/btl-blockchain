@@ -1,0 +1,11 @@
+{
+  "figures": [
+    "FIG_4_1_SPLIT_DEPENDENCE",
+    "FIG_4_2_POINTWISE_BANDS",
+    "FIG_4_3_DISCRETE_SENSITIVITY"
+  ],
+  "matplotlib_version": "3.11.2",
+  "new_experiments": false,
+  "pointwise_band_copied_without_modification": true,
+  "prior_files_unchanged": 1967
+}

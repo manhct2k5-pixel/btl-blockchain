@@ -1,0 +1,14 @@
+test_cap_no_redistribution (test_numeric_patch.NumericPatchTests.test_cap_no_redistribution) ... ok
+test_formula_no_change_fifty_oracles (test_numeric_patch.NumericPatchTests.test_formula_no_change_fifty_oracles) ... ok
+test_future_ballot_forbidden (test_numeric_patch.NumericPatchTests.test_future_ballot_forbidden) ... ok
+test_nonfinite_negative (test_numeric_patch.NumericPatchTests.test_nonfinite_negative) ... ok
+test_real_imports (test_numeric_patch.NumericPatchTests.test_real_imports) ... ok
+test_repeated_mechanisms_same_process (test_numeric_patch.NumericPatchTests.test_repeated_mechanisms_same_process) ... ok
+test_validation_before_cached_lookup_all_orders (test_numeric_patch.NumericPatchTests.test_validation_before_cached_lookup_all_orders) ... ok
+test_ve_future_lock_events_not_backdated (test_numeric_patch.NumericPatchTests.test_ve_future_lock_events_not_backdated) ... ok
+test_zero_one_decimal (test_numeric_patch.NumericPatchTests.test_zero_one_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.108s
+
+OK

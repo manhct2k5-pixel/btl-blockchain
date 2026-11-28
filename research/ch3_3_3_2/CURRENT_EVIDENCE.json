@@ -1,0 +1,33 @@
+{
+  "review_date_context": "2026-11-18 Asia/Saigon",
+  "method": "Read-only web search and official-page inspection; no collection pipeline rerun; not a production deployment audit",
+  "sources": [
+    {
+      "url": "https://github.com/decentraland/governance",
+      "observation": "Repository README describes threshold configuration through environment variables. Example setup is not a record of historical production values.",
+      "scope_limit": "Mutable default branch, no mapping from production deployment to each proposal"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/decentraland/governance/master/src/entities/Proposal/outcome.ts",
+      "observation": "Inspected source recognizes both DEFAULT_CHOICES and yes/no as default options, checks a winner threshold, and reads proposal.required_to_pass.",
+      "scope_limit": "Source branch is not a verified runtime version for 2023-2026. This observation differs from the historical abstain_default candidate and cannot repair old data by substitution. No numeric contemporary margin calculated."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/decentraland/governance/master/src/entities/Proposal/utils.ts",
+      "observation": "The inspected branch declares DEFAULT_CHOICES as yes, no, abstain.",
+      "scope_limit": "Does not prove that a historical missing constant or production configuration had the same definition"
+    },
+    {
+      "url": "https://docs.decentraland.org/dao/dao/what-do-you-need-to-participate",
+      "observation": "Official guide describes vote weight using holdings at proposal creation.",
+      "scope_limit": "Conceptual guidance does not identify all scoring deployments or eligible nonvoters for each snapshot"
+    },
+    {
+      "url": "https://docs.decentraland.org/dao/dao/how-does-the-dao-work",
+      "observation": "Official guide distinguishes Snapshot voting and committee execution.",
+      "scope_limit": "Does not supply a dated complete execution ledger or prove current administrative rules"
+    }
+  ],
+  "recent_proposals_with_verified_version_mapping_in_supplied_baseline": 0,
+  "contemporary_system_threshold_identified": false
+}

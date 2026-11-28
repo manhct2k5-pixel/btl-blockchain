@@ -1,0 +1,17 @@
+{
+  "all_existing_tests_executed_in_fresh_processes": true,
+  "assessed": 943,
+  "excluded": 80,
+  "historical_rows": 1023,
+  "historical_ve_assessed": 0,
+  "markdown_links_valid": true,
+  "original_qv_cache_helper_limitation_disclosed": true,
+  "parent_contracts_unchanged": true,
+  "prior_files_unchanged": 1491,
+  "required_outputs_present": true,
+  "result_files_replayed_identically": 10,
+  "source_code_hashes_current": true,
+  "synthetic_ve_scenarios": 12,
+  "total_tests": 287,
+  "units_and_source_conservation_checked": true
+}

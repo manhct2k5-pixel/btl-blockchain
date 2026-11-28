@@ -1,0 +1,13 @@
+Table 1: Descriptive Statistics						
+		(1)	(2)	(3)	(4)	(5)
+VARIABLES	LABELS	N	mean	sd	min	max
+						
+delegatedvp	Delegated VP	32,085.00	44,228.94	254,601.27	0.00	4,002,000.00
+relativetime_hour	VotingDelay	32,085.00	0.30	0.29	0.00	1.00
+sameasleading	SupportsLeadingOutcome	32,085.00	0.83	0.38	0.00	1.00
+thresholdmet	ThresholdMet	32,085.00	0.21	0.41	0.00	1.00
+absdiff	absdiff	32,085.00	1,200,896.64	1,756,998.18	2.57	14600230.00
+voterhistory	voterhistory	32,085.00	71.62	107.98	0.00	703.00
+personalvp	personalvp	32,085.00	33,057.77	278,047.64	0.00	14087310.00
+close	MANA price (USD)	32,085.00	1.24	1.04	0.29	5.48
+						

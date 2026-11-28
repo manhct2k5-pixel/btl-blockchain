@@ -1,0 +1,127 @@
+{
+  "source_proposals": 2852,
+  "source_votes": 177729,
+  "B": 1667,
+  "binding_B": 1023,
+  "binding_B_matching_official": 1016,
+  "binding_B_mismatching_official": 7,
+  "binding_B_in_C": 1006,
+  "binding_B_default_gap": 49,
+  "binding_B_budget_flag": 10,
+  "primary_original_outcomes": {
+    "ACCEPTED": 412,
+    "REJECTED": 606,
+    "FINISHED": 5
+  },
+  "excluded_proposals": 1829,
+  "exclusion_reasons": {
+    "NO_HISTORICAL_RULE": 1011,
+    "B_NONBINDING_TARGET_NOT_PREDEFINED": 644,
+    "NOT_CLOSED_BY_ARCHIVED_CAPTURE": 20,
+    "NO_ARCHIVED_GOVERNANCE": 152,
+    "A_NOT_FINAL_OR_INCOMPLETE": 2
+  },
+  "result_rows": 8556,
+  "scenario_results": {
+    "TRANSFER_CONTINUOUS": {
+      "proposals": 1023,
+      "status": {
+        "EXACT_MINIMUM": 307,
+        "INFIMUM_ONLY": 301,
+        "INFEASIBLE_IN_DEFINED_RELAXATION": 415
+      },
+      "verified_witnesses": 608,
+      "zero_infimum_unattained": 0,
+      "proven_attained_optima": 307,
+      "quantiles_by_status": {
+        "EXACT_MINIMUM": {
+          "n": 307,
+          "min": "346.938021049774033515",
+          "q25": "499271.7217262031766655",
+          "median": "850012.00067308738859275",
+          "q75": "1837905.6699660326633077395",
+          "max": "7302139.5959174147711792755"
+        },
+        "INFIMUM_ONLY": {
+          "n": 301,
+          "min": "3454.663787931018949041",
+          "q25": "178043.2869248614916939",
+          "median": "620911.97843371369118735",
+          "q75": "1486942.20069347101402772",
+          "max": "6192128.599989513337580384"
+        }
+      }
+    },
+    "ADD_ELIGIBLE_UNUSED": {
+      "proposals": 1023,
+      "status": {
+        "EXACT_MINIMUM": 850,
+        "INFIMUM_ONLY": 167,
+        "INFEASIBLE_IN_DEFINED_RELAXATION": 6
+      },
+      "verified_witnesses": 1017,
+      "zero_infimum_unattained": 0,
+      "proven_attained_optima": 850,
+      "quantiles_by_status": {
+        "EXACT_MINIMUM": {
+          "n": 850,
+          "min": "346.938021049774033515",
+          "q25": "500000",
+          "median": "1211308.37859082779801758",
+          "q75": "3796507.416838965350691425",
+          "max": "14604279.191834829542358551"
+        },
+        "INFIMUM_ONLY": {
+          "n": 167,
+          "min": "7792.3564044528884",
+          "q25": "769794.038560650033144162",
+          "median": "1704317.753924629021962354",
+          "q75": "3142881.9198280306333519245",
+          "max": "11373291.27549467465736227"
+        }
+      }
+    },
+    "WHOLE_WALLETS_ONE_SOURCE": {
+      "proposals": 1023,
+      "status": {
+        "FEASIBLE_UPPER_BOUND": 273,
+        "EXACT_MINIMUM": 335,
+        "INFEASIBLE_IN_DEFINED_WALLET_MODEL": 415
+      },
+      "verified_witnesses": 608,
+      "zero_infimum_unattained": 0,
+      "proven_attained_optima": 335,
+      "quantiles_by_status": {
+        "EXACT_MINIMUM": {
+          "n": 335,
+          "min": "605.64536253169554",
+          "q25": "336304.81592999875973255",
+          "median": "860731.8018731931",
+          "q75": "2026000",
+          "max": "14087309.847222222"
+        },
+        "FEASIBLE_UPPER_BOUND": {
+          "n": 273,
+          "min": "6171",
+          "q25": "451949.1874987199829538",
+          "median": "993168.0851766401676335",
+          "q75": "1895615.95482663771806777",
+          "max": "7302139.595917531739131572"
+        }
+      }
+    }
+  },
+  "usd_costs_computed": 0,
+  "search_configuration": {
+    "output": "replay",
+    "exact_wallet_limit": 28,
+    "wallet_node_limit": 10000
+  },
+  "source_integrity": {
+    "normalized_checksums_verified": 11,
+    "raw_checksums_verified": 912
+  },
+  "protected_source_files_unchanged": 1206,
+  "network_used": false,
+  "ABM_or_Monte_Carlo_executed": false
+}

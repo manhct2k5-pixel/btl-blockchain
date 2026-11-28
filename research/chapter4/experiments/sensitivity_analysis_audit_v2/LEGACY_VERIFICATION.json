@@ -1,0 +1,28 @@
+{
+  "errors": 0,
+  "existence_not_used_as_immutability_proof": true,
+  "failures": 0,
+  "legacy_only": true,
+  "legacy_scope_counts": {
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_audit_v2": 3,
+    "main_mc": 10,
+    "pilot": 30,
+    "qv": 32,
+    "sensitivity": 20,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "legacy_scopes": 13,
+  "legacy_total": 400,
+  "new_audit_tests": 0,
+  "no_zero_collection": true,
+  "prior_files_unchanged": 1759,
+  "required_results_fail_closed": true,
+  "total_tests": 400
+}

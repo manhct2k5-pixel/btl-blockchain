@@ -1,0 +1,79 @@
+{
+  "all_original_sources_unchanged": 1759,
+  "cells": [
+    {
+      "amount_fraction": "0.5",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "0.25",
+      "success": 7,
+      "worlds": 200
+    },
+    {
+      "amount_fraction": "1",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "0.25",
+      "success": 7,
+      "worlds": 200
+    },
+    {
+      "amount_fraction": "0.5",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "0.5",
+      "success": 7,
+      "worlds": 200
+    },
+    {
+      "amount_fraction": "1",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "0.5",
+      "success": 7,
+      "worlds": 200
+    },
+    {
+      "amount_fraction": "0.5",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "1",
+      "success": 7,
+      "worlds": 200
+    },
+    {
+      "amount_fraction": "1",
+      "attempted": 61,
+      "eligible": 128,
+      "remaining_of_feasible_max_fraction": "1",
+      "success": 7,
+      "worlds": 200
+    }
+  ],
+  "contract": {
+    "activation_requires_audit_tests": true,
+    "active": false,
+    "amount_fractions": [
+      "0.5",
+      "1"
+    ],
+    "amount_rule": "declared_MANA_balance*amount_fraction",
+    "cells": 6,
+    "code_preserves_future_extensions": true,
+    "end_rule": "snapshot+floor(f*(Tmax-(snapshot-create_time)))",
+    "future_extension_validity": "DROP_NO_OP_OR_SHORTENING_EXTENSION_AFTER_LONGER_NEW_LOCK",
+    "historical_evidence": false,
+    "remaining_of_feasible_max_fractions": [
+      "0.25",
+      "0.5",
+      "1"
+    ],
+    "separate_from_original_duration_only_3_cells": true,
+    "source": "monte_carlo_main/WORLDS.json",
+    "source_asset": "MANA_DECLARED_BALANCE",
+    "source_worlds": 200,
+    "version": "VE-SUPPLEMENT-AUDIT-V1"
+  },
+  "separate_from_original_56_cells": true,
+  "world_rows": 1200
+}

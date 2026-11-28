@@ -1,0 +1,38 @@
+test_a_no_overrides (test_initialization.InitializationTests.test_a_no_overrides) ... ok
+test_actor_roles_not_from_vp (test_initialization.InitializationTests.test_actor_roles_not_from_vp) ... ok
+test_assignment_wrong_block_network_and_claim (test_initialization.InitializationTests.test_assignment_wrong_block_network_and_claim) ... ok
+test_b_no_future_incidence_or_votes (test_initialization.InitializationTests.test_b_no_future_incidence_or_votes) ... ok
+test_b_rejects_historical_event_queue (test_initialization.InitializationTests.test_b_rejects_historical_event_queue) ... ok
+test_bad_budget_keys_or_values (test_initialization.InitializationTests.test_bad_budget_keys_or_values) ... ok
+test_bad_components (test_initialization.InitializationTests.test_bad_components) ... ok
+test_budget_shared_by_principal (test_initialization.InitializationTests.test_budget_shared_by_principal) ... ok
+test_changing_future_votes_does_not_change_current_view (test_initialization.InitializationTests.test_changing_future_votes_does_not_change_current_view) ... ok
+test_choice_out_of_range (test_initialization.InitializationTests.test_choice_out_of_range) ... ok
+test_declared_vp_never_becomes_vote_or_verified_right (test_initialization.InitializationTests.test_declared_vp_never_becomes_vote_or_verified_right) ... ok
+test_duplicate_normalized_wallet (test_initialization.InitializationTests.test_duplicate_normalized_wallet) ... ok
+test_duplicate_proposal (test_initialization.InitializationTests.test_duplicate_proposal) ... ok
+test_duplicate_vote (test_initialization.InitializationTests.test_duplicate_vote) ... ok
+test_duplicate_wallet_proposal (test_initialization.InitializationTests.test_duplicate_wallet_proposal) ... ok
+test_end_boundary (test_initialization.InitializationTests.test_end_boundary) ... ok
+test_future_rule_or_snapshot (test_initialization.InitializationTests.test_future_rule_or_snapshot) ... ok
+test_initial_zero_votes_unknown_budget (test_initialization.InitializationTests.test_initial_zero_votes_unknown_budget) ... ok
+test_invalid_time_or_fk (test_initialization.InitializationTests.test_invalid_time_or_fk) ... ok
+test_mismatched_block_or_network (test_initialization.InitializationTests.test_mismatched_block_or_network) ... ok
+test_missing_evidence_is_unverified (test_initialization.InitializationTests.test_missing_evidence_is_unverified) ... ok
+test_missing_versus_declared_zero_budget (test_initialization.InitializationTests.test_missing_versus_declared_zero_budget) ... ok
+test_monotone_clock_no_replacement (test_initialization.InitializationTests.test_monotone_clock_no_replacement) ... ok
+test_no_archive_outcome_in_actor_view (test_initialization.InitializationTests.test_no_archive_outcome_in_actor_view) ... ok
+test_no_component_double_count (test_initialization.InitializationTests.test_no_component_double_count) ... ok
+test_no_future_proposal (test_initialization.InitializationTests.test_no_future_proposal) ... ok
+test_no_primary_block_on_auxiliary_chain (test_initialization.InitializationTests.test_no_primary_block_on_auxiliary_chain) ... ok
+test_no_unsupported_social_or_behavior_fields (test_initialization.InitializationTests.test_no_unsupported_social_or_behavior_fields) ... ok
+test_other_wallet_votes_remain_hidden (test_initialization.InitializationTests.test_other_wallet_votes_remain_hidden) ... ok
+test_proposal_specific_weight (test_initialization.InitializationTests.test_proposal_specific_weight) ... ok
+test_same_data_seed_export_identical (test_initialization.InitializationTests.test_same_data_seed_export_identical) ... ok
+test_same_second_predecision (test_initialization.InitializationTests.test_same_second_predecision) ... ok
+test_scenario_type_validation (test_initialization.InitializationTests.test_scenario_type_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.056s
+
+OK

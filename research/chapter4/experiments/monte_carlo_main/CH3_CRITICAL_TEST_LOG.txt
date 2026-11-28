@@ -1,0 +1,25 @@
+test_capacity_open_closed_infinite (test_analysis.MetricTests.test_capacity_open_closed_infinite) ... ok
+test_critical_conditions_no_arbitrary_percent (test_analysis.MetricTests.test_critical_conditions_no_arbitrary_percent) ... ok
+test_duplicate_missing_keys (test_analysis.MetricTests.test_duplicate_missing_keys) ... ok
+test_empty_and_zero_are_undefined (test_analysis.MetricTests.test_empty_and_zero_are_undefined) ... ok
+test_equal_weights (test_analysis.MetricTests.test_equal_weights) ... ok
+test_gini_exhaustive_pairwise_oracle (test_analysis.MetricTests.test_gini_exhaustive_pairwise_oracle) ... ok
+test_interval_not_just_lower_bound (test_analysis.MetricTests.test_interval_not_just_lower_bound) ... ok
+test_manual_fractional (test_analysis.MetricTests.test_manual_fractional) ... ok
+test_multiple_intervals (test_analysis.MetricTests.test_multiple_intervals) ... ok
+test_negative_rejected (test_analysis.MetricTests.test_negative_rejected) ... ok
+test_permutation_and_scale (test_analysis.MetricTests.test_permutation_and_scale) ... ok
+test_quantile_interpolation (test_analysis.MetricTests.test_quantile_interpolation) ... ok
+test_ranks_with_ties (test_analysis.MetricTests.test_ranks_with_ties) ... ok
+test_ratios_and_denominators (test_analysis.MetricTests.test_ratios_and_denominators) ... ok
+test_signed_gap (test_analysis.MetricTests.test_signed_gap) ... ok
+test_single_and_zero_weights (test_analysis.MetricTests.test_single_and_zero_weights) ... ok
+test_spearman (test_analysis.MetricTests.test_spearman) ... ok
+test_strict_flag_does_not_mean_infeasible (test_analysis.MetricTests.test_strict_flag_does_not_mean_infeasible) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.018s
+
+OK
+
+COUNT=18

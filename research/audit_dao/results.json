@@ -1,0 +1,4365 @@
+{
+  "profiles": [
+    {
+      "file": "data/processed/cleaning_report.csv",
+      "rows": 11,
+      "columns": 2,
+      "duplicate_excess": 0,
+      "bytes": 243
+    },
+    {
+      "file": "data/processed/concentration_analysis.csv",
+      "rows": 1667,
+      "columns": 10,
+      "duplicate_excess": 0,
+      "bytes": 422980
+    },
+    {
+      "file": "data/processed/data_validation_summary.csv",
+      "rows": 5,
+      "columns": 2,
+      "duplicate_excess": 0,
+      "bytes": 109
+    },
+    {
+      "file": "data/processed/duplicate_proposals.csv",
+      "rows": 0,
+      "columns": 16,
+      "duplicate_excess": 0,
+      "bytes": 142
+    },
+    {
+      "file": "data/processed/duplicate_votes.csv",
+      "rows": 0,
+      "columns": 26,
+      "duplicate_excess": 0,
+      "bytes": 256
+    },
+    {
+      "file": "data/processed/invalid_identity.csv",
+      "rows": 0,
+      "columns": 26,
+      "duplicate_excess": 0,
+      "bytes": 256
+    },
+    {
+      "file": "data/processed/invalid_vp.csv",
+      "rows": 0,
+      "columns": 26,
+      "duplicate_excess": 0,
+      "bytes": 256
+    },
+    {
+      "file": "data/processed/simulation_results.csv",
+      "rows": 1166,
+      "columns": 9,
+      "duplicate_excess": 0,
+      "bytes": 130896
+    },
+    {
+      "file": "data/processed/unmatched_votes.csv",
+      "rows": 631,
+      "columns": 27,
+      "duplicate_excess": 0,
+      "bytes": 215835
+    },
+    {
+      "file": "data/processed/votes_binary.csv",
+      "rows": 37752,
+      "columns": 10,
+      "duplicate_excess": 0,
+      "bytes": 8603546
+    },
+    {
+      "file": "data/processed/votes_binary_candidate.csv",
+      "rows": 38088,
+      "columns": 19,
+      "duplicate_excess": 0,
+      "bytes": 11988172
+    },
+    {
+      "file": "data/processed/votes_binary_completed_candidate.csv",
+      "rows": 37713,
+      "columns": 19,
+      "duplicate_excess": 0,
+      "bytes": 11863670
+    },
+    {
+      "file": "data/processed/votes_binary_final.csv",
+      "rows": 37713,
+      "columns": 19,
+      "duplicate_excess": 0,
+      "bytes": 11863670
+    },
+    {
+      "file": "data/processed/votes_clean.csv",
+      "rows": 52239,
+      "columns": 10,
+      "duplicate_excess": 0,
+      "bytes": 12325341
+    },
+    {
+      "file": "data/processed/votes_joined_validated.csv",
+      "rows": 52902,
+      "columns": 18,
+      "duplicate_excess": 0,
+      "bytes": 16869672
+    },
+    {
+      "file": "data/processed/votes_unmatched.csv",
+      "rows": 631,
+      "columns": 18,
+      "duplicate_excess": 0,
+      "bytes": 149347
+    },
+    {
+      "file": "data/raw/MANA-USD.csv",
+      "rows": 1828,
+      "columns": 7,
+      "duplicate_excess": 0,
+      "bytes": 117833
+    },
+    {
+      "file": "data/raw/proposals.csv",
+      "rows": 1689,
+      "columns": 16,
+      "duplicate_excess": 0,
+      "bytes": 557150
+    },
+    {
+      "file": "data/raw/votes.csv",
+      "rows": 53533,
+      "columns": 14,
+      "duplicate_excess": 0,
+      "bytes": 13640511
+    }
+  ],
+  "raw_vote_counts": {
+    "Snapshot ID": 1816,
+    "Member": 4133
+  },
+  "proposal_status": {
+    "rejected": 1013,
+    "enacted": 454,
+    "passed": 200,
+    "active": 20,
+    "finished": 2
+  },
+  "proposal_type": {
+    "poll": 601,
+    "grant": 462,
+    "poi": 395,
+    "linked_wearables": 73,
+    "ban_name": 64,
+    "draft": 47,
+    "governance": 45,
+    "catalyst": 2
+  },
+  "vote_choices": {
+    "yes": 27385,
+    "no": 10523,
+    "Yes": 3011,
+    "Invalid question/options": 1891,
+    "No": 1116,
+    "YES": 690,
+    "For": 271,
+    "abstain": 228,
+    "Yes, this is necessary.": 111,
+    "NO": 104,
+    "Yes increase from 2MB to 8MB": 90,
+    "STOP the proposal from going into effect. Keep the creators fee at 100 mana until a new proposal is voted on": 89,
+    "YES, add Mitch Todd to the Wearables Curation Committee": 87,
+    "100 MANA": 86,
+    "Yes, Add Hands Category!": 78,
+    "Unban": 77,
+    "Grant the Foundation \"update manager\" permissions for the DAO's LAND and Estates": 70,
+    "Implement it": 70,
+    "Yes, Add Exotic (50) Rarity Tier": 66,
+    "Yes, we should pause the grants programme": 65,
+    "Against": 62,
+    "Yes ": 62,
+    "We should diversify the DAO's treasury": 62,
+    "25 MANA": 59,
+    "Mark district X NFT as stolen on OpenSea & DCL Marketplace": 58,
+    "Yes! for this budget or alternative i put in comments ": 55,
+    "Extend the Marketplace": 53,
+    "Yes, this makes sense.": 51,
+    "YES, VP for my L1 wearables": 50,
+    "Include Worlds in Places and Events": 50,
+    "Yes: add 3 new DAO Committee members": 49,
+    "Add color picker for Avatar skin": 48,
+    "Official linked wearables list": 48,
+    "I would vote Yes": 47,
+    "DAO committee decides": 46,
+    "Yes, VP remain attached to the owner’s wallet.": 46,
+    "This is a good idea": 46,
+    "Add 'Feature Request' Category": 45,
+    "NO THANKS ": 44,
+    "Yes, I agree": 44,
+    "Agree": 44,
+    "Yes Id love more emotes in the wheel": 44,
+    "Szjanko": 43,
+    "YES!": 42,
+    "Yes, limit monetary allowances to grant proposals": 42,
+    "Adjust the Wearable Publication Fee on a Weekly Basis to Reflect an Approximate Fiat Value": 40,
+    "Yes, research should be made": 40,
+    "Claim ENS Tokens": 39,
+    "Add 100 VP Requirement for Grant Requests": 39,
+    "YES, add Sango to the Wearables Curation Committee": 38,
+    "Implement an API that can generate, cache, and export a user's current model as .vrm": 38,
+    "Agree to Refund MANA Difference to Affected Creators": 37,
+    "No, this is unnecessary.": 37,
+    "Yes, I agree.": 37,
+    "Yes - I would like for the Decentraland Developement Team to prioritize building a UI/UX for creators to load in their own movements. ": 37,
+    "No, we should not pause the grants programme": 37,
+    "Yes, 50% Grant VP Limit and 80% General VP Limit": 37,
+    "YES,  I will come": 37,
+    "Yes, increase GWEI threshold to 300": 37,
+    "YES, add Kristian to the Wearables Curation Committee": 36,
+    "Yes: We should begin open discussion on how to best utilise plazas.": 36,
+    "No, keep it at 100 MANA.": 36,
+    "Yes, please dark mode": 36,
+    "Give contiguous LANDs priority in purchase.": 36,
+    "500 MANA": 35,
+    "Yes to Hand Accessory Category": 35,
+    "20%": 35,
+    "Yes, include lease agreements in the Decentraland marketplace": 34,
+    "Yes, let's find a way to Opensource grantees work": 34,
+    "Fair": 34,
+    "Landholders' rights have not been violated": 34,
+    "Buy cheapest at marketplace": 34,
+    "Accept Knifes and Guns In Wearables": 33,
+    "Allow subdomain names for DCL names to be registered": 33,
+    "Support Implementation of Eye_Mat": 33,
+    "Yes, we do need it badly": 32,
+    "No, no Approval": 31,
+    "No! I hate giving people the freedom to make and sell Wearables!": 31,
+    "approval ": 31,
+    "Complete ownership of Land to Contributors": 31,
+    "YES, add Yannakis to the Wearables Curation Committee": 31,
+    "Yes, I support a process for establishing formal working groups": 31,
+    "New committee decides": 31,
+    "Allow for alternative languages": 31,
+    "Keep the LAND market and map how it is": 30,
+    "For (1): Establish a three-tiered binding Governance Proposal process": 30,
+    "Sounds awesome!": 29,
+    "YES WE NEED TO SEARCH BY CREATOR": 29,
+    "Limit the amount of refunds inside a broader grant request": 29,
+    "switch to a user controlled blocking mechanic": 28,
+    "YES, add Grimey to the Wearables Curation Committee": 28,
+    "YES, ONLY ONE PRICE EDIT PER 24HRS": 28,
+    "I agree": 28,
+    "Yes, let's have 2 options.": 28,
+    "yes, introduce a paid pre-check": 28,
+    "Yes, needs Approval": 27,
+    "YES, add James Guard to the Wearables Curation Committee": 27,
+    "Keep price's same": 27,
+    "Make Events grab the Scene Metadata": 27,
+    "Yes, we should implement Bids & Tenders.": 27,
+    "Yes, I am interested in a creators program": 27,
+    "Stop burning and send the fee to the DAO": 27,
+    "Other": 26,
+    "Yes we need a scene/asset marketplace.": 26,
+    "Yes: Authorize the DAO Committee to continuously refund the meta-transactions gas tank": 26,
+    "Allow the proposal to go into effect on May 26th increasing the creator's fee to $500 worth of Mana": 26,
+    "Keep the endpoints": 26,
+    "yes I want someone to pick this up down the line": 26,
+    "Land Oligarchy rules": 25,
+    "Update the DCL Events landing page to better organize things to do": 25,
+    "Hire Matimio as the DAO Facilitator": 25,
+    "Yes! Let's Hire!": 25,
+    "'Pets' should be on hold till implemented properly": 25,
+    "DAO pays retroactive music licensing fees and for blanket license annually ": 25,
+    "NO ": 25,
+    "yes, interesting concept. ": 25,
+    "Cool idea, I support it 😎": 25,
+    "Community Feedback": 25,
+    "Do not include Worlds in Places or Events": 25,
+    "Yes, Vote in Favor of Both RFI & Feature Request Response Pathways": 25,
+    "I'm FOR DCL adding Pictures/Logos/UserImages to Parcels equal to or in Excess of 2x2": 24,
+    "No way..": 24,
+    "Disagree": 24,
+    "Yes, delete the legacy list and let the community vote for the POIs that should be re-added to the DAO maintained list": 24,
+    "Compensate members of the DAO Committee ": 24,
+    "1 vp should be required to make proposals": 24,
+    "Migrate to other stablecoins ": 24,
+    "Yes. I support this idea that benefits both DCL and content creators.": 24,
+    "Purchase LANDs that are 4k and below": 24,
+    "Monthly Cap of 40k ": 24,
+    "For: Promote poll to create a partnership with Olympus Pro to Draft Proposal Stage ": 23,
+    "YES, add Fabeeo Breen to the Wearables Curation Committee": 23,
+    "Add Badges": 23,
+    "Meet and vote for the candidates:": 23,
+    "Yes, Personal POIs would be useful.": 22,
+    "allow players to disable it": 22,
+    "Yes, go patron level": 22,
+    "I approve of this upgrade!": 22,
+    "Yes, I Agree.": 22,
+    "Yes, implement term limits ": 22,
+    "Good idea!": 21,
+    "Against: Do not upgrade Decentraland’s smart contracts to empower the DAO to regain control of lost assets": 21,
+    "One link for one type of wearable and all sellers of that wearable listed under there with their different pricing.": 21,
+    "Implement 'Remember Mode used last session.'": 21,
+    "Great idea!": 21,
+    "No, keep delegation indefinitely": 21,
+    "No, keep them chronological": 21,
+    "Yes, of course": 21,
+    "I didn't know because I don't know how to use Etherscan": 20,
+    "Yes - add fractional mana pricing for everyone": 20,
+    "Yes, add district names into the map": 20,
+    "Custom Spawns": 20,
+    "Make no changes to the POI name system": 20,
+    "Create with a low visual design budget, focusing mainly on functionality": 20,
+    "Keep burning MANA": 20,
+    "No DAO vote required + technical review": 19,
+    "Hire a dApps team to help build the DAO": 19,
+    "Increase character interaction": 19,
+    "Let's build it!": 19,
+    "YES PLEASE": 19,
+    "Support left handed users": 19,
+    "Yes, I support a Draft Proposal": 19,
+    "Leave VP As Is": 19,
+    "Grant Accountability Committee": 19,
+    "Buy back price formula": 19,
+    "Compensate Curators 50 MANA per item": 18,
+    "Allow wearables creators to add new items to existing collections, assuming DAO item approval": 18,
+    "Yes, there should be an organized quarterly report": 18,
+    "Approve the inclusion of Tire 4, 5 and 6": 18,
+    "Yes, we should have a dressing room feature": 18,
+    "Let's change the protocol": 18,
+    "Keep 100 MANA": 18,
+    "Hide POIs with a default scene name": 18,
+    "Yea": 18,
+    "Good Idea": 18,
+    "Yes, we need this thing": 18,
+    "YES - try on with current outfits": 18,
+    "Yes, add limits to length of events.": 18,
+    "Yes, implement a crypto-native validation method (i.e. PoH)": 18,
+    "No thank you": 18,
+    "AwedJob": 18,
+    "yes ": 17,
+    "Against: Reject the addition of the play-to-earn grant tier": 17,
+    "For: Upgrade Decentraland’s smart contracts to empower the DAO to regain control of lost assets": 17,
+    "Yes!": 17,
+    "'Shoe' category 'Pets' should be approved": 17,
+    "Sounds good, formalize your thoughts and make a proposal": 17,
+    "Yes, revoke grants in conflict of interest.": 17,
+    "no ": 16,
+    "Reject This Collection And The DAO Should Refund The Publishing Fees": 16,
+    "For: Approve the addition of the play-to-earn grant tier": 16,
+    "Add 2.5% Fee for Content Creator to Existing 2.5% Fee to DCL": 16,
+    "Add channels": 16,
+    "No way!": 16,
+    "Yeah sure!": 16,
+    "YES, add AndreusAs to the Wearables Curation Committee": 16,
+    "For: Improve MANA situation at MakerDAO": 16,
+    "Approve all 3 AaronLeupp's Dino wearables": 16,
+    "Yes, this is necessary. ": 16,
+    "no, it s good like this": 15,
+    "Yes to Cybermike's Build \"Idoru\" on Eth": 15,
+    "Yes, allow Creators to publish new wearables to their existing collections.": 15,
+    "No - Not worth it": 15,
+    "Approve the recurrent reimbursement of gas fees to DAO Committee Members": 15,
+    "Yes, let's bid for it!": 15,
+    "Yes, it's needed": 15,
+    "Yes! Ask DCL to add zoom functionality to the preview window in the marketplace": 15,
+    "Allow specific mint amounts": 15,
+    "Tobik": 15,
+    "Royalties no": 14,
+    "Approval": 14,
+    "No need for a browser": 14,
+    "Yes, add NFT vehicles": 14,
+    "Yes to VR Gear": 14,
+    "Create Itch.io Page": 14,
+    "Yeah, sure!": 14,
+    "Set fee at 100 MANA": 14,
+    "Develop mobile access": 14,
+    "Change the Tiara Category name or create a new one": 14,
+    "I like Saved Outfits": 14,
+    "Extend Name length to 20 characters ": 14,
+    "Yes - I support this": 14,
+    "Leave the responsibility to land owners to obtain their own licenses": 14,
+    "Remove the endpoints": 14,
+    "Landholders' rights shall be compensated": 14,
+    "Yes, I'm a bot": 14,
+    "Monthly Cap of 10k ": 14,
+    "Update Marketplace UX to group similar items": 13,
+    "不应该": 13,
+    "Reduce the Fees": 13,
+    "No, i believe it should stay as it is": 13,
+    "I want 3D map": 13,
+    "Allow Guns In Wearables": 13,
+    "Add New VP Allocations": 13,
+    "Nah, that won't work.": 12,
+    "Make the Bus 25% Faster": 12,
+    "Not a good thing": 12,
+    "Yes,I agree": 12,
+    "Yes, this would be useful": 12,
+    "YES: Do this change": 12,
+    "Yes I agree": 12,
+    "YES! Brandonmanus.ETH and other content creators should be Voice Actors for Decentraland!!": 12,
+    "Yes, pay the creators now": 12,
+    "Create with a high visual design budget, through a studio": 12,
+    "Yes, DCL main server must belong to the community": 12,
+    "Grant Revocations Committee": 12,
+    "Yes, Vote in Favor of RFI Pathway (only)": 12,
+    "Yes - continuous walk option.": 11,
+    "Yes, allow duplicate item stacking for wearables.": 11,
+    "approval": 11,
+    "Other: Revise the structure and terms of the play-to-earn tier": 11,
+    "Keep 2.5% Total Fee, but Give to Content Creator": 11,
+    "1.0 mana": 11,
+    "Yes.  ": 11,
+    "Yes, it would help..": 11,
+    "Approve Voting Power for Wearables": 11,
+    "Change to 100 usd equivalent in mana": 11,
+    "Instant Payment with No Cooldown": 11,
+    "Cooling Down Period 30 Days": 11,
+    "Cooling Down period 14 Days": 11,
+    "Yes, the price must be set in USD.": 11,
+    "No. I dont support this idea. ": 11,
+    "maybe ": 11,
+    "no you can forget about it matey": 11,
+    "Allow grant requests to refund projects previously made": 11,
+    "FOR": 10,
+    "Builder should be patched to latest SDK": 10,
+    "Compensate Curators - Find another rate": 10,
+    "Yeah": 10,
+    " lower price for wearable submission and refund the difference to all paid the higher price": 10,
+    "Keep it as is": 10,
+    "Bad Idea": 10,
+    "Move": 10,
+    "DELIST": 10,
+    "Do not support": 10,
+    "No, founders work should stay private": 10,
+    "Yes, expire after 6 months": 10,
+    "Yes, shufle comments": 10,
+    "100%": 10,
+    "No limit": 10,
+    "NO, no VP for my L1 wearables": 9,
+    "false": 9,
+    "we need more than 10K triangles": 9,
+    "10K Triangles is enough": 9,
+    "No to Cybermike's Build \"Idoru\" on Eth": 9,
+    "Block road and plaza coordinates from new POI proposals": 9,
+    "I like the idea but it needs some refinement": 9,
+    "Yes, we should have pets": 9,
+    "burn 10% of MANA (total supply)": 9,
+    "Add Mailbox": 9,
+    "i don't see the need of widely adpoted meeting technologies": 9,
+    "Bring back swearing": 9,
+    "Yes, Need Purchase option": 9,
+    "No, this makes no sense.": 9,
+    "是": 9,
+    "Yes! Buy!": 9,
+    "Yes, I Agree": 9,
+    "YES: 0.1%": 9,
+    "No. ": 9,
+    "I need to see the proposal first": 9,
+    "Do not buy LAND": 9,
+    "Purchase LANDs that are 2k and below": 9,
+    "LAME!": 8,
+    "Auto Approve and Allow all Wearables to be made ASAP!": 8,
+    "Yes, automatically add an 'Invalid question/options' option to all polls": 8,
+    "Yes, both items are unique.": 8,
+    "Yeah, sounds good. ": 8,
+    "Default 3rd Person Camera": 8,
+    "No ": 8,
+    "Yes, let's do it!": 8,
+    "YEAH! LETS BUILD!": 8,
+    "Lower Publication Fee to 150 MANA": 8,
+    "Fix link to Github": 8,
+    "NO!": 8,
+    "yes names should be layer 2 net work": 8,
+    "No change in VP - Early contributors continue to have little sway in decisions": 8,
+    "Yeah baby, yeah!": 8,
+    "It dont bothers me": 8,
+    "Yes (Robot)": 8,
+    "Yes, that's a superb idea": 8,
+    "Yes make it a POI": 8,
+    "For: Create partnership with Olympus Pro": 8,
+    "Keep As Is": 8,
+    "YES: 1%": 8,
+    "arrangement should be made": 8,
+    "Vote yes": 8,
+    "I NEED MORE INFO": 8,
+    "add social media links to account page": 8,
+    "Keep Ban": 8,
+    "We shouldn't": 8,
+    "Do not give contiguous LANDs priority": 8,
+    "1 account = 1 vote": 7,
+    "No, I do not propose to implement weighted voting": 7,
+    "architecture": 7,
+    "Keep Fee As Is": 7,
+    "Default 1st Person Camera": 7,
+    "YEAH! =D": 7,
+    "DAO system built off of MANA for DCL Based Businesses or Non-Profits": 7,
+    "0.000001 mana": 7,
+    "Execute both step 1 and step 2 of the proposal.": 7,
+    "Contributors receive VP based on contribution * bonus to equal District Leader": 7,
+    "100 VP": 7,
+    "I agree, high fee can't be lost this way.": 7,
+    "Yes it will be fun to add BGM functions": 7,
+    "Good suggestion": 7,
+    "No, the market is fine": 7,
+    "Support funding $MANA community operations on Fringe Finance’s Primary Lending Platform": 7,
+    "Community Decides": 7,
+    "Yes, and it's possible": 7,
+    "no, kinda dumb.": 7,
+    "Yea I like the idea": 7,
+    "DAO should allocated funds for marketing to new users.": 7,
+    "Do not allow any new items to be added to existing collections, even if DAO has approved the item": 6,
+    "Royalties yes": 6,
+    "Leave the Wearable Publication Fee at 500 MANA": 6,
+    "No MANA mainnet and no DAOs": 6,
+    "put Teams/Zoom integration on the roadmap": 6,
+    "In favor of Gen1/Gen2 Name": 6,
+    "Yes,  i believe the QA Process should be improved": 6,
+    "3. Slot Price: USD 500 / Commission for Curators: USD 50": 6,
+    "yes to guild system, yes to party system": 6,
+    "No, I don't agree.": 6,
+    "Yes, we need to stop": 6,
+    "Agree with the suggestion": 6,
+    "Allow The  Marketplace API to include DEED": 6,
+    "Change how the committee work on collection changes": 6,
+    "Change text to 'Visit as guest'": 6,
+    "Yes, but we need to wait and see": 6,
+    "Do not increase size": 6,
+    "yeah": 6,
+    "Yes create and use set forum names. Dont use set nfts": 6,
+    "no not interested": 6,
+    "Champ": 6,
+    "No, I hate having fun": 5,
+    "Compensate Curators -  30 USD p/item": 5,
+    "Yes - Decentraland should buy CryptoPunks": 5,
+    "Yes.": 5,
+    "应该有价格区间": 5,
+    "No.": 5,
+    "Make 10,000  more parcels of LAND and auction it": 5,
+    "Do Not Refund MANA Difference to Affected Creators": 5,
+    "Yes! Lets be creative": 5,
+    "agree": 5,
+    "0 VP": 5,
+    "YEAH": 5,
+    "Maybe, it's worth discussing in depth.": 5,
+    "No it's ok to see 500$ lost based on the opinion of a single person.": 5,
+    "1 - Agree": 5,
+    "We Will See": 5,
+    "Yes ban name banning": 5,
+    "Employees must run everything past the DAO": 5,
+    "switch from blanket bans to user controlled blocking options": 5,
+    "Yes, we need to make a change to how uploads work": 5,
+    "NO THERE ARE OTHER THINGS TO FOCUS ON": 5,
+    "Remove after 1 month of inactivity": 5,
+    "Keep current voting power at zero for non mana holders. ": 5,
+    "Acquire Bitcoin as a Long Term Treasury Asset.": 5,
+    "Change text to 'Join as guest'": 5,
+    "nah": 5,
+    "No, we shouldn’t implement Bids & Tenders.": 5,
+    "Give High VP Whales a portion of the revenue on top of DAO": 5,
+    "Leave as it is": 5,
+    "true": 4,
+    "Approval, if submitted with a new name": 4,
+    "Free wearable instead of 500 mana ": 4,
+    "1": 4,
+    "keep the current total supply": 4,
+    "keep 500 mana": 4,
+    "METAquarium ": 4,
+    "Maybe - Want to Know More": 4,
+    "No ******* way.": 4,
+    "Not in favor of Gen1/Gen2 Name": 4,
+    "Keep it as it is.": 4,
+    "Bingo": 4,
+    "There's another way to achieve this goal": 4,
+    "No, I don't agree": 4,
+    "Yes, make them visible both by default": 4,
+    "Reject All Weapons In Wearables": 4,
+    "Reject Knifes and Guns In Wearables": 4,
+    "Yes, a web based roadmap would   be helpful.. ": 4,
+    "YES: 0.25%": 4,
+    "No, do not acquire Bitcoin.": 4,
+    "Good Idea, with concerns": 4,
+    "Yes, would be interested!": 4,
+    "Community decides": 4,
+    "No, we don't need it": 4,
+    "3rd idea in comments": 4,
+    "Vote no": 4,
+    "YES, ABSOLUTELY ": 4,
+    "Not Fair": 4,
+    "Rework, then submit": 4,
+    "No: add only 1 new DAO Committee Member": 4,
+    "Remove Matimio": 4,
+    "Look at my default avatar. I don't have a single collectible.": 4,
+    "I would vote No": 4,
+    "get rid of one click inventory desplay": 4,
+    "No, Vote against Promoting to Draft Proposal": 4,
+    "Purchase LANDs that are 3k and below": 4,
+    "No ceiling price per parcel": 4,
+    "Psephos ( 1-D ownership )": 3,
+    "I'm AGAINST DCL adding Pictures/Logos/UserImages to ANY Parcels!": 3,
+    "Approve This Collection": 3,
+    "no - bad idea": 3,
+    "We need a browser": 3,
+    "absolutely": 3,
+    "Execute only step 2 of the proposal": 3,
+    "First Come First Serve for Wearable reviews": 3,
+    "For (2): Modify current use of Community Polls, however, amend this proposal": 3,
+    "25 VP": 3,
+    "Lottery Tickets/Scratch Offs": 3,
+    "Im weak and offended by everything lets ban more": 3,
+    "No (Only male and Famale are okay)": 3,
+    "Yes, Referral Incentives would be nice.": 3,
+    "同意": 3,
+    "We dont need it...": 3,
+    "No..": 3,
+    "Agree both of them": 3,
+    "No, leave it as it is": 3,
+    "NO RESIZE THE LAND AT ALL.": 3,
+    "Accept Guns In Wearables": 3,
+    "Against: Do not create partnership with Olympus Pro": 3,
+    "Approve Transferring L1 Royalties to a L1 Wearables DAO": 3,
+    "Reject Proposal": 3,
+    "No, maintain both lists": 3,
+    "No change - Keep 'Play as guest'": 3,
+    "No, would not be interested!": 3,
+    "No, we dont need it ": 3,
+    "no - we have a better idea": 3,
+    "No, VP should not be counted if the LAND/Estate is rented.": 3,
+    "Unban but Mute": 3,
+    "I have 0.001 Mana and I've never logged into Decentraland": 3,
+    "Meet the candidates": 3,
+    "Deny the Foundation \"update manager\" permissions for the DAO's LAND and Estates": 2,
+    "Builder can remain on old SDK for now": 2,
+    "No, don't automatically add options ": 2,
+    "Is it possible to have birds or animals in the metaverse?": 2,
+    "DAO vote required + technical review": 2,
+    "no - too much work": 2,
+    "Maybe, but would like the community to think this through more.": 2,
+    "apoyo el proyecto": 2,
+    "Other: Revise the structure and terms of the proposal.": 2,
+    "每次奖品": 2,
+    "Orange": 2,
+    "Red": 2,
+    "Increase scene interaction": 2,
+    "NO! =(": 2,
+    "keep it as it is": 2,
+    "No I like my Computer": 2,
+    "No we should continue to sell via ghost market.": 2,
+    "No MANA Mainnet but this idea is a good idea in concept so I'm not against it but I think it can be done on the ETH Mainnet": 2,
+    "No Mailbox": 2,
+    "Keep Publication Fee 500 MANA": 2,
+    "2 Interest ": 2,
+    "50 MANA": 2,
+    "User can upload items and use only for their own avatar": 2,
+    "Against: Do Nothing/Maintain current use of Community Polls": 2,
+    "NaN": 2,
+    "50 VP": 2,
+    "No it will be a mess": 2,
+    "Yes (another kind of Avatar": 2,
+    "1. Slot Price: USD 300 / Commission for Curators: USD 50 ": 2,
+    "2. Slot Price: USD 400 / Commission for Curators: USD 50": 2,
+    "2": 2,
+    "maybe in the future": 2,
+    "No, I Don't Agree.": 2,
+    "No - Continue to limit any emote creation/publishing to Decentraland’s own developers": 2,
+    "No, don't pay creators": 2,
+    "Wearable Submissions will cost 1 Mana": 2,
+    "Allow all voters 1 VP ": 2,
+    "No, do not validate beneficiaries": 2,
+    "Keep holding USDT": 2,
+    "I do not agree": 2,
+    "I am undecided": 2,
+    "No, this is unnecessary. ": 2,
+    "No, it's either a dumb idea, or not possible.": 2,
+    "Keep it as it is (Grab Land Metadata)": 2,
+    "Yes, expire after 1 year": 2,
+    "Give Esteban and Sean a portion of revenue on top of DAO as active CEO and COO ": 2,
+    "No, keep it as is.": 2,
+    "No dont use forum names. Use name nfts": 2,
+    "Do not submit": 2,
+    "Submit for a grant request": 2,
+    "leave it the way it is": 2,
+    "Keep Matimio": 2,
+    "This is a bad idea ": 2,
+    "Include Worlds in Events only": 2,
+    "Include Worlds in Places only": 2,
+    "Monthly Cap of 20k ": 2,
+    "NO, we all go home": 2,
+    "Allow grantees to rent LAND and DAO squad to use LAND": 2,
+    "Yes I agree to all the points mentioned in the poll": 2,
+    "Sortition ( 3-D ownership )": 1,
+    "Leave the DCL Events landing page the same": 1,
+    "Not Possible": 1,
+    " no": 1,
+    "Yes - caps lock walk please.": 1,
+    "disapproval": 1,
+    "No, continue to require Creators to make a new collection with each wearables submission.": 1,
+    "nature": 1,
+    "Yes, I propose to implement weighted voting": 1,
+    "No compensation for Curators": 1,
+    "Compensate Curators, but find another rate": 1,
+    "Interesting - Should explore the option": 1,
+    "No, Decentraland should not inform the community in an organized manner": 1,
+    "Voilet": 1,
+    "Keep looking at the same wearable listed again and again in the marketplace": 1,
+    "Disapproval": 1,
+    "Change to having the Night Mode as default ": 1,
+    "Keep Day Mode as default": 1,
+    "b": 1,
+    "Do not approve the inclusion of Tire 4, 5 and 6": 1,
+    "No, we should not have a dressing room feature": 1,
+    "Decrease min 500 mana to mint ": 1,
+    "already ask": 1,
+    "Adjust the Wearable Publication Fee at a Different Frequency to reflect an Approximate Fiat Value": 1,
+    "No.. ": 1,
+    "No, keep corporate gold": 1,
+    "DAO system built off of MANA for DCL Based Businesses or Non-Profits | Only available to land owners.": 1,
+    "Keep the Bus speed the same": 1,
+    "Aqualand": 1,
+    "already proposed": 1,
+    "Make 1,000 more parcels of LAND and auction it": 1,
+    "Don't add channels": 1,
+    "no need": 1,
+    "No, Keep it view only": 1,
+    "Not my problem": 1,
+    "Approval can be incarnated as an animal": 1,
+    "User can also sell their uploaded items that their avatar wears if others wish to have same items": 1,
+    "Contributors receive VP based on contribution at the cost of a reduction of district leaders": 1,
+    "Yes It's great": 1,
+    "+": 1,
+    "pt/br": 1,
+    "Craps": 1,
+    "Baccarat": 1,
+    "Nah, I am a sad, hopeless person.": 1,
+    "No, its good as it is ": 1,
+    "Yes, add him!": 1,
+    "No!": 1,
+    "Lets vote for this guy as a president": 1,
+    "YES why does this need to be a sujestion": 1,
+    "i dont vote for this... it can be used against me": 1,
+    "Against: Do not promote poll to create a partnership with Olympus Pro to Draft Proposal stage ": 1,
+    "Not good suggestion": 1,
+    "Feature already requested": 1,
+    "disagree": 1,
+    "keep status quo": 1,
+    "i don't care": 1,
+    "No. Keep it like it is.": 1,
+    "Yes! USD instead of MANA!": 1,
+    "NO NEED.": 1,
+    "16x16": 1,
+    "Round the map disagree don't mint land": 1,
+    "No, I Don't Agree": 1,
+    "15X15": 1,
+    "Reject Guns in Wearables": 1,
+    "Leave it as it is": 1,
+    "NO, do not add Fabeeo Breen to the Wearables Curation Committee": 1,
+    "NO, do not add Kristian to the Wearables Curation Committee": 1,
+    "NO, do not add Mitch Todd to the Wearables Curation Committee": 1,
+    "KEEP AS IS": 1,
+    "Disagree with the suggestion": 1,
+    "In place already": 1,
+    "No - Only bots should be allowed access to fractional mana pricing ": 1,
+    "Null": 1,
+    "No, it is not needed at the moment.": 1,
+    "DON'T CALL IT MANA": 1,
+    "YES: 0.5%": 1,
+    "Against: Do nothing": 1,
+    "Keep this role voluntary": 1,
+    "Keep name length 15 characters": 1,
+    "Yes, implement a traditional validation method (Proof of ID or any other)": 1,
+    "Change text to 'Enter as guest'": 1,
+    "Spawn at last location": 1,
+    "Either ": 1,
+    "No, I oppose a process for establishing formal working groups ": 1,
+    "Do not implement, not useful": 1,
+    "Jury": 1,
+    "yes - lets do it": 1,
+    "We do not need a module like this right now": 1,
+    "Create with a medium visual design budget, through freelancers": 1,
+    "Yes, VP should be delegated to the renter's wallet while the rental is active.": 1,
+    "Yes, expire after 2 years": 1,
+    "I JUST DONT CARE": 1,
+    "Nope": 1,
+    "No, Do Not Add a New Rarity Tier": 1,
+    "Landholders' rights need not be compensated": 1,
+    "No, Do Not Add Hands Category.": 1,
+    "add only Discord": 1,
+    "integrate with META": 1,
+    "Keep current system": 1,
+    "DAO should NOT allocated funds for marketing to new users.": 1,
+    "Ban": 1,
+    "Martriay": 1,
+    "No, I'm not a human": 1,
+    "I have questions (please ask in comments)": 1,
+    "We don't need an official list": 1,
+    "Purchase LANDs that are 5k and below": 1
+  },
+  "vote_columns": [
+    "Member",
+    "Snapshot ID",
+    "Created",
+    "Proposal Title",
+    "Choice #",
+    "Choice",
+    "Vote Weight",
+    "Total VP",
+    "MANA VP",
+    "Names VP",
+    "LAND VP",
+    "Delegated VP",
+    "L1 Wearables VP",
+    "Rental VP"
+  ],
+  "proposal_columns": [
+    "Proposal ID",
+    "Snapshot ID",
+    "Author",
+    "Type",
+    "Title",
+    "Started",
+    "Ended",
+    "Threshold",
+    "Status",
+    "Forum Topic",
+    "Total VP",
+    "MANA VP",
+    "LAND VP",
+    "NAMES VP",
+    "DELEGATED VP",
+    "Votes"
+  ],
+  "proposal_key_duplicates": {
+    "Snapshot ID": 0,
+    "Proposal ID": 0
+  },
+  "vote_key_duplicate_excess": 0,
+  "invalid_wallets": 0,
+  "vp_checks": {
+    "Total VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 0
+    },
+    "MANA VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 5616
+    },
+    "Names VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 22414
+    },
+    "LAND VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 36817
+    },
+    "Delegated VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 43640
+    },
+    "L1 Wearables VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 47771
+    },
+    "Rental VP": {
+      "missing": 0,
+      "non_numeric": 0,
+      "negative": 0,
+      "zero": 53484
+    }
+  },
+  "unmatched_votes": 631,
+  "unmatched_ids": 129,
+  "vp_components": {
+    "columns": [
+      "MANA VP_vote",
+      "Names VP",
+      "LAND VP_vote",
+      "L1 Wearables VP",
+      "Delegated VP",
+      "Rental VP"
+    ],
+    "mismatch_atol_1e_6": 0,
+    "max_abs_diff": 4.656612873077393e-10
+  },
+  "time_checks": {
+    "invalid_created": 0,
+    "before_start": 0,
+    "after_end": 0,
+    "invalid_windows": 0
+  },
+  "reconciliation": {
+    "proposals_with_no_votes": 2,
+    "count_mismatches": 1566,
+    "vp_mismatches": 1555,
+    "both_match": 123,
+    "max_abs_vp_diff": 239.80157851730473
+  },
+  "final": {
+    "votes": 37713,
+    "proposals": 1165,
+    "wallets": 3685,
+    "status": {
+      "enacted": 17390,
+      "rejected": 16741,
+      "passed": 3582
+    },
+    "type": {
+      "grant": 17010,
+      "poi": 9154,
+      "poll": 3484,
+      "linked_wearables": 2694,
+      "governance": 2205,
+      "draft": 1798,
+      "ban_name": 1350,
+      "catalyst": 18
+    },
+    "choices": {
+      "yes": 25123,
+      "no": 9490,
+      "Yes": 1969,
+      "YES": 531,
+      "No": 520,
+      "NO": 58,
+      "no ": 16,
+      "yes ": 4,
+      " no": 1,
+      "Yes ": 1
+    },
+    "duplicate_keys": 0
+  },
+  "final_reconciliation": {
+    "vp_mismatches": 1074,
+    "count_mismatches": 1082,
+    "no_threshold": 0
+  },
+  "final_subset_raw": 37177,
+  "summary_files": {
+    "data/processed/cleaning_report.csv": [
+      {
+        "metric": "votes_raw",
+        "value": 53533
+      },
+      {
+        "metric": "proposals_raw",
+        "value": 1689
+      },
+      {
+        "metric": "unmatched_votes",
+        "value": 631
+      },
+      {
+        "metric": "duplicate_proposal_rows",
+        "value": 0
+      },
+      {
+        "metric": "invalid_vp",
+        "value": 0
+      },
+      {
+        "metric": "invalid_identity",
+        "value": 0
+      },
+      {
+        "metric": "duplicate_vote_rows",
+        "value": 0
+      },
+      {
+        "metric": "votes_clean",
+        "value": 52239
+      },
+      {
+        "metric": "proposals_clean",
+        "value": 1667
+      },
+      {
+        "metric": "votes_binary",
+        "value": 37752
+      },
+      {
+        "metric": "proposals_binary",
+        "value": 1166
+      }
+    ],
+    "data/processed/data_validation_summary.csv": [
+      {
+        "Metric": "Total votes",
+        "Value": 37713
+      },
+      {
+        "Metric": "Total proposals",
+        "Value": 1165
+      },
+      {
+        "Metric": "Unique wallets",
+        "Value": 3685
+      },
+      {
+        "Metric": "Yes votes",
+        "Value": 27628
+      },
+      {
+        "Metric": "No votes",
+        "Value": 10085
+      }
+    ],
+    "data/processed/duplicate_proposals.csv": [],
+    "data/processed/duplicate_votes.csv": [],
+    "data/processed/invalid_identity.csv": [],
+    "data/processed/invalid_vp.csv": []
+  },
+  "choices_numeric_cross": [
+    {
+      "Choice #": 1,
+      "Choice": " lower price for wearable submission and refund the difference to all paid the higher price",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "'Shoe' category 'Pets' should be approved",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "+",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "0.000001 mana",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "1",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "1 - Agree",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "1 account = 1 vote",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "1 vp should be required to make proposals",
+      "count": 24
+    },
+    {
+      "Choice #": 1,
+      "Choice": "1. Slot Price: USD 300 / Commission for Curators: USD 50 ",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "100 MANA",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "100%",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "10K Triangles is enough",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "2 Interest ",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "25 MANA",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "25 VP",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Accept Guns In Wearables",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Acquire Bitcoin as a Long Term Treasury Asset.",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add 'Feature Request' Category",
+      "count": 45
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add 100 VP Requirement for Grant Requests",
+      "count": 39
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add Badges",
+      "count": 23
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add Mailbox",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add New VP Allocations",
+      "count": 13
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add channels",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Add color picker for Avatar skin",
+      "count": 48
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Adjust the Wearable Publication Fee on a Weekly Basis to Reflect an Approximate Fiat Value",
+      "count": 40
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Agree",
+      "count": 44
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Agree both of them",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Agree to Refund MANA Difference to Affected Creators",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Agree with the suggestion",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow Guns In Wearables",
+      "count": 13
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow The  Marketplace API to include DEED",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow all voters 1 VP ",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow for alternative languages",
+      "count": 31
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow grantees to rent LAND and DAO squad to use LAND",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow specific mint amounts",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow subdomain names for DCL names to be registered",
+      "count": 33
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Allow wearables creators to add new items to existing collections, assuming DAO item approval",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approval",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approval can be incarnated as an animal",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve This Collection",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve Transferring L1 Royalties to a L1 Wearables DAO",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve Voting Power for Wearables",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve all 3 AaronLeupp's Dino wearables",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve the inclusion of Tire 4, 5 and 6",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Approve the recurrent reimbursement of gas fees to DAO Committee Members",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Auto Approve and Allow all Wearables to be made ASAP!",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "AwedJob",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Baccarat",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Block road and plaza coordinates from new POI proposals",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Bring back swearing",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Builder should be patched to latest SDK",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Buy cheapest at marketplace",
+      "count": 34
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Change the Tiara Category name or create a new one",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Change to 100 usd equivalent in mana",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Claim ENS Tokens",
+      "count": 39
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Community Decides",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Community Feedback",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Community decides",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Compensate Curators -  30 USD p/item",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Compensate Curators 50 MANA per item",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Compensate members of the DAO Committee ",
+      "count": 24
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Complete ownership of Land to Contributors",
+      "count": 31
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Contributors receive VP based on contribution * bonus to equal District Leader",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Cool idea, I support it 😎",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Cooling Down period 14 Days",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Create Itch.io Page",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Create with a low visual design budget, focusing mainly on functionality",
+      "count": 20
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Custom Spawns",
+      "count": 20
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DAO pays retroactive music licensing fees and for blanket license annually ",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DAO should allocated funds for marketing to new users.",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DAO system built off of MANA for DCL Based Businesses or Non-Profits",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DAO vote required + technical review",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DELIST",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "DON'T CALL IT MANA",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Default 1st Person Camera",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Develop mobile access",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Extend Name length to 20 characters ",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Extend the Marketplace",
+      "count": 53
+    },
+    {
+      "Choice #": 1,
+      "Choice": "FOR",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Fair",
+      "count": 34
+    },
+    {
+      "Choice #": 1,
+      "Choice": "First Come First Serve for Wearable reviews",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Fix link to Github",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For",
+      "count": 271
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For (1): Establish a three-tiered binding Governance Proposal process",
+      "count": 30
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For: Approve the addition of the play-to-earn grant tier",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For: Create partnership with Olympus Pro",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For: Improve MANA situation at MakerDAO",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For: Promote poll to create a partnership with Olympus Pro to Draft Proposal Stage ",
+      "count": 23
+    },
+    {
+      "Choice #": 1,
+      "Choice": "For: Upgrade Decentraland’s smart contracts to empower the DAO to regain control of lost assets",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Free wearable instead of 500 mana ",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Give High VP Whales a portion of the revenue on top of DAO",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Give contiguous LANDs priority in purchase.",
+      "count": 36
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Good Idea",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Good idea!",
+      "count": 21
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Good suggestion",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Grant Accountability Committee",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Grant the Foundation \"update manager\" permissions for the DAO's LAND and Estates",
+      "count": 70
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Great idea!",
+      "count": 21
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Hide POIs with a default scene name",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Hire Matimio as the DAO Facilitator",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Hire a dApps team to help build the DAO",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I agree",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I agree, high fee can't be lost this way.",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I approve of this upgrade!",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I like Saved Outfits",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I want 3D map",
+      "count": 13
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I would vote Yes",
+      "count": 47
+    },
+    {
+      "Choice #": 1,
+      "Choice": "I'm AGAINST DCL adding Pictures/Logos/UserImages to ANY Parcels!",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Implement an API that can generate, cache, and export a user's current model as .vrm",
+      "count": 38
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Implement it",
+      "count": 70
+    },
+    {
+      "Choice #": 1,
+      "Choice": "In favor of Gen1/Gen2 Name",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Include Worlds in Places and Events",
+      "count": 50
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Increase character interaction",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Is it possible to have birds or animals in the metaverse?",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Keep 100 MANA",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Keep Day Mode as default",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Keep Fee As Is",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Keep holding USDT",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Landholders' rights shall be compensated",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Let's build it!",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Let's change the protocol",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Lower Publication Fee to 150 MANA",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "METAquarium ",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Make 10,000  more parcels of LAND and auction it",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Make Events grab the Scene Metadata",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Make no changes to the POI name system",
+      "count": 20
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Make the Bus 25% Faster",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Mark district X NFT as stolen on OpenSea & DCL Marketplace",
+      "count": 58
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Meet the candidates",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Monthly Cap of 10k ",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Move",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "No change - Keep 'Play as guest'",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Official linked wearables list",
+      "count": 48
+    },
+    {
+      "Choice #": 1,
+      "Choice": "One link for one type of wearable and all sellers of that wearable listed under there with their different pricing.",
+      "count": 21
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Purchase LANDs that are 2k and below",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Reduce the Fees",
+      "count": 13
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Remove Matimio",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Remove after 1 month of inactivity",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Remove the endpoints",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Royalties yes",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "STOP the proposal from going into effect. Keep the creators fee at 100 mana until a new proposal is voted on",
+      "count": 89
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Set fee at 100 MANA",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Sortition ( 3-D ownership )",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Sounds awesome!",
+      "count": 29
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Sounds good, formalize your thoughts and make a proposal",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Stop burning and send the fee to the DAO",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Submit for a grant request",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Support Implementation of Eye_Mat",
+      "count": 33
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Support funding $MANA community operations on Fringe Finance’s Primary Lending Platform",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Support left handed users",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "This is a good idea",
+      "count": 46
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Unban",
+      "count": 77
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Update Marketplace UX to group similar items",
+      "count": 13
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Update the DCL Events landing page to better organize things to do",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "User can upload items and use only for their own avatar",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Vote yes",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "We need a browser",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "We should diversify the DAO's treasury",
+      "count": 62
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Wearable Submissions will cost 1 Mana",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YEAH",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YEAH! =D",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YEAH! LETS BUILD!",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES",
+      "count": 690
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES - try on with current outfits",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES PLEASE",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES WE NEED TO SEARCH BY CREATOR",
+      "count": 29
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES!",
+      "count": 42
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES! Brandonmanus.ETH and other content creators should be Voice Actors for Decentraland!!",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES,  I will come",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, ABSOLUTELY ",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, ONLY ONE PRICE EDIT PER 24HRS",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, VP for my L1 wearables",
+      "count": 50
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add AndreusAs to the Wearables Curation Committee",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Fabeeo Breen to the Wearables Curation Committee",
+      "count": 23
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Grimey to the Wearables Curation Committee",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add James Guard to the Wearables Curation Committee",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Kristian to the Wearables Curation Committee",
+      "count": 36
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Mitch Todd to the Wearables Curation Committee",
+      "count": 87
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Sango to the Wearables Curation Committee",
+      "count": 38
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES, add Yannakis to the Wearables Curation Committee",
+      "count": 31
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES: 1%",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "YES: Do this change",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yea",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yea I like the idea",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yeah",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yeah baby, yeah!",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yeah sure!",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yeah, sounds good. ",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yeah, sure!",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes",
+      "count": 3011
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes ",
+      "count": 62
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes (Robot)",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - Decentraland should buy CryptoPunks",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - I support this",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - I would like for the Decentraland Developement Team to prioritize building a UI/UX for creators to load in their own movements. ",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - add fractional mana pricing for everyone",
+      "count": 20
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - caps lock walk please.",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes - continuous walk option.",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes I agree",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes I agree to all the points mentioned in the poll",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes Id love more emotes in the wheel",
+      "count": 44
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes It's great",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes ban name banning",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes create and use set forum names. Dont use set nfts",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes increase from 2MB to 8MB",
+      "count": 90
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes it will be fun to add BGM functions",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes make it a POI",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes to Cybermike's Build \"Idoru\" on Eth",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes to Hand Accessory Category",
+      "count": 35
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes to VR Gear",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes we need a scene/asset marketplace.",
+      "count": 26
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes!",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! Ask DCL to add zoom functionality to the preview window in the marketplace",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! Buy!",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! Let's Hire!",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! Lets be creative",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! USD instead of MANA!",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes! for this budget or alternative i put in comments ",
+      "count": 55
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes,  i believe the QA Process should be improved",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, 50% Grant VP Limit and 80% General VP Limit",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Add Exotic (50) Rarity Tier",
+      "count": 66
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Add Hands Category!",
+      "count": 78
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, DCL main server must belong to the community",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I Agree",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I Agree.",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I agree",
+      "count": 44
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I agree.",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I am interested in a creators program",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I propose to implement weighted voting",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I support a Draft Proposal",
+      "count": 19
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I support a process for establishing formal working groups",
+      "count": 31
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, I'm a bot",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Need Purchase option",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Personal POIs would be useful.",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Referral Incentives would be nice.",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, VP remain attached to the owner’s wallet.",
+      "count": 46
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, Vote in Favor of RFI Pathway (only)",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, a web based roadmap would   be helpful.. ",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, add NFT vehicles",
+      "count": 14
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, add district names into the map",
+      "count": 20
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, add him!",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, allow Creators to publish new wearables to their existing collections.",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, allow duplicate item stacking for wearables.",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, and it's possible",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, automatically add an 'Invalid question/options' option to all polls",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, both items are unique.",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, delete the legacy list and let the community vote for the POIs that should be re-added to the DAO maintained list",
+      "count": 24
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, expire after 6 months",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, go patron level",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, implement a crypto-native validation method (i.e. PoH)",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, implement term limits ",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, include lease agreements in the Decentraland marketplace",
+      "count": 34
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, increase GWEI threshold to 300",
+      "count": 37
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, it would help..",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, it's needed",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, let's bid for it!",
+      "count": 15
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, let's do it!",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, let's find a way to Opensource grantees work",
+      "count": 34
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, let's have 2 options.",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, limit monetary allowances to grant proposals",
+      "count": 42
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, make them visible both by default",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, needs Approval",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, of course",
+      "count": 21
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, pay the creators now",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, please dark mode",
+      "count": 36
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, research should be made",
+      "count": 40
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, revoke grants in conflict of interest.",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, shufle comments",
+      "count": 10
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, that's a superb idea",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, the price must be set in USD.",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, there should be an organized quarterly report",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, this is necessary.",
+      "count": 111
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, this is necessary. ",
+      "count": 16
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, this makes sense.",
+      "count": 51
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, this would be useful",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we do need it badly",
+      "count": 32
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we need this thing",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we need to make a change to how uploads work",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we need to stop",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we should have a dressing room feature",
+      "count": 18
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we should have pets",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we should implement Bids & Tenders.",
+      "count": 27
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, we should pause the grants programme",
+      "count": 65
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes, would be interested!",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes,I agree",
+      "count": 12
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes.",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes.  ",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes. I support this idea that benefits both DCL and content creators.",
+      "count": 24
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes: Authorize the DAO Committee to continuously refund the meta-transactions gas tank",
+      "count": 26
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes: We should begin open discussion on how to best utilise plazas.",
+      "count": 36
+    },
+    {
+      "Choice #": 1,
+      "Choice": "Yes: add 3 new DAO Committee members",
+      "count": 49
+    },
+    {
+      "Choice #": 1,
+      "Choice": "absolutely",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "add social media links to account page",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "agree",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "allow players to disable it",
+      "count": 22
+    },
+    {
+      "Choice #": 1,
+      "Choice": "apoyo el proyecto",
+      "count": 2
+    },
+    {
+      "Choice #": 1,
+      "Choice": "approval",
+      "count": 11
+    },
+    {
+      "Choice #": 1,
+      "Choice": "approval ",
+      "count": 31
+    },
+    {
+      "Choice #": 1,
+      "Choice": "architecture",
+      "count": 7
+    },
+    {
+      "Choice #": 1,
+      "Choice": "arrangement should be made",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "burn 10% of MANA (total supply)",
+      "count": 9
+    },
+    {
+      "Choice #": 1,
+      "Choice": "get rid of one click inventory desplay",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "pt/br",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "put Teams/Zoom integration on the roadmap",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "switch from blanket bans to user controlled blocking options",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "switch to a user controlled blocking mechanic",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "true",
+      "count": 4
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yeah",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes",
+      "count": 27382
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes ",
+      "count": 17
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes - lets do it",
+      "count": 1
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes I want someone to pick this up down the line",
+      "count": 26
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes names should be layer 2 net work",
+      "count": 8
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes to guild system, yes to party system",
+      "count": 6
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes, interesting concept. ",
+      "count": 25
+    },
+    {
+      "Choice #": 1,
+      "Choice": "yes, introduce a paid pre-check",
+      "count": 28
+    },
+    {
+      "Choice #": 1,
+      "Choice": "同意",
+      "count": 3
+    },
+    {
+      "Choice #": 1,
+      "Choice": "应该有价格区间",
+      "count": 5
+    },
+    {
+      "Choice #": 1,
+      "Choice": "是",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": " no",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "'Pets' should be on hold till implemented properly",
+      "count": 25
+    },
+    {
+      "Choice #": 2,
+      "Choice": "1.0 mana",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "2",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "2. Slot Price: USD 400 / Commission for Curators: USD 50",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "25 MANA",
+      "count": 22
+    },
+    {
+      "Choice #": 2,
+      "Choice": "50 MANA",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "50 VP",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "500 MANA",
+      "count": 35
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Adjust the Wearable Publication Fee at a Different Frequency to reflect an Approximate Fiat Value",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against",
+      "count": 62
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against: Do not create partnership with Olympus Pro",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against: Do not promote poll to create a partnership with Olympus Pro to Draft Proposal stage ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against: Do not upgrade Decentraland’s smart contracts to empower the DAO to regain control of lost assets",
+      "count": 21
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against: Do nothing",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Against: Reject the addition of the play-to-earn grant tier",
+      "count": 17
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Agree both of them",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Allow grant requests to refund projects previously made",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Allow the proposal to go into effect on May 26th increasing the creator's fee to $500 worth of Mana",
+      "count": 26
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Approval, if submitted with a new name",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Aqualand",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Bad Idea",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Ban",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Builder can remain on old SDK for now",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Buy back price formula",
+      "count": 19
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Champ",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Change how the committee work on collection changes",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Change text to 'Enter as guest'",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Change to having the Night Mode as default ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Compensate Curators - Find another rate",
+      "count": 10
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Compensate Curators, but find another rate",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Contributors receive VP based on contribution at the cost of a reduction of district leaders",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Cooling Down Period 30 Days",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Craps",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Create with a medium visual design budget, through freelancers",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "DAO committee decides",
+      "count": 46
+    },
+    {
+      "Choice #": 2,
+      "Choice": "DAO should NOT allocated funds for marketing to new users.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "DAO system built off of MANA for DCL Based Businesses or Non-Profits | Only available to land owners.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Decrease min 500 mana to mint ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Default 3rd Person Camera",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Deny the Foundation \"update manager\" permissions for the DAO's LAND and Estates",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Disagree",
+      "count": 24
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Disagree with the suggestion",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do Not Refund MANA Difference to Affected Creators",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not allow any new items to be added to existing collections, even if DAO has approved the item",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not approve the inclusion of Tire 4, 5 and 6",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not give contiguous LANDs priority",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not implement, not useful",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not increase size",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Do not support",
+      "count": 10
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Don't add channels",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Employees must run everything past the DAO",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Execute only step 2 of the proposal",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "For (2): Modify current use of Community Polls, however, amend this proposal",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Give Esteban and Sean a portion of revenue on top of DAO as active CEO and COO ",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Good Idea, with concerns",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Grant Revocations Committee",
+      "count": 12
+    },
+    {
+      "Choice #": 2,
+      "Choice": "I didn't know because I don't know how to use Etherscan",
+      "count": 20
+    },
+    {
+      "Choice #": 2,
+      "Choice": "I do not agree",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "I like the idea but it needs some refinement",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "I would vote No",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "I'm FOR DCL adding Pictures/Logos/UserImages to Parcels equal to or in Excess of 2x2",
+      "count": 24
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Im weak and offended by everything lets ban more",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Include Worlds in Places only",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Increase scene interaction",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "KEEP AS IS",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep 2.5% Total Fee, but Give to Content Creator",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep As Is",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep Ban",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep Matimio",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep Publication Fee 500 MANA",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep burning MANA",
+      "count": 20
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep current system",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep current voting power at zero for non mana holders. ",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep it as is",
+      "count": 10
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep it as it is (Grab Land Metadata)",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep it as it is.",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep looking at the same wearable listed again and again in the marketplace",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep name length 15 characters",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep price's same",
+      "count": 27
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep the Bus speed the same",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep the endpoints",
+      "count": 26
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Keep this role voluntary",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "LAME!",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Land Oligarchy rules",
+      "count": 25
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Landholders' rights need not be compensated",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Leave VP As Is",
+      "count": 19
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Leave as it is",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Leave it as it is",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Leave the DCL Events landing page the same",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Leave the responsibility to land owners to obtain their own licenses",
+      "count": 14
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Make 1,000 more parcels of LAND and auction it",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Maybe, it's worth discussing in depth.",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Meet and vote for the candidates:",
+      "count": 23
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Migrate to other stablecoins ",
+      "count": 24
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Monthly Cap of 20k ",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO",
+      "count": 98
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO ",
+      "count": 25
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO NEED.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO THANKS ",
+      "count": 44
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO THERE ARE OTHER THINGS TO FOCUS ON",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO!",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO! =(",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO, do not add Fabeeo Breen to the Wearables Curation Committee",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO, do not add Kristian to the Wearables Curation Committee",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO, do not add Mitch Todd to the Wearables Curation Committee",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO, no VP for my L1 wearables",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "NO, we all go home",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Nah, that won't work.",
+      "count": 12
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No",
+      "count": 1104
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No ",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No ******* way.",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No - Continue to limit any emote creation/publishing to Decentraland’s own developers",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No - Not worth it",
+      "count": 15
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No - Only bots should be allowed access to fractional mana pricing ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No DAO vote required + technical review",
+      "count": 19
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No I like my Computer",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No Mailbox",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No dont use forum names. Use name nfts",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No it will be a mess",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No it's ok to see 500$ lost based on the opinion of a single person.",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No need for a browser",
+      "count": 14
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No thank you",
+      "count": 18
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No to Cybermike's Build \"Idoru\" on Eth",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No way!",
+      "count": 16
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No way..",
+      "count": 24
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No we should continue to sell via ghost market.",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No!",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No! I hate giving people the freedom to make and sell Wearables!",
+      "count": 31
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, Decentraland should not inform the community in an organized manner",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, Do Not Add Hands Category.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, Do Not Add a New Rarity Tier",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I Don't Agree",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I Don't Agree.",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I do not propose to implement weighted voting",
+      "count": 7
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I don't agree",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I don't agree.",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I oppose a process for establishing formal working groups ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, I'm not a human",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, Keep it view only",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, continue to require Creators to make a new collection with each wearables submission.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, do not acquire Bitcoin.",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, don't automatically add options ",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, don't pay creators",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, founders work should stay private",
+      "count": 10
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, i believe it should stay as it is",
+      "count": 13
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, it is not needed at the moment.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, it's either a dumb idea, or not possible.",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, its good as it is ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, keep corporate gold",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, keep it as is.",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, keep it at 100 MANA.",
+      "count": 36
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, keep them chronological",
+      "count": 21
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, leave it as it is",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, no Approval",
+      "count": 31
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, the market is fine",
+      "count": 7
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, this is unnecessary.",
+      "count": 37
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, this is unnecessary. ",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, this makes no sense.",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, we dont need it ",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, we should not have a dressing room feature",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, we should not pause the grants programme",
+      "count": 37
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, we shouldn’t implement Bids & Tenders.",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No, would not be interested!",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No.",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No. ",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No. I dont support this idea. ",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No. Keep it like it is.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No..",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No.. ",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "No: add only 1 new DAO Committee Member",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Nope",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Not Fair",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Not a good thing",
+      "count": 12
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Not good suggestion",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Not in favor of Gen1/Gen2 Name",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Not my problem",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Psephos ( 1-D ownership )",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Purchase LANDs that are 3k and below",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Reject Guns in Wearables",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Reject Proposal",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Reject This Collection And The DAO Should Refund The Publishing Fees",
+      "count": 16
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Rework, then submit",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Round the map disagree don't mint land",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Royalties no",
+      "count": 14
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Spawn at last location",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "This is a bad idea ",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "User can also sell their uploaded items that their avatar wears if others wish to have same items",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Vote no",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "We don't need an official list",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "We dont need it...",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "We shouldn't",
+      "count": 8
+    },
+    {
+      "Choice #": 2,
+      "Choice": "YES: 0.5%",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes (another kind of Avatar",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes, VP should be delegated to the renter's wallet while the rental is active.",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes, add limits to length of events.",
+      "count": 18
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes, but we need to wait and see",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes, expire after 1 year",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "Yes, implement a traditional validation method (Proof of ID or any other)",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "b",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "disagree",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "disapproval",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "false",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "i don't see the need of widely adpoted meeting technologies",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "keep 500 mana",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "keep it as it is",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "keep status quo",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "keep the current total supply",
+      "count": 4
+    },
+    {
+      "Choice #": 2,
+      "Choice": "nah",
+      "count": 5
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no",
+      "count": 10511
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no ",
+      "count": 16
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no - too much work",
+      "count": 2
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no - we have a better idea",
+      "count": 3
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no need",
+      "count": 1
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no not interested",
+      "count": 6
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no you can forget about it matey",
+      "count": 11
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no, it s good like this",
+      "count": 15
+    },
+    {
+      "Choice #": 2,
+      "Choice": "no, kinda dumb.",
+      "count": 7
+    },
+    {
+      "Choice #": 2,
+      "Choice": "we need more than 10K triangles",
+      "count": 9
+    },
+    {
+      "Choice #": 2,
+      "Choice": "不应该",
+      "count": 13
+    },
+    {
+      "Choice #": 2,
+      "Choice": "每次奖品",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "100 MANA",
+      "count": 76
+    },
+    {
+      "Choice #": 3,
+      "Choice": "100 VP",
+      "count": 7
+    },
+    {
+      "Choice #": 3,
+      "Choice": "15X15",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "20%",
+      "count": 35
+    },
+    {
+      "Choice #": 3,
+      "Choice": "3. Slot Price: USD 500 / Commission for Curators: USD 50",
+      "count": 6
+    },
+    {
+      "Choice #": 3,
+      "Choice": "3rd idea in comments",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Accept Knifes and Guns In Wearables",
+      "count": 33
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Add 2.5% Fee for Content Creator to Existing 2.5% Fee to DCL",
+      "count": 16
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Against: Do Nothing/Maintain current use of Community Polls",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Bad Idea",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Bingo",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Change text to 'Visit as guest'",
+      "count": 6
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Create with a high visual design budget, through a studio",
+      "count": 12
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Disapproval",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Do not buy LAND",
+      "count": 9
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Do not submit",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Either ",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Execute both step 1 and step 2 of the proposal.",
+      "count": 7
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Feature already requested",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "I NEED MORE INFO",
+      "count": 8
+    },
+    {
+      "Choice #": 3,
+      "Choice": "I am undecided",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "I have 0.001 Mana and I've never logged into Decentraland",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "I have questions (please ask in comments)",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "I need to see the proposal first",
+      "count": 9
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Implement 'Remember Mode used last session.'",
+      "count": 21
+    },
+    {
+      "Choice #": 3,
+      "Choice": "In place already",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Include Worlds in Events only",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Instant Payment with No Cooldown",
+      "count": 11
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Interesting - Should explore the option",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Invalid question/options",
+      "count": 1539
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Keep the LAND market and map how it is",
+      "count": 30
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Landholders' rights have not been violated",
+      "count": 34
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Leave the Wearable Publication Fee at 500 MANA",
+      "count": 6
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Limit the amount of refunds inside a broader grant request",
+      "count": 29
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Martriay",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Maybe - Want to Know More",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Maybe, but would like the community to think this through more.",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Nah, I am a sad, hopeless person.",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "New committee decides",
+      "count": 31
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No",
+      "count": 12
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No (Only male and Famale are okay)",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No MANA Mainnet but this idea is a good idea in concept so I'm not against it but I think it can be done on the ETH Mainnet",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No change in VP - Early contributors continue to have little sway in decisions",
+      "count": 8
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No compensation for Curators",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No, I hate having fun",
+      "count": 5
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No, VP should not be counted if the LAND/Estate is rented.",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No, do not validate beneficiaries",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No, maintain both lists",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "No, we don't need it",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Not Possible",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Null",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Other",
+      "count": 26
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Other: Revise the structure and terms of the play-to-earn tier",
+      "count": 11
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Other: Revise the structure and terms of the proposal.",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Purchase LANDs that are 4k and below",
+      "count": 24
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Reject All Weapons In Wearables",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "There's another way to achieve this goal",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Unban but Mute",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "We Will See",
+      "count": 5
+    },
+    {
+      "Choice #": 3,
+      "Choice": "YES why does this need to be a sujestion",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "YES: 0.25%",
+      "count": 4
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Yes, Vote in Favor of Both RFI & Feature Request Response Pathways",
+      "count": 25
+    },
+    {
+      "Choice #": 3,
+      "Choice": "Yes, expire after 2 years",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "abstain",
+      "count": 228
+    },
+    {
+      "Choice #": 3,
+      "Choice": "already ask",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "already proposed",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "i don't care",
+      "count": 1
+    },
+    {
+      "Choice #": 3,
+      "Choice": "leave it the way it is",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "maybe ",
+      "count": 11
+    },
+    {
+      "Choice #": 3,
+      "Choice": "maybe in the future",
+      "count": 2
+    },
+    {
+      "Choice #": 3,
+      "Choice": "no - bad idea",
+      "count": 3
+    },
+    {
+      "Choice #": 3,
+      "Choice": "yes",
+      "count": 3
+    },
+    {
+      "Choice #": 4,
+      "Choice": "0 VP",
+      "count": 5
+    },
+    {
+      "Choice #": 4,
+      "Choice": "16x16",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Change text to 'Join as guest'",
+      "count": 5
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Do not include Worlds in Places or Events",
+      "count": 25
+    },
+    {
+      "Choice #": 4,
+      "Choice": "I JUST DONT CARE",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Invalid question/options",
+      "count": 225
+    },
+    {
+      "Choice #": 4,
+      "Choice": "It dont bothers me",
+      "count": 8
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Jury",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Look at my default avatar. I don't have a single collectible.",
+      "count": 4
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Lottery Tickets/Scratch Offs",
+      "count": 3
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Monthly Cap of 40k ",
+      "count": 24
+    },
+    {
+      "Choice #": 4,
+      "Choice": "No MANA mainnet and no DAOs",
+      "count": 6
+    },
+    {
+      "Choice #": 4,
+      "Choice": "No limit",
+      "count": 10
+    },
+    {
+      "Choice #": 4,
+      "Choice": "No, Vote against Promoting to Draft Proposal",
+      "count": 4
+    },
+    {
+      "Choice #": 4,
+      "Choice": "No, keep delegation indefinitely",
+      "count": 21
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Purchase LANDs that are 5k and below",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Reject Knifes and Guns In Wearables",
+      "count": 4
+    },
+    {
+      "Choice #": 4,
+      "Choice": "Szjanko",
+      "count": 43
+    },
+    {
+      "Choice #": 4,
+      "Choice": "We do not need a module like this right now",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "YES: 0.1%",
+      "count": 9
+    },
+    {
+      "Choice #": 4,
+      "Choice": "add only Discord",
+      "count": 1
+    },
+    {
+      "Choice #": 4,
+      "Choice": "no",
+      "count": 12
+    },
+    {
+      "Choice #": 5,
+      "Choice": "Invalid question/options",
+      "count": 80
+    },
+    {
+      "Choice #": 5,
+      "Choice": "NO",
+      "count": 6
+    },
+    {
+      "Choice #": 5,
+      "Choice": "NO RESIZE THE LAND AT ALL.",
+      "count": 3
+    },
+    {
+      "Choice #": 5,
+      "Choice": "No ceiling price per parcel",
+      "count": 4
+    },
+    {
+      "Choice #": 5,
+      "Choice": "Red",
+      "count": 2
+    },
+    {
+      "Choice #": 5,
+      "Choice": "Tobik",
+      "count": 15
+    },
+    {
+      "Choice #": 5,
+      "Choice": "i dont vote for this... it can be used against me",
+      "count": 1
+    },
+    {
+      "Choice #": 5,
+      "Choice": "integrate with META",
+      "count": 1
+    },
+    {
+      "Choice #": 6,
+      "Choice": "Invalid question/options",
+      "count": 10
+    },
+    {
+      "Choice #": 6,
+      "Choice": "Orange",
+      "count": 2
+    },
+    {
+      "Choice #": 6,
+      "Choice": "nature",
+      "count": 1
+    },
+    {
+      "Choice #": 7,
+      "Choice": "Invalid question/options",
+      "count": 27
+    },
+    {
+      "Choice #": 7,
+      "Choice": "Lets vote for this guy as a president",
+      "count": 1
+    },
+    {
+      "Choice #": 7,
+      "Choice": "Voilet",
+      "count": 1
+    },
+    {
+      "Choice #": 8,
+      "Choice": "Invalid question/options",
+      "count": 10
+    }
+  ],
+  "zip_contents": [
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/.gitignore",
+      "bytes": 51
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/DATA.md",
+      "bytes": 8677
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/LICENSE",
+      "bytes": 1066
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/README.md",
+      "bytes": 6605
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/code/01_import.do",
+      "bytes": 1029
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/code/02_build_dataset.do",
+      "bytes": 6050
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/code/03_tables.do",
+      "bytes": 19136
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/data/raw/MANA-USD.csv",
+      "bytes": 117833
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/data/raw/proposals.csv",
+      "bytes": 557150
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/data/raw/votes.csv",
+      "bytes": 13640511
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table1_descriptive_statistics.doc",
+      "bytes": 1902
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table1_descriptive_statistics.txt",
+      "bytes": 619
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table2_correlations.doc",
+      "bytes": 4893
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table3_main_results.rtf",
+      "bytes": 6043
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table4_mediation.rtf",
+      "bytes": 2418
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table5_decomposition.rtf",
+      "bytes": 5738
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table6_lagged_vp.rtf",
+      "bytes": 4241
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/output/tables/Table7_delegation_change.rtf",
+      "bytes": 5958
+    },
+    {
+      "archive": "Decentraland/dao-delegation-replication-main.zip",
+      "name": "dao-delegation-replication-main/run_all.do",
+      "bytes": 1461
+    }
+  ]
+}

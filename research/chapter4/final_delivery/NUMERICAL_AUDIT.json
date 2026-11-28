@@ -1,0 +1,304 @@
+{
+  "all_sensitivity_counts_match": true,
+  "costs": [
+    {
+      "cash_mean": 1.8823529411764706,
+      "cash_total": "32",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "n": 17,
+      "state": "success",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.7654986522911051,
+      "cash_total": "284",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "n": 371,
+      "state": "failure",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.0,
+      "cash_total": "0",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "n": 321,
+      "state": "declined",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 1.2285714285714286,
+      "cash_total": "43",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "n": 35,
+      "state": "success",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.773371104815864,
+      "cash_total": "273",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "n": 353,
+      "state": "failure",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.0,
+      "cash_total": "0",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "n": 321,
+      "state": "declined",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 1.2222222222222223,
+      "cash_total": "44",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "n": 36,
+      "state": "success",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.7727272727272727,
+      "cash_total": "272",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "n": 352,
+      "state": "failure",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.0,
+      "cash_total": "0",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "n": 321,
+      "state": "declined",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 1.0,
+      "cash_total": "6",
+      "group": "VE",
+      "mechanism": "VE",
+      "n": 6,
+      "state": "success",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.9818181818181818,
+      "cash_total": "54",
+      "group": "VE",
+      "mechanism": "VE",
+      "n": 55,
+      "state": "failure",
+      "unit": "TEST_COIN"
+    },
+    {
+      "cash_mean": 0.0,
+      "cash_total": "0",
+      "group": "VE",
+      "mechanism": "VE",
+      "n": 67,
+      "state": "declined",
+      "unit": "TEST_COIN"
+    }
+  ],
+  "families": [
+    {
+      "eligible": 95,
+      "family": "BRIBE_E",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "success": 4
+    },
+    {
+      "eligible": 180,
+      "family": "MOBILIZE",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "success": 3
+    },
+    {
+      "eligible": 257,
+      "family": "SPLIT",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "success": 0
+    },
+    {
+      "eligible": 177,
+      "family": "SWITCH",
+      "group": "MAIN",
+      "mechanism": "TW",
+      "success": 10
+    },
+    {
+      "eligible": 95,
+      "family": "BRIBE_E",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "success": 4
+    },
+    {
+      "eligible": 180,
+      "family": "MOBILIZE",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "success": 4
+    },
+    {
+      "eligible": 257,
+      "family": "SPLIT",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "success": 19
+    },
+    {
+      "eligible": 177,
+      "family": "SWITCH",
+      "group": "MAIN",
+      "mechanism": "QV",
+      "success": 8
+    },
+    {
+      "eligible": 95,
+      "family": "BRIBE_E",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "success": 4
+    },
+    {
+      "eligible": 180,
+      "family": "MOBILIZE",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "success": 5
+    },
+    {
+      "eligible": 257,
+      "family": "SPLIT",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "success": 19
+    },
+    {
+      "eligible": 177,
+      "family": "SWITCH",
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "success": 8
+    },
+    {
+      "eligible": 31,
+      "family": "BRIBE_E",
+      "group": "VE",
+      "mechanism": "VE",
+      "success": 1
+    },
+    {
+      "eligible": 50,
+      "family": "MOBILIZE",
+      "group": "VE",
+      "mechanism": "VE",
+      "success": 1
+    },
+    {
+      "eligible": 47,
+      "family": "SWITCH",
+      "group": "VE",
+      "mechanism": "VE",
+      "success": 4
+    }
+  ],
+  "historical_common_outcomes": {
+    "cap": {
+      "accepted": 534,
+      "rejected": 409
+    },
+    "qv": {
+      "accepted": 535,
+      "rejected": 408
+    },
+    "tw": {
+      "accepted": 520,
+      "rejected": 423
+    }
+  },
+  "main": [
+    {
+      "attempted": 388,
+      "baseline_accepted_attempted": 233,
+      "baseline_rejected_attempted": 155,
+      "eligible": 709,
+      "group": "MAIN",
+      "mechanism": "TW",
+      "rate_attempted": 0.04381443298969072,
+      "rate_conditional_flip": 0.10967741935483871,
+      "rate_eligible": 0.023977433004231313,
+      "success": 17,
+      "wallet_gini_mean": 0.25489843258661676,
+      "wallet_hhi_mean": 0.3713921964710505,
+      "worlds": 1000
+    },
+    {
+      "attempted": 388,
+      "baseline_accepted_attempted": 238,
+      "baseline_rejected_attempted": 150,
+      "eligible": 709,
+      "group": "MAIN",
+      "mechanism": "QV",
+      "rate_attempted": 0.09020618556701031,
+      "rate_conditional_flip": 0.23333333333333334,
+      "rate_eligible": 0.04936530324400564,
+      "success": 35,
+      "wallet_gini_mean": 0.1417799532073776,
+      "wallet_hhi_mean": 0.31596351248544696,
+      "worlds": 1000
+    },
+    {
+      "attempted": 388,
+      "baseline_accepted_attempted": 220,
+      "baseline_rejected_attempted": 168,
+      "eligible": 709,
+      "group": "MAIN",
+      "mechanism": "CAP",
+      "rate_attempted": 0.09278350515463918,
+      "rate_conditional_flip": 0.21428571428571427,
+      "rate_eligible": 0.05077574047954866,
+      "success": 36,
+      "wallet_gini_mean": 0.12450567262909652,
+      "wallet_hhi_mean": 0.32119180365256883,
+      "worlds": 1000
+    },
+    {
+      "attempted": 61,
+      "baseline_accepted_attempted": 34,
+      "baseline_rejected_attempted": 27,
+      "eligible": 128,
+      "group": "VE",
+      "mechanism": "VE",
+      "rate_attempted": 0.09836065573770492,
+      "rate_conditional_flip": 0.2222222222222222,
+      "rate_eligible": 0.046875,
+      "success": 6,
+      "wallet_gini_mean": 0.29096581371100966,
+      "wallet_hhi_mean": 0.43405306691849727,
+      "worlds": 200
+    }
+  ],
+  "sensitivity_cells": 56,
+  "sensitivity_rows": 27034,
+  "source_files_unchanged": 1967,
+  "source_sha256": {
+    "chapter4\\experiments\\monte_carlo_main\\MC_MAIN_RESULTS.csv": "2c2bef8e1a16033af181eac42fd74dec3a5b83a1266d45d308a0d282de9988de",
+    "chapter4\\experiments\\monte_carlo_main\\MC_MAIN_SUMMARY.json": "90b63ab303b274eaef0e841624ed4ba4f664c3d82cd2b57371af6889f2d3fc91",
+    "chapter4\\experiments\\sensitivity_analysis_audit_v2\\TYPE_B_WORLD_LEVEL_RESULTS.csv": "068010163e994e319421ff01fa4816672a193ad5a790ad5755f699d8607fdf4c"
+  }
+}

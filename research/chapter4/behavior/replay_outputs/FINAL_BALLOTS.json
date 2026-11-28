@@ -1,0 +1,41 @@
+[
+  {
+    "choice": 1,
+    "components": [
+      "10"
+    ],
+    "known_since": 1700000001,
+    "permission_status": "SCENARIO_ACTION_PHYSICAL_UNVERIFIED",
+    "replacement_permission": "SCENARIO_ALLOWED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "vp": "10",
+    "vp_basis": "SCENARIO_ASSUMPTION",
+    "wallet_id": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "choice": 2,
+    "components": [
+      "3"
+    ],
+    "known_since": 1700000011,
+    "permission_status": "SCENARIO_ACTION_PHYSICAL_UNVERIFIED",
+    "replacement_permission": "SCENARIO_ALLOWED",
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "vp": "3",
+    "vp_basis": "SCENARIO_ASSUMPTION",
+    "wallet_id": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "choice": 1,
+    "components": [
+      "6"
+    ],
+    "known_since": 1700000001,
+    "permission_status": "SCENARIO_ACTION_PHYSICAL_UNVERIFIED",
+    "replacement_permission": "SCENARIO_ALLOWED",
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "vp": "6",
+    "vp_basis": "SCENARIO_ASSUMPTION",
+    "wallet_id": "0x0000000000000000000000000000000000000004"
+  }
+]

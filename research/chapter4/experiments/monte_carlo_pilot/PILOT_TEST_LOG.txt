@@ -1,0 +1,37 @@
+test_finite_generator_support_and_schema (test_pilot.GeneratorTests.test_finite_generator_support_and_schema) ... ok
+test_mechanism_order_unchanged_inputs_and_results (test_pilot.GeneratorTests.test_mechanism_order_unchanged_inputs_and_results) ... ok
+test_parent_files_not_modified (test_pilot.GeneratorTests.test_parent_files_not_modified) ... ok
+test_pilot_limit_no_large_scale (test_pilot.GeneratorTests.test_pilot_limit_no_large_scale) ... ok
+test_seed_metadata_complete_and_family_stream_known (test_pilot.GeneratorTests.test_seed_metadata_complete_and_family_stream_known) ... ok
+test_seed_stable_not_python_hash (test_pilot.GeneratorTests.test_seed_stable_not_python_hash) ... ok
+test_split_fixed_source_and_shared_budget (test_pilot.GeneratorTests.test_split_fixed_source_and_shared_budget) ... ok
+test_stream_separation_preferences_not_vp (test_pilot.GeneratorTests.test_stream_separation_preferences_not_vp) ... ok
+test_target_config_before_outcomes (test_pilot.GeneratorTests.test_target_config_before_outcomes) ... ok
+test_ve_asset_first_and_future_extensions_not_effective (test_pilot.GeneratorTests.test_ve_asset_first_and_future_extensions_not_effective) ... ok
+test_world_reproducible (test_pilot.GeneratorTests.test_world_reproducible) ... ok
+test_cap_no_redistribution (test_pilot.MetricTests.test_cap_no_redistribution) ... ok
+test_decline_not_failed_attempt (test_pilot.MetricTests.test_decline_not_failed_attempt) ... ok
+test_money_system_conservation (test_pilot.MetricTests.test_money_system_conservation) ... ok
+test_paired_matched_differences_not_independent (test_pilot.MetricTests.test_paired_matched_differences_not_independent) ... ok
+test_unknown_outcome_stays_unknown (test_pilot.MetricTests.test_unknown_outcome_stays_unknown) ... ok
+test_attempted_outcomes_unchanged (test_pilot.PatchTests.test_attempted_outcomes_unchanged) ... ok
+test_bribe_completion_is_discharge_not_vote_or_final_substitution (test_pilot.PatchTests.test_bribe_completion_is_discharge_not_vote_or_final_substitution) ... ok
+test_deadline_and_rights_still_enforced (test_pilot.PatchTests.test_deadline_and_rights_still_enforced) ... ok
+test_decline_success_null_policy_false (test_pilot.PatchTests.test_decline_success_null_policy_false) ... ok
+test_flash_and_held_loan_still_not_attack_sources (test_pilot.PatchTests.test_flash_and_held_loan_still_not_attack_sources) ... ok
+test_mobilize_completion_event (test_pilot.PatchTests.test_mobilize_completion_event) ... ok
+test_no_attempt_has_no_completion (test_pilot.PatchTests.test_no_attempt_has_no_completion) ... ok
+test_no_final_outcome_in_actor_views (test_pilot.PatchTests.test_no_final_outcome_in_actor_views) ... ok
+test_no_future_money_can_fund_current_fee (test_pilot.PatchTests.test_no_future_money_can_fund_current_fee) ... ok
+test_not_ready_not_failure_denominator (test_pilot.PatchTests.test_not_ready_not_failure_denominator) ... ok
+test_partial_refund_not_double_cost (test_pilot.PatchTests.test_partial_refund_not_double_cost) ... ok
+test_split_real_completion_two_seconds (test_pilot.PatchTests.test_split_real_completion_two_seconds) ... ok
+test_switch_completion_event (test_pilot.PatchTests.test_switch_completion_event) ... ok
+test_target_never_reselected (test_pilot.PatchTests.test_target_never_reselected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 7.467s
+
+OK
+
+COUNT=30

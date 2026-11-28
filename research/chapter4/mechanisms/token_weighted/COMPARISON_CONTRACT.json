@@ -1,0 +1,35 @@
+{
+  "baseline_belief_profiles_preserved_in_config": true,
+  "baseline_config_sha256": "ad4af974364e6f87315bd8a93a41e76d2e739fbeb7ff4faa9e31539a8e972c68",
+  "behavioral_design": "Rerun agents; specify how mechanism changes subjective beliefs/feasibility without changing preferences or initial resources",
+  "behavioral_requires_declared_mechanism_dependent_belief_rule": true,
+  "candidate_thresholds_automatically_valid_for_new_weights": false,
+  "common_fixed_fields": [
+    "proposal_scope",
+    "agents",
+    "snapshot_vp",
+    "rights_assumptions",
+    "values",
+    "epsilon",
+    "resources",
+    "decision_times",
+    "information_policy",
+    "signals",
+    "seed"
+  ],
+  "mechanical_design": "Freeze committed ballots; change weighting only after specifying compatible outcome/threshold policy",
+  "mechanical_frozen_fields": [
+    "committed_ballots"
+  ],
+  "outcome_policy": "ARCHIVED_CANDIDATE_GOVERNANCE",
+  "source_code_hashes": {
+    "baseline/engine.py": "5562d85976fd3c6e145de0816d2b272996fb383c1a307a21c1b6a6c62ce002ea",
+    "chapter4/behavior/behavior.py": "077bec86450d251cbc4836e941a832aea5a822ec797e89206ae4e71f04bd1497",
+    "chapter4/initialization/model.py": "d4faea3bb478d413ee9ab0812afe31984b3a3df41a7f1681883640c81d699f16",
+    "chapter4/mechanisms/token_weighted/behavior_adapter.py": "9ed22fa38fc52dda8116a2a69b1924592da18f789e64c3eba39c31b766844b53",
+    "chapter4/mechanisms/token_weighted/mechanism.py": "4e14958bd6a1db14df2746f9dff62ce6d341e5652cc4e9bcd43461f78159792f"
+  },
+  "status": "BASELINE_FROZEN_NO_DEFENSE_COMPARISON_EXECUTED",
+  "weight_policy": "TOKEN_WEIGHTED_VP_IDENTITY",
+  "weight_unit": "VP"
+}

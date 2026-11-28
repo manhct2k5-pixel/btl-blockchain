@@ -1,0 +1,50 @@
+test_cli_refuses_output_outside_baseline (test_baseline.InputTests.test_cli_refuses_output_outside_baseline) ... ok
+test_component_count_and_total_checked (test_baseline.InputTests.test_component_count_and_total_checked) ... ok
+test_csv_header_and_read_errors (test_baseline.InputTests.test_csv_header_and_read_errors) ... ok
+test_decimal_addition_avoids_binary_rounding_in_tally (test_baseline.InputTests.test_decimal_addition_avoids_binary_rounding_in_tally) ... ok
+test_delegated_power_is_already_in_total (test_baseline.InputTests.test_delegated_power_is_already_in_total) ... ok
+test_duplicate_proposal_rejected (test_baseline.InputTests.test_duplicate_proposal_rejected) ... ok
+test_duplicate_vote_id_rejected (test_baseline.InputTests.test_duplicate_vote_id_rejected) ... ok
+test_label_is_checked_per_proposal (test_baseline.InputTests.test_label_is_checked_per_proposal) ... ok
+test_literal_na_is_a_choice_not_null (test_baseline.InputTests.test_literal_na_is_a_choice_not_null) ... ok
+test_missing_vote_foreign_key_rejected (test_baseline.InputTests.test_missing_vote_foreign_key_rejected) ... ok
+test_nan_infinite_negative_rejected (test_baseline.InputTests.test_nan_infinite_negative_rejected) ... ok
+test_nonintegral_choice_and_boolean_rejected (test_baseline.InputTests.test_nonintegral_choice_and_boolean_rejected) ... ok
+test_same_wallet_second_version_is_not_automatically_added (test_baseline.InputTests.test_same_wallet_second_version_is_not_automatically_added) ... ok
+test_snapshot_future_and_missing_block_time (test_baseline.InputTests.test_snapshot_future_and_missing_block_time) ... ok
+test_voting_window_and_boundaries (test_baseline.InputTests.test_voting_window_and_boundaries) ... ok
+test_wallet_normalization_rejects_case_variants (test_baseline.InputTests.test_wallet_normalization_rejects_case_variants) ... ok
+test_zero_vp_is_not_deleted (test_baseline.InputTests.test_zero_vp_is_not_deleted) ... ok
+test_abstain_not_winner_and_not_added_to_yes (test_baseline.RuleTests.test_abstain_not_winner_and_not_added_to_yes) ... ok
+test_accept_reject_and_for_against_have_versioned_option_sets (test_baseline.RuleTests.test_accept_reject_and_for_against_have_versioned_option_sets) ... ok
+test_arbitrary_poll_is_finished_above_threshold (test_baseline.RuleTests.test_arbitrary_poll_is_finished_above_threshold) ... ok
+test_budget_and_manual_layers_do_not_fix_tally_outcome (test_baseline.RuleTests.test_budget_and_manual_layers_do_not_fix_tally_outcome) ... ok
+test_duplicate_labels_follow_each_source_projection (test_baseline.RuleTests.test_duplicate_labels_follow_each_source_projection) ... ok
+test_early_numeric_key_source_bug_is_not_silently_repaired (test_baseline.RuleTests.test_early_numeric_key_source_bug_is_not_silently_repaired) ... ok
+test_invalid_winner_rejects_custom_poll (test_baseline.RuleTests.test_invalid_winner_rejects_custom_poll) ... ok
+test_invalid_winner_was_not_a_rule_before_added (test_baseline.RuleTests.test_invalid_winner_was_not_a_rule_before_added) ... ok
+test_javascript_numeric_key_order (test_baseline.RuleTests.test_javascript_numeric_key_order) ... ok
+test_march_17_legacy_yes_no_gap_and_march_24_fix (test_baseline.RuleTests.test_march_17_legacy_yes_no_gap_and_march_24_fix) ... ok
+test_missing_reference_does_not_shrink_primary_B_denominator (test_baseline.RuleTests.test_missing_reference_does_not_shrink_primary_B_denominator) ... ok
+test_no_rule_is_not_defaulted_to_current_version (test_baseline.RuleTests.test_no_rule_is_not_defaulted_to_current_version) ... ok
+test_no_strip_normalization_is_invented (test_baseline.RuleTests.test_no_strip_normalization_is_invented) ... ok
+test_official_labels_cannot_change_B_gate_or_formula (test_baseline.RuleTests.test_official_labels_cannot_change_B_gate_or_formula) ... ok
+test_published_scores_poisoning_does_not_change_vote_totals_or_outcome (test_baseline.RuleTests.test_published_scores_poisoning_does_not_change_vote_totals_or_outcome) ... ok
+test_threshold_absent_is_not_silently_assumed (test_baseline.RuleTests.test_threshold_absent_is_not_silently_assumed) ... ok
+test_threshold_equality_is_allowed_but_majority_is_strict (test_baseline.RuleTests.test_threshold_equality_is_allowed_but_majority_is_strict) ... ok
+test_threshold_is_winning_option_not_total_participating (test_baseline.RuleTests.test_threshold_is_winning_option_not_total_participating) ... ok
+test_tie_winner_first_then_last_is_source_semantics (test_baseline.RuleTests.test_tie_winner_first_then_last_is_source_semantics) ... ok
+test_types_do_not_imply_an_unobserved_threshold (test_baseline.RuleTests.test_types_do_not_imply_an_unobserved_threshold) ... ok
+test_unknown_prototype_like_label_is_not_executed (test_baseline.RuleTests.test_unknown_prototype_like_label_is_not_executed) ... ok
+test_unreviewed_family_is_an_unknown_rule (test_baseline.RuleTests.test_unreviewed_family_is_an_unknown_rule) ... ok
+test_version_uses_close_not_future_commit (test_baseline.RuleTests.test_version_uses_close_not_future_commit) ... ok
+test_zero_and_empty_threshold_rule_reject (test_baseline.RuleTests.test_zero_and_empty_threshold_rule_reject) ... ok
+test_history_excludes_equal_timestamp_and_future (test_baseline.TemporalTests.test_history_excludes_equal_timestamp_and_future) ... ok
+test_holdout_values_cannot_change_development_sample (test_baseline.TemporalTests.test_holdout_values_cannot_change_development_sample) ... ok
+test_participant_statistics_have_no_eligible_turnout (test_baseline.TemporalTests.test_participant_statistics_have_no_eligible_turnout) ... ok
+test_phase_boundaries (test_baseline.TemporalTests.test_phase_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.009s
+
+OK

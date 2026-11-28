@@ -1,0 +1,15 @@
+{
+  "browser_desktop": true,
+  "browser_mobile_widths": [
+    375,
+    390
+  ],
+  "full_tests": 514,
+  "model_fingerprint": "e98ef01b090128fdef0875783be73876a81b236658abe262da55eacd88f1403f",
+  "previous_release_preserved": true,
+  "protected_files": 2060,
+  "reset_browser_rechecked": true,
+  "runtime_tests": 24,
+  "status": "PASS",
+  "ui_version": "2.0"
+}

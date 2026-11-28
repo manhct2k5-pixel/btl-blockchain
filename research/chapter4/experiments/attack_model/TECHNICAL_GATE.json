@@ -1,0 +1,11 @@
+{
+  "event_order": "PRE_SNAPSHOT_ALLOCATION; FUNDING; STRICTLY_LATER_SIMULTANEOUS_RESPONSE; FINAL_TALLY; SETTLEMENT",
+  "missing_values_not_zero": true,
+  "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+  "old_qv_not_modified": true,
+  "patch_sha256": "70228e84307b1954787b7256d23795aae509dc894f663af03648959a64136143",
+  "prior_files_unchanged": 1552,
+  "same_process_repeat_checks": true,
+  "status": "PASSED",
+  "tests": 9
+}

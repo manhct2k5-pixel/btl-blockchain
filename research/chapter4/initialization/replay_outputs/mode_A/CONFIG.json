@@ -1,0 +1,13 @@
+{
+  "behavior_implemented": false,
+  "clock_semantics": "PRE_DECISION_EVENTS_STRICTLY_BEFORE_T",
+  "deployment_certified": false,
+  "mode": "A",
+  "network": "SHARED_VOTING_ENVIRONMENT_NO_SOCIAL_GRAPH",
+  "population": "RETROSPECTIVE_REGISTRY",
+  "randomness_used": false,
+  "scenario": {},
+  "schema_version": "4.1.1-init-v1",
+  "seed": 0,
+  "start_time_utc_seconds": 1621870140
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "batch_outcome_changed": true,
+    "information_exposure": "EVALUATOR_ONLY_NOT_IN_DECISION_VIEW",
+    "option_weights": [
+      "13",
+      "0"
+    ],
+    "outcome_after": "ACCEPTED",
+    "outcome_before": "REJECTED",
+    "replacement_batch": false,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000001,
+    "updates": 2,
+    "votes": 2
+  },
+  {
+    "batch_outcome_changed": true,
+    "information_exposure": "EVALUATOR_ONLY_NOT_IN_DECISION_VIEW",
+    "option_weights": [
+      "6",
+      "0",
+      "0"
+    ],
+    "outcome_after": "ACCEPTED",
+    "outcome_before": "REJECTED",
+    "replacement_batch": false,
+    "snapshot_id": "SYNTHETIC_MULTI",
+    "time": 1700000001,
+    "updates": 1,
+    "votes": 1
+  },
+  {
+    "batch_outcome_changed": false,
+    "information_exposure": "EVALUATOR_ONLY_NOT_IN_DECISION_VIEW",
+    "option_weights": [
+      "10",
+      "3"
+    ],
+    "outcome_after": "ACCEPTED",
+    "outcome_before": "ACCEPTED",
+    "replacement_batch": true,
+    "snapshot_id": "SYNTHETIC_BINARY",
+    "time": 1700000011,
+    "updates": 1,
+    "votes": 2
+  }
+]

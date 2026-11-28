@@ -1,0 +1,9 @@
+{
+  "events": [],
+  "mechanism_world_rows": 3200,
+  "reverse_mechanisms": false,
+  "unique_worlds_completed": 1200,
+  "wall_finished_at_utc": "2026-11-19T11:24:26.155202+00:00",
+  "wall_started_at_utc": "2026-11-19T11:21:19.467018+00:00",
+  "wall_times_not_simulated_action_times": true
+}

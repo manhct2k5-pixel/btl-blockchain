@@ -1,0 +1,13 @@
+{
+  "target": "http://127.0.0.1:8502",
+  "browser": "159.0.8154.6",
+  "headless": false,
+  "native_download_passed": true,
+  "bytes": 22888,
+  "sha256": "b481f05e6fc9871b257740165b6bcc883a5de8a5c89225ede2925a7e3bc90896",
+  "fixture_json_equal": true,
+  "upload_http_status": 204,
+  "rerun_same_input_hash": true,
+  "input_hash": "a9710ce606213a5a73aeec1430f35200a4dd8d2bf1bd9e36049d3380130b2f9f",
+  "note": "Independent Playwright browser verification; agent-browser native download was canceled; model code unchanged."
+}

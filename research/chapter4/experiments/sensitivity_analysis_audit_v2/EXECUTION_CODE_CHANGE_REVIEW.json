@@ -1,0 +1,13 @@
+{
+  "added_python_files": [
+    "extra_audit_artifacts.py"
+  ],
+  "changed_existing_files": [
+    "tests/test_output_audit.py",
+    "ve_audit.py"
+  ],
+  "diagnosis_change": "Preserve null policy_success for ineligible worlds and retain old field separately",
+  "numeric_replay_and_information_code_unchanged": true,
+  "tests_change": "Additional output assertions and two new artifact tests",
+  "ve_supplement_functions_ast_unchanged": true
+}

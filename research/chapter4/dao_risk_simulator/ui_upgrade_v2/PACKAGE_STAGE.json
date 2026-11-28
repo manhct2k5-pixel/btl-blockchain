@@ -1,0 +1,49 @@
+{
+  "bytes": 53415276,
+  "derived_slices": [
+    {
+      "not_full_original_file": true,
+      "path": "baseline/BASELINE_VALIDATION.csv",
+      "rows": 1023,
+      "runtime_sha256": "9ee5d418a377d146af3cbc4b26be03decb22f5906f9faaddf75e8c55fda04c5c",
+      "selection": "snapshot_id in frozen HISTORICAL_B_BINDING; all original columns/values retained",
+      "source_sha256": "0a4974383a708c1f8fed6da329ec3104b82028659193c31dd90f1f2eba6ddaa0"
+    },
+    {
+      "not_full_original_file": true,
+      "path": "data_enrichment/proposal_metadata.csv",
+      "rows": 1023,
+      "runtime_sha256": "a6f7629277fe3e5c532684a269b46fd12c5aea6ebca5e5f9eb1b4e961ca174e5",
+      "selection": "snapshot_id in frozen HISTORICAL_B_BINDING; all original columns/values retained",
+      "source_sha256": "6f18558958c59c7e874cc0ecaa815ad6059bc64ea167503ca68e3b04b1c46db8"
+    },
+    {
+      "not_full_original_file": true,
+      "path": "data_enrichment/recent/proposal_metadata.csv",
+      "rows": 0,
+      "runtime_sha256": "33c1d538d3e12a8f0ca062b0063272692b53d1503a1c086a44a1000b5b1c500c",
+      "selection": "snapshot_id in frozen HISTORICAL_B_BINDING; all original columns/values retained",
+      "source_sha256": "a0d2669f727b9625acb9b9bf72afb74de1526ad081f856c13b1adc9f664f3fda"
+    },
+    {
+      "not_full_original_file": true,
+      "path": "data_enrichment/votes_recovered.csv",
+      "rows": 63662,
+      "runtime_sha256": "b38f1019c3b0216c5908045a74e2b93cf03bc40658b75564967f253543bd5bc5",
+      "selection": "snapshot_id in frozen HISTORICAL_B_BINDING; all original columns/values retained",
+      "source_sha256": "4dfa2629a9d5edfa05f7a9821980c01fc9b00055bfc9d364cca5b9639197fe26"
+    },
+    {
+      "not_full_original_file": true,
+      "path": "data_enrichment/recent/votes_recovered.csv",
+      "rows": 0,
+      "runtime_sha256": "3bee6fc7a089bebb5778c6898a6f8c8a1c663f28cfa206727f9b9f2633ec1dc4",
+      "selection": "snapshot_id in frozen HISTORICAL_B_BINDING; all original columns/values retained",
+      "source_sha256": "e3081feecc5800a48de7625750de1c000a2b18ac8a5a00ed08aa83da0b0b8515"
+    }
+  ],
+  "files": 170,
+  "path": "C:\\Users\\OS\\AppData\\Local\\Temp\\dao-ch4-stage-24n47o__\\dao_risk_release",
+  "prior_files_unchanged": 2060,
+  "unchanged_code_and_data_files": 160
+}

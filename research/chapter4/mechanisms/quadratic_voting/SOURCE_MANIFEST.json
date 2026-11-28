@@ -1,0 +1,18 @@
+{
+  "references": [
+    "https://www.mdpi.com/2078-2489/13/6/305",
+    "https://www.aeaweb.org/articles?id=10.1257/pandp.20181002"
+  ],
+  "snapshot_anti_whale.md": {
+    "commit": "1354a32a94cfa3b0613c2e8fc7e8c5725985fecf",
+    "repo": "snapshot-labs/snapshot-docs",
+    "sha256": "8893bf69a0902b8feee2ed0782b5f71397a24a4b5fc1eac202510626f4fc4c36",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot-docs/1354a32a94cfa3b0613c2e8fc7e8c5725985fecf/user-guides/spaces/space-handbook/anti-whale.md"
+  },
+  "snapshot_quadratic.ts": {
+    "commit": "2c1198f5ead59cff427f2bd63cdb56336cdf351d",
+    "repo": "snapshot-labs/snapshot.js",
+    "sha256": "c1dc972e9ad39ab5905b6423d75e596e0e0a6d99996ceaff7c6310f9cc109218",
+    "url": "https://raw.githubusercontent.com/snapshot-labs/snapshot.js/2c1198f5ead59cff427f2bd63cdb56336cdf351d/src/voting/quadratic.ts"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "behavior_and_attack_scope_respected": true,
+  "behavior_tests": 49,
+  "client_date": "2026-11-19",
+  "identical_output_files": 8,
+  "initialization_regression_tests": 33,
+  "local_links_verified": 2,
+  "previous_files_unchanged": 1350,
+  "real_wallets_behavior_simulated": 0,
+  "required_documents": 8,
+  "synthetic_only": true,
+  "timezone": "Asia/Saigon"
+}

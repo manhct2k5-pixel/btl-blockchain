@@ -1,0 +1,1 @@
+{"_error": "HTTPSConnectionPool(host='error.thegraph.com', port=443): Max retries exceeded with url: /apierror.json (Caused by NameResolutionError(\"HTTPSConnection(host='error.thegraph.com', port=443): Failed to resolve 'error.thegraph.com' ([Errno 11002] getaddrinfo failed)\"))"}

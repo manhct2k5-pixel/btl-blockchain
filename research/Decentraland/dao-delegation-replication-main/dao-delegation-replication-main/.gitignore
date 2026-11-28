@@ -1,0 +1,4 @@
+data/processed/
+output/run_all.log
+*.log
+.DS_Store

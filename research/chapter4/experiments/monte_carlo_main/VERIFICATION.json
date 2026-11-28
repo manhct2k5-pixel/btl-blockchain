@@ -1,0 +1,30 @@
+{
+  "empirically_calibrated": false,
+  "errors": 0,
+  "failures": 0,
+  "independent_world_sampling_unit": true,
+  "large_scale_executed": true,
+  "level": "A_SYNTHETIC_ASSUMPTION",
+  "main_three_way_matched_triplets": 1000,
+  "main_worlds": 1000,
+  "mechanism_world_rows": 3200,
+  "offline_execution": true,
+  "pairwise_comparisons": 3000,
+  "prior_files_unchanged": 1654,
+  "test_counts": {
+    "attack_model": 50,
+    "baseline": 45,
+    "behavior": 49,
+    "ch3_critical": 18,
+    "ch3_margins": 27,
+    "initialization": 33,
+    "main_mc": 0,
+    "pilot": 30,
+    "qv": 32,
+    "token_weighted": 31,
+    "ve_cap": 52
+  },
+  "total_tests": 367,
+  "unique_worlds": 1200,
+  "ve_worlds": 200
+}

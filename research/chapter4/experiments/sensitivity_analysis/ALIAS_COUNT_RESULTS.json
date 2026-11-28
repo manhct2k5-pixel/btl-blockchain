@@ -1,0 +1,82 @@
+{
+  "1": {
+    "TW": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    },
+    "QV": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    },
+    "CAP": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    }
+  },
+  "2": {
+    "TW": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    },
+    "QV": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 10,
+      "eff_vp_sum": 0.0
+    },
+    "CAP": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 18,
+      "eff_vp_sum": 0.0
+    }
+  },
+  "4": {
+    "TW": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    },
+    "QV": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19,
+      "eff_vp_sum": 0.0
+    },
+    "CAP": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19,
+      "eff_vp_sum": 0.0
+    }
+  },
+  "8": {
+    "TW": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 0,
+      "eff_vp_sum": 0.0
+    },
+    "QV": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 29,
+      "eff_vp_sum": 0.0
+    },
+    "CAP": {
+      "eligible": 257,
+      "attempted": 138,
+      "success": 19,
+      "eff_vp_sum": 0.0
+    }
+  }
+}

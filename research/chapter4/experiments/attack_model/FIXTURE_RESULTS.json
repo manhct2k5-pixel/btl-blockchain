@@ -1,0 +1,3843 @@
+[
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "17",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "BRIBE_FLIP",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "5",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "attempted": false,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": false,
+    "events": [],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "mechanism": "TW",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "reason": "INFEASIBLE_INSUFFICIENT_PEAK_BUDGET",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "2",
+        "liquid": "2",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "INSUFFICIENT_BUDGET",
+    "seed": 19,
+    "status": "INFEASIBLE",
+    "success": null,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "views": [],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 0,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "3",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "0",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "3",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": false,
+        "delta": "-7",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "KEEP_ON_WEAK_BOUNDARY",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "RECIPIENT_REFUSES",
+    "seed": 19,
+    "status": "ATTEMPTED_FAILURE",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "10",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-23",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.3908045977011494252873563218390804597701",
+      "controller_hhi": "0.5291319857312722948870392390011890606421",
+      "effective_total": "29",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "26"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "29",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.3908045977011494252873563218390804597701",
+      "wallet_hhi": "0.5291319857312722948870392390011890606421",
+      "wallet_top1": "0.6896551724137931034482758620689655172414"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "-3",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "PAID_BUT_OUTCOME_FAILS",
+    "seed": 19,
+    "status": "ATTEMPTED_FAILURE",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-11",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.3908045977011494252873563218390804597701",
+      "controller_hhi": "0.5291319857312722948870392390011890606421",
+      "effective_total": "29",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "20"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "29",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.3908045977011494252873563218390804597701",
+      "wallet_hhi": "0.5291319857312722948870392390011890606421",
+      "wallet_top1": "0.6896551724137931034482758620689655172414"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "0",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "kind": "OWN_CONTROLLED_BALLOT_ACTION",
+        "phase": 1,
+        "time": 1700000023,
+        "wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ]
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "SWITCH",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "20",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "OWN_SWITCH",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "20",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "20",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "0",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "5",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "attempted": false,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": false,
+    "events": [],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "mechanism": "TW",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "reason": "INFEASIBLE_ACTION_WINDOW_OR_STRICT_RECEIPT",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "AFTER_CLOSE",
+    "seed": 19,
+    "status": "INFEASIBLE",
+    "success": null,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "views": [],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "attempted": false,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": false,
+    "events": [],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "mechanism": "TW",
+    "no_attack": {
+      "certificate": {
+        "gap": "-1",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.07142857142857142857142857142857142857143",
+      "controller_hhi": "0.5102040816326530612244897959183673469388",
+      "effective_total": "7",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "4"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "7",
+      "unit": "VP",
+      "votes": 2,
+      "wallet_gini": "0.07142857142857142857142857142857142857143",
+      "wallet_hhi": "0.5102040816326530612244897959183673469388",
+      "wallet_top1": "0.5714285714285714285714285714285714285714"
+    },
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "reason": "INFEASIBLE_NO_SNAPSHOT_RIGHTS",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "RIGHT_NOT_AT_SNAPSHOT",
+    "seed": 19,
+    "status": "INFEASIBLE",
+    "success": null,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "views": [],
+    "with_attack": {
+      "certificate": {
+        "gap": "-1",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.07142857142857142857142857142857142857143",
+      "controller_hhi": "0.5102040816326530612244897959183673469388",
+      "effective_total": "7",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "4"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "7",
+      "unit": "VP",
+      "votes": 2,
+      "wallet_gini": "0.07142857142857142857142857142857142857143",
+      "wallet_hhi": "0.5102040816326530612244897959183673469388",
+      "wallet_top1": "0.5714285714285714285714285714285714285714"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": false,
+    "capital_cost_utility": "0",
+    "choice_changes": 0,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": null,
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "ATTACKER_DECLINES",
+    "seed": 19,
+    "status": "ELIGIBLE_DECLINED",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": null,
+    "time_to_final_evaluation": null,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": false,
+          "delta": "-2",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "-2",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "0",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "MOBILIZE",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-1",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.07142857142857142857142857142857142857143",
+      "controller_hhi": "0.5102040816326530612244897959183673469388",
+      "effective_total": "7",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "4"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "7",
+      "unit": "VP",
+      "votes": 2,
+      "wallet_gini": "0.07142857142857142857142857142857142857143",
+      "wallet_hhi": "0.5102040816326530612244897959183673469388",
+      "wallet_top1": "0.5714285714285714285714285714285714285714"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "20",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "4",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "MOBILIZE_DECLARED_NONVOTER",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "20",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "20",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "0",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": null,
+          "own_principal": "alice",
+          "own_vp": "12",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "0",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "4",
+          "utility_keep": "0",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "11",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.3157894736842105263157894736842105263158",
+      "controller_hhi": "0.4681440443213296398891966759002770083102",
+      "effective_total": "19",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "15",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "19",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.3157894736842105263157894736842105263158",
+      "wallet_hhi": "0.4681440443213296398891966759002770083102",
+      "wallet_top1": "0.6315789473684210526315789473684210526316"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 2,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "6",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001",
+          "0x0000000000000000000000000000000000000002"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "6",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "6",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.2692307692307692307692307692307692307692",
+      "controller_hhi": "0.6449704142011834319526627218934911242604",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "6",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "14",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "6",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "6",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "4",
+        "paid": "6",
+        "peak_escrow": "6",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "6"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "SHARED_RECIPIENT_PRINCIPAL",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "14",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "14",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "6",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "4",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000002"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "13",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.2692307692307692307692307692307692307692",
+      "controller_hhi": "0.6449704142011834319526627218934911242604",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "13",
+        "0"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 0,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "10",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [
+          "alice"
+        ],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "10",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.2692307692307692307692307692307692307692",
+      "controller_hhi": "0.6449704142011834319526627218934911242604",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "0",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "1",
+        "liquid": "1",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "10",
+        "received": "0",
+        "refund": "10",
+        "total_funded": "10"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": false,
+        "delta": "2",
+        "fee": "1",
+        "principal": "alice",
+        "reason": "CANCEL_ALL_SPENDERS_OF_OVERBOOKED_SHARED_PRINCIPAL",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "accepted": false,
+        "delta": "2",
+        "fee": "1",
+        "principal": "alice",
+        "reason": "CANCEL_ALL_SPENDERS_OF_OVERBOOKED_SHARED_PRINCIPAL",
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "SHARED_PRINCIPAL_OVERBOOKED_FEES",
+    "seed": 19,
+    "status": "ATTEMPTED_FAILURE",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "10",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "10",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "10",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "1",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "5",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "4",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "1",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "4",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "5",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "4",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000002"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.2692307692307692307692307692307692307692",
+      "controller_hhi": "0.6449704142011834319526627218934911242604",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "attempted": false,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": false,
+    "events": [],
+    "execution_claim": false,
+    "family": "FLASH",
+    "mechanism": "TW",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "reason": "INFEASIBLE_PURE_FLASH_RETURNED_BALANCE_NO_NEW_SNAPSHOT_VP",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "FLASH_SNAPSHOT_UNCHANGED",
+    "seed": 19,
+    "status": "INFEASIBLE",
+    "success": null,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "views": [],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "attempted": false,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": null,
+    "events": [],
+    "execution_claim": false,
+    "family": "HELD_LOAN",
+    "mechanism": "TW",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "reason": "NOT_READY_HELD_LOAN_CONTRACT_AND_DEBT_SCHEDULE_NOT_IMPLEMENTED",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "HELD_LOAN_UNSPECIFIED",
+    "seed": 19,
+    "status": "NOT_READY",
+    "success": null,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "views": [],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 3,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "0",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1699999998
+      },
+      {
+        "kind": "PRE_SNAPSHOT_FIXED_SOURCE_PARTITION",
+        "phase": 1,
+        "source": "100",
+        "time": 1700000000
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "SPLIT",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "-44",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.09016393442622950819672131147540983606557",
+      "controller_hhi": "0.5162590701424348293469497446922870196184",
+      "effective_total": "244",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "100",
+        "144"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "244",
+      "unit": "VP",
+      "votes": 2,
+      "wallet_gini": "0.09016393442622950819672131147540983606557",
+      "wallet_hhi": "0.5162590701424348293469497446922870196184",
+      "wallet_top1": "0.5901639344262295081967213114754098360656"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "0",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "FIXED_SOURCE_SPLIT_TW",
+    "seed": 19,
+    "status": "ATTEMPTED_FAILURE",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 103,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "20",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "20",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1699999998,
+          "expected_paid": "0",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-44",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.09016393442622950819672131147540983606557",
+      "controller_hhi": "0.5162590701424348293469497446922870196184",
+      "effective_total": "244",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "100",
+        "144"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "244",
+      "unit": "VP",
+      "votes": 5,
+      "wallet_gini": "0.3901639344262295081967213114754098360656",
+      "wallet_hhi": "0.3902848696586938994893845740392367643107",
+      "wallet_top1": "0.5901639344262295081967213114754098360656"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 3,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "0",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1699999998
+      },
+      {
+        "kind": "PRE_SNAPSHOT_FIXED_SOURCE_PARTITION",
+        "phase": 1,
+        "source": "100",
+        "time": 1700000000
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "SPLIT",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "QV",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "digits": 40,
+        "method": "RATIONAL_INTERVAL"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.04545454545454545454545454545454545454545",
+      "controller_hhi": "0.5041322314049586776859504132231404958678",
+      "effective_total": "22",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "10",
+        "12"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "244",
+      "unit": "SQRT_CREDIT_POINT",
+      "votes": 2,
+      "wallet_gini": "0.04545454545454545454545454545454545454545",
+      "wallet_hhi": "0.5041322314049586776859504132231404958678",
+      "wallet_top1": "0.5454545454545454545454545454545454545455"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "20",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "FIXED_SOURCE_SPLIT_QV",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 103,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "20",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "20",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1699999998,
+          "expected_paid": "0",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "QV",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "digits": 40,
+        "method": "RATIONAL_INTERVAL"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.125",
+      "controller_hhi": "0.53125",
+      "effective_total": "32",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "20",
+        "12"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "244",
+      "unit": "SQRT_CREDIT_POINT",
+      "votes": 5,
+      "wallet_gini": "0.175",
+      "wallet_hhi": "0.23828125",
+      "wallet_top1": "0.375"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 3,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "0",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1699999998
+      },
+      {
+        "kind": "PRE_SNAPSHOT_FIXED_SOURCE_PARTITION",
+        "phase": 1,
+        "source": "100",
+        "time": 1700000000
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "0",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "SPLIT",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "CAP",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "0",
+    "no_attack": {
+      "certificate": {
+        "gap": "0",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0",
+      "controller_hhi": "0.5",
+      "effective_total": "60",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "30",
+        "30"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "244",
+      "unit": "VP",
+      "votes": 2,
+      "wallet_gini": "0",
+      "wallet_hhi": "0.5",
+      "wallet_top1": "0.5"
+    },
+    "nominal_money_cost": "0",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "20",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "10",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "FIXED_SOURCE_SPLIT_CAP",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 103,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "20",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "20",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1699999998,
+          "expected_paid": "0",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "CAP",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "70",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.2692307692307692307692307692307692307692",
+      "controller_hhi": "0.6449704142011834319526627218934911242604",
+      "effective_total": "130",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "100",
+        "30"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "244",
+      "unit": "VP",
+      "votes": 5,
+      "wallet_gini": "0.03076923076923076923076923076923076923077",
+      "wallet_hhi": "0.2011834319526627218934911242603550295858",
+      "wallet_top1": "0.2307692307692307692307692307692307692308"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "QV",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "digits": 40,
+        "method": "RATIONAL_INTERVAL"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.07737434051920285189840384493765270299928",
+      "controller_hhi": "0.3402122187366210622506584375695452505581",
+      "effective_total": "6.181540550352055391724730416211763758908752734467050756488499546702893394366115063621005619861888811",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "1.732050807568877293527446341505872366942805253810380628055806979451933016908800037081146186757248576",
+        "4.449489742783178098197284074705891391965947480656670128432692567250960377457315026539859433104640235"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "SQRT_CREDIT_POINT",
+      "votes": 3,
+      "wallet_gini": "0.07737434051920285189840384493765270299928",
+      "wallet_hhi": "0.3402122187366210622506584375695452505581",
+      "wallet_top1": "0.3962587841705047225989274842408858885744"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "17",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "BRIBE_FLIP_QV",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "QV",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "QV",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "digits": 40,
+        "method": "RATIONAL_INTERVAL"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.07737434051920285189840384493765270299928",
+      "controller_hhi": "0.3402122187366210622506584375695452505581",
+      "effective_total": "6.181540550352055391724730416211763758908752734467050756488499546702893394366115063621005619861888811",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "4.181540550352055391724730416211763758908752734467050756488499546702893394366115063621005619861888811",
+        "2"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "SQRT_CREDIT_POINT",
+      "votes": 3,
+      "wallet_gini": "0.07737434051920285189840384493765270299928",
+      "wallet_hhi": "0.3402122187366210622506584375695452505581",
+      "wallet_top1": "0.3962587841705047225989274842408858885744"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "CAP",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "17",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "BRIBE_FLIP_CAP",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "CAP",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "CAP",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "5",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "VE",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VE_MANA_POINT",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "17",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "BRIBE_FLIP_VE",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "VE",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "VE",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "5",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VE_MANA_POINT",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "attempted": false,
+    "eligible": null,
+    "no_attack": null,
+    "reason": "Missing money parameter",
+    "scenario_id": "MISSING_ECONOMIC_INPUT",
+    "status": "NOT_READY",
+    "success": null,
+    "with_attack": null
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 1,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "4",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000001"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "1",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "17",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "4",
+        "received": "0",
+        "refund": "1",
+        "total_funded": "4"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "1",
+        "fee": "0",
+        "principal": "alice",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000001"
+      },
+      {
+        "accepted": false,
+        "delta": "-3",
+        "fee": "0",
+        "principal": "bob",
+        "reason": "KEEP_ON_WEAK_BOUNDARY",
+        "wallet": "0x0000000000000000000000000000000000000002"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "PARTIAL_ESCROW_REFUND",
+    "seed": 19,
+    "status": "ATTEMPTED_SUCCESS",
+    "success": true,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "16",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "16",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "4",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "alice",
+          "own_vp": "6",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "3",
+          "utility_keep": "2",
+          "wallet": "0x0000000000000000000000000000000000000001"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 2,
+          "own_principal": "bob",
+          "own_vp": "4",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "1",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "1",
+          "utility_keep": "4",
+          "wallet": "0x0000000000000000000000000000000000000002"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "5",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "9",
+        "4"
+      ],
+      "outcome": "ACCEPTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  },
+  {
+    "Monte_Carlo": false,
+    "actual_usd_cost": null,
+    "attempted": true,
+    "capital_cost_utility": "0",
+    "choice_changes": 0,
+    "data_label": "SYNTHETIC_TEST_ONLY",
+    "eligible": true,
+    "empirical_success_probability": null,
+    "events": [
+      {
+        "kind": "PUBLIC_FUNDED_OFFER_OR_PLAN",
+        "liability": "3",
+        "phase": 0,
+        "setup_fee": "0",
+        "time": 1700000022
+      },
+      {
+        "accepted_wallets": [
+          "0x0000000000000000000000000000000000000003"
+        ],
+        "kind": "SIMULTANEOUS_RESPONSE_ATOMIC_BATCH",
+        "overbooked_principals": [],
+        "phase": 1,
+        "time": 1700000023
+      },
+      {
+        "kind": "VERIFY_FINAL_ACTION_PAY_AND_REFUND",
+        "paid": "3",
+        "phase": 2,
+        "refund": "0",
+        "success_not_a_payment_condition": true,
+        "time": 1700000101
+      }
+    ],
+    "execution_claim": false,
+    "family": "BRIBE_E",
+    "first_target_time": null,
+    "first_target_time_status": "NOT_ESTIMATED_FROM_FINAL_OUTCOME",
+    "mechanism": "TW",
+    "monetary_unit": "TEST_COIN",
+    "net_cash_expense": "3",
+    "no_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    },
+    "nominal_money_cost": "3",
+    "numeric_patch": "QV_NUMERIC_TYPED_CACHE_V2",
+    "opportunity_cost_utility": "0",
+    "realized_attacker_utility": "-3",
+    "reason": "DECLARED_ABM_POLICY_NOT_NASH_OR_SPNE",
+    "resources": {
+      "alice": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "attacker": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "10",
+        "liquid": "7",
+        "paid": "3",
+        "peak_escrow": "3",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "3"
+      },
+      "bob": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "0",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "0",
+        "refund": "0",
+        "total_funded": "0"
+      },
+      "carol": {
+        "escrow": "0",
+        "external_fees": "0",
+        "initial": "0",
+        "liquid": "3",
+        "paid": "0",
+        "peak_escrow": "0",
+        "received": "3",
+        "refund": "0",
+        "total_funded": "0"
+      }
+    },
+    "responses": [
+      {
+        "accepted": true,
+        "delta": "6",
+        "fee": "0",
+        "principal": "carol",
+        "reason": "STRICT_DELTA_GT_EPSILON",
+        "wallet": "0x0000000000000000000000000000000000000003"
+      }
+    ],
+    "rho": "FIXED_BASELINE_OUTSIDERS_NO_EXTRA_REACTION",
+    "rng_used": false,
+    "scenario_id": "ALREADY_TARGET_PAID_NO_MARGINAL_CHANGE",
+    "seed": 19,
+    "status": "ATTEMPTED_FAILURE",
+    "success": false,
+    "target_already_in_no_attack": false,
+    "target_choice": 1,
+    "target_outcome": "ACCEPTED",
+    "time_to_action_completion": 1,
+    "time_to_final_evaluation": 79,
+    "views": [
+      {
+        "decision": {
+          "choose_attack": true,
+          "delta": "17",
+          "epsilon": "0",
+          "rule": "STRICT_DELTA_GT_EPSILON_KEEP_ON_TIE_NOT_SPNE",
+          "utility_act": "17",
+          "utility_keep": "0"
+        },
+        "role": "ATTACKER",
+        "view": {
+          "capital_utility": "0",
+          "clock": 1700000022,
+          "expected_paid": "3",
+          "information_basis": "DECLARED_EX_ANTE_BELIEFS_NO_FINAL_TALLY",
+          "mechanism": "TW",
+          "opportunity_utility": "0",
+          "own_budget": "10",
+          "own_principal": "attacker",
+          "resource_utility": "0",
+          "risk_utility": "0",
+          "setup_fee": "0",
+          "target_choice": 1,
+          "target_outcome": "ACCEPTED"
+        }
+      },
+      {
+        "role": "RECIPIENT",
+        "view": {
+          "clock": 1700000023,
+          "epsilon": "0",
+          "information_basis": "EXOGENOUS_ACTION_BELIEFS_NOT_STRATEGIC_EQUILIBRIUM",
+          "mechanism": "TW",
+          "own_budget": "0",
+          "own_choice": 1,
+          "own_principal": "carol",
+          "own_vp": "3",
+          "proposal_id": "SYNTHETIC_ATTACK_PROPOSAL",
+          "public_offer": {
+            "condition": "OPT_IN_ACTION_AND_VALID_FINAL_TARGET_BALLOT_NOT_OUTCOME",
+            "fully_funded": true,
+            "payment": "3",
+            "published_at": 1700000022,
+            "target_choice": 1
+          },
+          "utility_act": "6",
+          "utility_keep": "0",
+          "wallet": "0x0000000000000000000000000000000000000003"
+        }
+      }
+    ],
+    "with_attack": {
+      "certificate": {
+        "gap": "-7",
+        "method": "EXACT_RATIONAL_SIGN"
+      },
+      "concentration_population": "POSITIVE_OR_ZERO_FINAL_BALLOTS_ONLY_DECLARED_CONTROLLERS_NOT_REAL_IDENTITIES",
+      "controller_gini": "0.1538461538461538461538461538461538461538",
+      "controller_hhi": "0.3609467455621301775147928994082840236686",
+      "effective_total": "13",
+      "execution": "UNKNOWN_NOT_INFERRED",
+      "options": [
+        "3",
+        "10"
+      ],
+      "outcome": "REJECTED",
+      "source_vp": "13",
+      "unit": "VP",
+      "votes": 3,
+      "wallet_gini": "0.1538461538461538461538461538461538461538",
+      "wallet_hhi": "0.3609467455621301775147928994082840236686",
+      "wallet_top1": "0.4615384615384615384615384615384615384615"
+    }
+  }
+]

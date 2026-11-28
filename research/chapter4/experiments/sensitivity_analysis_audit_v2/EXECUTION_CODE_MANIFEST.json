@@ -1,0 +1,17 @@
+{
+  "digest": "ddf320cf3113affe27a1a1f4f16d94e8be752635eda2b93d3ed2ddb036aa58a6",
+  "files": {
+    "audit_common.py": "9261ee99236f861745e5e985be57f7321666f63f8cbb664e1a46ae2c5150e406",
+    "crossover_audit.py": "6766aef7f5e43dbe9e9beb4692339660d048cf17fcdd8e35e4ee4f8b9d0d79c4",
+    "difference_bands.py": "c32a6211cb45f3bd7675ea2f0f46cf4a8691e11ad1ffafe2ba7b528f90baa188",
+    "information_v2.py": "69e3a66de0667f92019d4d704bd508f41401b9e6572bbf06efd3d8f11a70b4e6",
+    "numerical_audit.py": "4183c7cba0a05ad66fc5141803b8893daa85504c6b75c1eebf3ab6ba9b9bc539",
+    "replay_type_b.py": "e33b14ea548c5675c96a580b39bd2d61011247b22f8ea901b58ccb7453accb33",
+    "seed_audit.py": "04e33e9be003bd380395b9486d87b0829c043f164d1c876b7b7f0b5c32899f52",
+    "tests/test_output_audit.py": "a66e8b87b030684f86760a52cf7b5981bf9b9b3216dc4a4a2f6839d1ace5d562",
+    "tests/test_unit_audit.py": "35b8b93bbedc6a43a1b2d20891a9ac3a3d34a919f2406a8b2fe8713d3e0c8e9a",
+    "ve_audit.py": "26459a654365344f8cd3681fd1db1691e27ac37e54b6dc6672cbe3caabd1f507",
+    "verify_audit.py": "796339f61b1603cb48494ef1f6b1dfe3fe788a60fee121db866481f5704973fd"
+  },
+  "reason": "Code and tests actually gated before Type B and VE supplement execution; text snapshots preserve exact bytes."
+}
