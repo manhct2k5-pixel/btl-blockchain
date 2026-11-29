@@ -1,0 +1,63 @@
+{
+  "schema": "qc2-experiment-v1",
+  "evidence": "SYNTHETIC_NETWORK_USER_SUPPLIED_AGGREGATE_TARGETS_NOT_HISTORICAL_REPLAY",
+  "enabled": true,
+  "delegation_cap": 0.33,
+  "return_policy": "pro_rata",
+  "reaction": [
+    0.4,
+    0.3,
+    0.3
+  ],
+  "qc1_cap": null,
+  "sybil_enabled": true,
+  "sybil_k": 1,
+  "world": {
+    "total_vp": 10000000,
+    "proposal_threshold": 1000000,
+    "delegated_share": 0.574,
+    "receivers": 104,
+    "delegators": 1000,
+    "self_vote_probability": 0.75,
+    "receiver_vote_probability": 0.9,
+    "yes_probability": 0.6,
+    "proposals_per_seed": 6
+  },
+  "experiment": {
+    "seeds": 30,
+    "first_seed": 4302027,
+    "caps": [
+      1.0,
+      0.5,
+      0.33,
+      0.25,
+      0.2
+    ],
+    "return_policies": [
+      "pro_rata"
+    ],
+    "reactions": {
+      "default": [
+        0.4,
+        0.3,
+        0.3
+      ]
+    },
+    "qc1_caps": [
+      null
+    ],
+    "sybil_values": [
+      1,
+      2,
+      5
+    ]
+  },
+  "assumptions": {
+    "aggregate_target_provenance": "User supplied:57.4% delegated VP,104 receivers,top5=57%,top1=18.2%;not independently calibrated",
+    "stress_delegated_share": 0.901,
+    "edges": "Synthetic one original receiver per donor; synthetic timestamps; no historical donor amounts inferred",
+    "behaviour": "Declared independent Bernoulli participation/preferences; no universal probability exists in old utility core",
+    "qc1": "New extension:cap each wallet Yes contribution to proposal threshold; majority remains uncapped",
+    "sybil": "Largest receiver splits delegated and own VP equally across k controlled wallets; no new VP or independent choices"
+  }
+}
