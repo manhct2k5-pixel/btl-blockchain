@@ -1,0 +1,178 @@
+BÁO CÁO BÀI TẬP LỚN BLOCKCHAIN
+Mô hình hóa rủi ro biểu quyết tại Decentraland DAO
+Tái dựng kết quả lịch sử và đối chứng các cơ chế biểu quyết
+Giảng viên  __________________________________
+Nhóm và lớp  _________________________________
+Thành viên 1  _________________________________
+Thành viên 2  _________________________________
+Thành viên 3  _________________________________
+Tháng 11 năm 2026
+
+1 Giới thiệu bài toán
+Bối cảnh và câu hỏi nghiên cứu
+Decentraland DAO sử dụng quyền biểu quyết (Voting Power, VP) để quyết định các đề xuất quản trị. Mỗi đề xuất có một thời điểm chốt quyền và một bộ quy tắc thông qua. Khi quyền tập trung vào một số ví, thay đổi cách tính trọng số có thể làm kết quả khác đi. Dự án đặt ba câu hỏi: có thể tái dựng kết quả lịch sử đến mức nào, yếu tố nào làm kết quả nhạy với một can thiệp giả định, và sự khác biệt giữa các cơ chế còn giữ nguyên khi đổi điều kiện thí nghiệm hay không. Tài liệu Decentraland mô tả tài sản đủ điều kiện và cách chốt quyền theo đề xuất [1].
+Dữ liệu và phạm vi phân tích
+Tập
+Quy mô
+Vai trò
+Toàn bộ dữ liệu kiểm phiếu
+2.852 đề xuất và 177.729 phiếu
+Đối chiếu tổng phiếu và điểm theo lựa chọn với Snapshot.
+Tập B lịch sử
+1.667 đề xuất
+Đủ điều kiện đối chiếu nhãn Governance theo quy tắc ứng viên.
+Tập B binding
+1.023 đề xuất, 63.662 phiếu và 6.004 ví
+Mẫu chính của ứng dụng, được chọn theo loại đề xuất trước khi xét kết quả khớp.
+Đối chứng cùng chính sách
+943 trong 1.023 đề xuất
+So sánh cách tính trọng số khi giữ cố định phiếu và điều kiện thông qua.
+Thế giới tổng hợp
+1.000 MAIN và 200 Vote-Escrow
+Đánh giá có điều kiện với các phân phối đầu vào và quy tắc hành vi đã khai báo.
+Bảng 1. Quy mô dữ liệu và mẫu phân tích. Nguồn [5] và [7].
+Cách đọc bằng chứng
+Phiếu được quan sát ở cấp ví và chỉ gồm những bản ghi còn lưu. Một chủ thể có thể kiểm soát nhiều ví. Dữ liệu thiếu tập đầy đủ các ví có quyền tham gia, lịch thay phiếu, động cơ và ngân sách thực tế. Trong mô hình tổng hợp, các yếu tố này được khai báo riêng và kết quả chỉ áp dụng trong miền giả định tương ứng.
+Quy trình nghiên cứu đi từ xử lý phiếu và kiểm tổng điểm, đến phát lại quy tắc ứng viên, rồi thực hiện phép đối chứng và mô phỏng. Phần đầu giữ dữ liệu quan sát. Phần sau thay một số điều kiện có kiểm soát để đo độ nhạy và ghi rõ các trường hợp thiếu dữ liệu.
+
+2 Phương pháp mô hình hóa
+2.1 Tác tử và trạng thái ban đầu
+Mô hình dựa trên tác tử (ABM) được mô tả theo cấu trúc ODD [2]. Một đề xuất giữ ID, thời điểm chốt quyền, cửa sổ bỏ phiếu, danh sách lựa chọn và quy tắc ứng viên. Một trạng thái ví–đề xuất giữ VP, lựa chọn hiện tại và thông tin được phép biết. Chủ thể nguồn lực giữ sổ ngân sách riêng, dùng chung cho các ví cùng chủ theo ánh xạ được khai báo trong thế giới tổng hợp.
+Chế độ phát lại lấy phiếu quan sát làm chuỗi sự kiện để kiểm tính nhất quán. Chế độ tổng hợp sinh trạng thái ban đầu từ cấu hình và seed, giữ riêng thông tin lịch sử của bộ đánh giá. Sự kiện cùng giây được xử lý theo lô và khi thay phiếu, hệ thống bỏ đóng góp cũ trước khi thêm đóng góp mới. Dữ liệu thiếu được giữ ở trạng thái chưa biết.
+2.2 Quyết định và kiểm phiếu
+Tại thời điểm t, tác tử loại các hành động vi phạm quyền, thời hạn hoặc giới hạn nguồn lực. Trong số phương án khả thi, tác tử so lợi ích kỳ vọng với phương án cơ sở a₀ là chờ hoặc giữ phiếu. Các thành phần giá trị, chuyển giao, chi phí và tổn thất được biểu diễn theo cùng đơn vị lợi ích của tác tử [6].
+ΔU(a) = E[U(a) | I(t)] − E[U(a₀) | I(t)]
+Tác tử thực hiện phương án tốt nhất nếu ΔU vượt ngưỡng ε. Sổ ngân sách kiểm tra khả năng thanh toán theo thứ tự sự kiện. Tiền bị khóa và tiền thực chi được ghi riêng. VP là quyền tại đề xuất, TEST_COIN là tiền trong mô phỏng, còn MANA là nguồn lực riêng của bài toán Vote-Escrow.
+Điểm cho lựa chọn k là tổng trọng số của các phiếu cuối hợp lệ chọn k. Baseline cộng trực tiếp từ từng phiếu bằng số thập phân, sau đó mới đối chiếu kết quả công bố. Total VP đã gồm các thành phần đủ điều kiện, kể cả phần ủy quyền được ghi nhận. Quy tắc thông qua áp dụng ở bước sau tổng điểm.
+2.3 Tham số và tiêu chí so sánh
+Tham số
+Giá trị hoặc cách xác định
+Seed và quy mô
+4302027 cho 1.000 world MAIN. Nhóm VE có 200 world riêng.
+Capping
+100.000 VP/ví ở cấu hình chuẩn. Lưới gồm 25.000, 50.000, 100.000 và 200.000 VP/ví.
+Vote-Escrow
+Thời hạn khóa từ 86.400 đến 31.536.000 giây. Hệ số 1 điểm VE/MANA tại thời hạn tối đa.
+Thành công mô phỏng
+Nhánh cơ sở bị từ chối và nhánh có hành động được chấp nhận. Báo K/E và K/A riêng.
+Bảng 2. K là số ca thành công, E là số cơ hội đủ điều kiện và A là số ca đã thực hiện. Nguồn [7].
+
+2 Tiếp theo Cơ chế và Blockchain
+2.4 Các cơ chế biểu quyết
+Cơ chế
+Trọng số và cách so sánh
+Token-Weighted (TW)
+w = VP. Cộng trực tiếp quyền tại đề xuất cho từng lựa chọn.
+Quadratic Voting (QV)
+w = √(VP/u), với u = 1 VP. Biến thể dùng tín dụng theo ví cho một lựa chọn [3].
+Capping (CAP)
+w = min(VP, C), trong đó C là trần mỗi ví. Phần vượt trần không được phân bổ lại.
+Vote-Escrow (VE)
+w = κ × L × max(T − tₛ, 0) / Tₘₐₓ. L là MANA khóa, T là lúc hết hạn và tₛ là thời điểm chốt [4].
+Bảng 3. TW và CAP dùng VP, QV dùng điểm căn bậc hai và VE dùng điểm theo MANA khóa.
+Đối chứng cơ học trên 943 đề xuất giữ nguyên phiếu và áp dụng cùng tiêu chí Yes có điểm lớn hơn No. Hòa hoặc không có điểm bị từ chối. Trong MAIN, TW, QV và CAP chạy trên cùng một world và cùng trạng thái ban đầu để có thể so sánh theo cặp. VE sử dụng nguồn và lịch khóa riêng vì hồ sơ lịch sử thiếu dữ liệu khóa đủ để tái dựng.
+2.5 Vai trò của Blockchain và lựa chọn triển khai
+Blockchain cung cấp bối cảnh tài sản và điểm chốt quyền cho đề xuất. Snapshot gắn kết quy trình biểu quyết với quyền tính theo tài sản tại thời điểm liên quan. Tài liệu sử dụng của Decentraland mô tả việc ký phiếu qua ví và dẫn tới bản ghi đề xuất trên Snapshot [1]. Trong nghiên cứu, các bản ghi đã lưu được dùng làm nguồn đối chiếu. Bộ kiểm tính tally từ dữ liệu phiếu và phân biệt nó với trạng thái quản trị, chẳng hạn đề xuất đã được thực thi hay chưa.
+Hệ thống nghiên cứu chạy bằng Python và Streamlit ở môi trường cục bộ. Hợp đồng thông minh phù hợp khi cần buộc một quyết định hoặc chuyển tài sản có hiệu lực theo trạng thái trên chuỗi. Bài toán này tạo lại lịch sử và so sánh các kịch bản giả định, nên mục đích kiểm chứng đạt được bằng đầu vào có nguồn, cấu hình có seed và đầu ra có mã băm. Triển khai toàn bộ mô phỏng lên chuỗi sẽ phải đưa dữ liệu ngoài chuỗi và giả định vào một cơ chế nhập liệu, phát sinh thêm giao dịch và chi phí ở mỗi lượt.
+Do đó dự án chọn xử lý dữ liệu và mô phỏng ngoài chuỗi. Giao diện chạy độc lập với ví, dùng bộ dữ liệu đã lưu và không gửi giao dịch. Log và mã băm hỗ trợ đối chiếu phiên bản mã cùng cấu hình, trong khi việc xác nhận lịch sử triển khai và toàn bộ trạng thái hợp đồng cần thêm nguồn bằng chứng.
+
+3 Kết quả và thảo luận
+3.1 Đối chiếu dữ liệu lịch sử
+Tổng phiếu và điểm từng lựa chọn khớp dữ liệu Snapshot trên 2.852/2.852 đề xuất trong phép kiểm tổng điểm theo dung sai công bố. Khi xét nhãn Governance, quy tắc ứng viên khớp 1.276/1.667 đề xuất trên toàn B (76,54%) và 1.016/1.023 trên B binding (99,32%). Hai tỷ lệ đo ở hai tập khác nhau. Trong B binding, bảy sai khác được giữ cùng 49 cờ thiếu định nghĩa lựa chọn mặc định và 10 cờ ngân sách. Các nhóm cờ có thể giao nhau.
+Cơ chế
+Chấp nhận
+Từ chối
+Đổi kết quả so với TW
+TW
+520
+423
+0
+QV theo ví
+535
+408
+37
+CAP 100.000 VP/ví
+534
+409
+40
+Bảng 4. Đối chứng trên 943 đề xuất với cùng chính sách đa số giả định. Nguồn [7].
+Vì phiếu và quy tắc được giữ cố định ở Bảng 4, các chênh lệch phản ánh riêng cách đổi trọng số. Có 80 đề xuất B binding nằm ngoài tập đủ điều kiện của đối chứng này. Việc chọn tập C theo điều kiện đã khớp trước khiến tỷ lệ của tập C không thích hợp để đánh giá toàn bộ Baseline.
+3.2 Thí nghiệm tổng hợp
+Nhóm
+K/E
+K/A
+Wilson 95% cho K/E
+MAIN / TW
+17/709
+17/388
+1,50% đến 3,81%
+MAIN / QV
+35/709
+35/388
+3,57% đến 6,79%
+MAIN / CAP
+36/709
+36/388
+3,69% đến 6,95%
+VE, nhóm riêng
+6/128
+6/61
+2,17% đến 9,85%
+Bảng 5. Tần suất thành công trong các kịch bản giả định. Nguồn [7].
+Trong MAIN, 709 world đủ điều kiện, 388 thực hiện hành động và 321 từ chối theo tiêu chí lợi ích. 291 world còn lại không khả thi trong đặc tả. Tỷ lệ K/E của TW, QV và CAP lần lượt là 2,40%, 4,94% và 5,08%. Nhóm VE chỉ dùng để khảo sát sự phụ thuộc vào tài sản khóa và thời điểm chốt. Các tỷ lệ mô tả phân phối tổng hợp đã khai báo.
+
+3 Tiếp theo Độ nhạy và kiểm chứng
+3.3 Độ nhạy của kết luận
+Trong ba họ kịch bản ngoài SPLIT, số ca thành công của TW, QV và CAP lần lượt là 17, 16 và 17 trên cùng 452 cơ hội. Trong 257 cơ hội SPLIT, số ca tương ứng là 0, 19 và 19. Vì vậy thứ tự gộp phụ thuộc vào thành phần kịch bản. So sánh theo cặp cho chênh lệch QV trừ TW là 2,54 điểm phần trăm với khoảng bootstrap 95% từ 1,27 đến 3,95. Khoảng của CAP trừ QV chứa 0.
+Điểm giao Type A giữa QV và TW ở cấu hình đã chọn là khoảng 2,91% tỷ trọng cơ hội SPLIT. Chỉ 75,65% lượt bootstrap giữ nghiệm trong miền tỷ trọng hợp lệ. Type B chạy lại khi thay tham số trên world đã có. Kiểm toán tái lập 56/56 ô từ 27.034 dòng world–cấu hình. Những dòng lặp theo world phục vụ đối chứng ghép cặp.
+3.4 Kiểm chứng và đóng góp vượt yêu cầu
+Hạng mục
+Bằng chứng
+Kiểm đối chiếu độc lập
+Bản chuyển quy tắc Python khớp oracle TypeScript trên 1.667/1.667 đề xuất B và 380/380 ca biên tổng hợp của 20 phiên bản đã lưu [5].
+Tái lập thí nghiệm
+Cấu hình JSON, seed, bảng CSV, mã băm cấu hình và dấu vân tay phiên bản cho phép kiểm lại từng lần chạy.
+Kiểm toán độ nhạy
+Giữ kết quả ngoài miền, mẫu số bằng 0 và điều kiện về thông tin. Báo riêng miền chưa hoàn chỉnh.
+Giao diện tương tác
+Explorer lịch sử, đối chứng nhiều cơ chế, lưới tham số, xuất và nạp lại cấu hình mô phỏng.
+Bảng 6. Các kết quả bổ sung ngoài báo cáo và một lần demo.
+3.5 Giới hạn suy luận
+Phiên bản quy tắc lưu gần thời điểm đề xuất là ứng viên và còn thiếu bằng chứng deployment. Tally khớp chưa xác nhận mọi dữ liệu scoring hay việc thực thi. Giảm Gini ở cấp ví mô tả phân bố trọng số trong mẫu, trong khi cấu trúc kiểm soát và liên minh ngoài thực tế chưa quan sát được. Ngân sách, niềm tin và quyền thông tin trong MAIN là giả định. Vì vậy báo cáo giữ kết luận ở phạm vi lịch sử đã đối chiếu và các tình huống được mô hình hóa.
+
+4 Kết luận và phần nhóm xác nhận
+4.1 Kết luận
+Dự án xây dựng quy trình tái dựng tally lịch sử, mô hình hành vi tác tử và ứng dụng trình diễn bốn cơ chế biểu quyết. Kết quả lịch sử cho thấy cần tách phép kiểm tổng điểm khỏi việc đối chiếu nhãn Governance. Trong mô phỏng, thứ tự giữa TW, QV và Capping thay đổi theo thành phần kịch bản và điều kiện về nguồn lực, thời gian, thông tin. Khi đánh giá một thay đổi cơ chế, cần giữ cùng trạng thái đầu, công bố điều kiện giả định và báo đủ mẫu số.
+4.2 Các điểm cần rà soát khi dùng AI
+AI hỗ trợ soạn báo cáo, đối chiếu các bảng và chuẩn bị bộ nộp. Hồ sơ kỹ thuật ghi nhận các điểm dưới đây đã được sửa hoặc làm rõ. Cột cuối dành cho nhóm xác nhận phần do AI tạo và phần thành viên trực tiếp thực hiện, dựa trên lịch sử sửa đổi hoặc phần việc nhớ được.
+Vấn đề có hồ sơ
+Cách sửa và kết quả kiểm lại
+Xác nhận của nhóm
+JSON sai cấu trúc từng làm ứng dụng báo lỗi runtime.
+Kiểm tra kiểu danh sách và từng phần tử trước khi đọc trường. UI có kiểm thử nhập lại JSON hợp lệ sau lỗi [8].
+AI và người thực hiện: __________
+Danh sách cơ chế rỗng từng tự chuyển thành cấu hình mặc định.
+Tách trường hợp None khỏi danh sách rỗng. Trả lỗi xác thực khi danh sách rỗng hoặc sai kiểu [8].
+AI và người thực hiện: __________
+Văn bản độ nhạy cũ ghi 745 cơ hội ở mức ngân sách 2×.
+Đếm lại từ dữ liệu thực nghiệm và lần tái chạy. Kết quả 733 đủ điều kiện và 401 thực hiện [7].
+AI và người thực hiện: __________
+Bảng 7. Hồ sơ xác nhận đóng góp cá nhân cho mục 7 trong yêu cầu của giảng viên.
+4.3 Kiểm tra lại trước khi trình diễn
+Mở ứng dụng bằng Python 3.12, vào Dữ liệu DAO và chỉ ra phạm vi 1.023 đề xuất. Chạy ví dụ tổng hợp đã lưu, mở kết quả đối chứng và nêu rõ sự khác nhau giữa nhánh cơ sở và nhánh có hành động. Xuất cấu hình JSON để chứng minh một tình huống có thể nạp lại. Trình tự và đường dẫn mẫu nằm trong phụ lục.
+
+Phụ lục Demo và tài liệu tham khảo
+Trình tự demo
+1. Chạy ứng dụng theo README ở gốc gói mã nguồn rồi mở http://127.0.0.1:8501. Tại Dữ liệu DAO, xem số đề xuất và phân biệt nguồn lịch sử với mô phỏng.
+2. Chọn Tái lập & xuất rồi nạp scenario.json trong demos/demo2_qv_split. Chạy đối chứng ba cơ chế. Đây là cấu hình tổng hợp có seed 4302027, world 9, với giả định thông tin đã được khai báo.
+3. Mở Độ nhạy, chọn Type B và số ví 1, 4. Trong ca minh họa, QV thay đổi trạng thái policy success từ sai sang đúng, còn TW giữ tổng điểm từ cùng nguồn quyền chia qua các ví.
+4. Nếu cần trình bày thêm, nạp demos/demo4_ve/scenario.json để xem tác dụng thời hạn khóa. Kết thúc bằng cách xuất JSON và giải thích mã băm cấu hình dùng để kiểm lại lần chạy.
+Tài liệu tham khảo
+[1] Decentraland. DAO User Guide và Participation Requirements. https://docs.decentraland.org/dao/dao-userguide
+[2] Grimm, V. và cộng sự (2020). The ODD Protocol for Describing Agent-Based and Other Simulation Models. JASSS 23(2), 7. https://www.jasss.org/23/2/7.html
+[3] Lalley, S. P. và Weyl, E. G. (2018). Quadratic Voting: How Mechanism Design Can Radicalize Democracy. AEA Papers and Proceedings 108, 33–37. DOI 10.1257/pandp.20181002.
+[4] Curve. Vote-Escrowed CRV. https://curve.readthedocs.io/dao-vecrv.html. Đặc tả được dùng để tham chiếu nguyên lý suy giảm theo thời hạn khóa.
+[5] Hồ sơ dự án. BASELINE_RESULTS.md, RULE_CATALOG.json và SOURCE_PARITY.json trong thư mục baseline.
+[6] Hồ sơ dự án. CH3_MASTER_DRAFT.md, CH3_EQUATIONS_AND_VARIABLES.md và CH3_LIMITATIONS.md trong hồ sơ chương 3.
+[7] Hồ sơ dự án. CH4_INTEGRATED_DRAFT.md, CH4_NUMERICAL_REFERENCE.md và MC_NUMERICAL_RECONCILIATION.csv trong hồ sơ chương 4.
+[8] Hồ sơ dự án. MAINTENANCE.md và bộ kiểm thử xác thực đầu vào.

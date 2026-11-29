@@ -1,0 +1,11 @@
+{
+  "qc1_research/core.py": "5ce920cfc9aa67eb0732eb2eb85232737e6587cfcfbe25cf97997660d46bc8de",
+  "qc1_research/deliver.py": "99292ecc4ba440f1cf698e2dfd4d658dd36c777447b792e128c9021a1334fbb0",
+  "qc1_research/parallel_tail.py": "c629d1df0ad9a5ce1169578e1f210bff144130bff2b8d0b260248bdd18100557",
+  "qc1_research/pipeline.py": "db9b8d038272f53852ecc9d87f6b5e24cd9742a9e193da0d962373781870b20c",
+  "qc1_research/qa.py": "d19789b9656b2ac002b0503f80ba43a44b3553c708a09a353956e09c65eb375e",
+  "qc1_research/reproduce.py": "d11965845e472692829241ef679e710bcb7cf6358e0aa51054dbd5f605ba2715",
+  "qc1_research/ui.py": "be0277c07ef35d023bcd28607296d6e110f92d747199ac59d69c29f7d3bcb09c",
+  "qc1_research/verify.py": "32cc1526c000b757154923ed54fafe9894abf8887a0e3097614bf070786e6f98",
+  "qc1_research/__init__.py": "e6d9aeb04368ebc8ff679bd96f5dc1a966b9f82a265bbea5151aafe5e51a843f"
+}

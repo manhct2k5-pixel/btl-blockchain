@@ -1,0 +1,664 @@
+# NHIỆM VỤ: PHÁT TRIỂN VÀ CHẠY THỰC NGHIỆM NGHIÊN CỨU DECENTRALAND DAO
+
+## 1. Vai trò và nhiệm vụ
+
+Bạn là chuyên gia lập trình nghiên cứu khoa học, Blockchain, DAO Governance, Agent-Based Modeling (ABM), kinh tế học cơ chế và thống kê thực nghiệm.
+
+Hãy trực tiếp đọc, kiểm toán, cải tiến mã nguồn, thu thập dữ liệu, chạy mô hình và xuất kết quả nghiên cứu hoàn chỉnh.
+
+Repository hiện tại:
+https://github.com/manhct2k5-pixel/btl-blockchain
+
+Báo cáo nghiên cứu hiện tại: BTL Blockchain(1).docx.
+
+**Tên đề tài mới:**
+
+Kiểm định sự tồn tại của ngưỡng giới hạn quyền biểu quyết tối ưu nhằm hạn chế tập trung quyền lực tại Decentraland DAO bằng mô hình đa tác tử (ABM).
+
+Đây là nghiên cứu kiểm định giả thuyết khoa học, không đơn thuần là phát triển một ứng dụng mô phỏng.
+
+Hãy thực sự thực hiện toàn bộ quá trình bằng mã nguồn và dữ liệu. Không chỉ đưa ra kế hoạch, đề xuất giải pháp hoặc viết code mà không chạy.
+
+## 2. Mục tiêu nghiên cứu
+
+Kiểm định sự tồn tại của một mức hoặc khoảng giới hạn đóng góp quyền biểu quyết giúp đồng thời:
+
+- Giảm khả năng chi phối kết quả biểu quyết của whale.
+- Không làm suy giảm nghiêm trọng khả năng vận hành DAO.
+- Không dễ bị vô hiệu hóa bởi hành vi chia ví (Sybil).
+
+Không mặc định rằng mức giới hạn tối ưu chắc chắn tồn tại. Kết quả phủ định giả thuyết cũng phải được ghi nhận và phân tích đầy đủ.
+
+## 3. Kiểm toán dự án hiện tại
+
+Đọc toàn bộ repository, báo cáo Word, dữ liệu, mã nguồn, kết quả thực nghiệm và bộ kiểm thử hiện có.
+
+Đặc biệt tập trung vào:
+
+- Chương 2: Dữ liệu và mức độ tập trung quyền biểu quyết.
+- Chương 3: Mô hình kinh tế vi mô và hành vi tác tử.
+- Chương 4: Mô hình ABM và thực nghiệm Monte Carlo.
+- Chương 5: Đề xuất quy chuẩn QC1.
+- Các cơ chế Token-Weighted, Capping, Quadratic Voting.
+- Ứng dụng Decentraland DAO Risk Simulator.
+
+Kiểm tra sự nhất quán giữa công thức, mã nguồn, dữ liệu và kết quả nghiên cứu cũ.
+
+Xác định các thành phần có thể kế thừa, các lỗi cần sửa, các hạn chế cần khắc phục và những nội dung không còn phù hợp với hướng nghiên cứu mới.
+
+Tạo nhánh nghiên cứu riêng. Không xóa dữ liệu gốc, mã nguồn cũ hoặc kết quả nghiên cứu trước đây. Không tự ý push hoặc ghi đè nhánh chính trên GitHub.
+
+## 4. Thu thập dữ liệu thực tế từ năm 2020 đến năm 2026
+
+Mở rộng phạm vi thu thập dữ liệu từ ngày 01/01/2020 đến thời điểm thu thập thực tế trong năm 2026, không vượt quá thời điểm chạy nghiên cứu.
+
+Ưu tiên các nguồn chính thức và có thể truy xuất:
+
+- Snapshot GraphQL API.
+- Decentraland Governance API.
+- Decentraland DAO Transparency.
+- Tài liệu quản trị chính thức của Decentraland.
+- Mã nguồn quản trị Decentraland.
+- Dữ liệu blockchain và dữ liệu lịch sử VP nếu cần thiết.
+
+Thu thập tối đa dữ liệu có thể xác minh, bao gồm:
+
+- Proposal ID.
+- Loại đề xuất.
+- Thời điểm tạo, mở và đóng biểu quyết.
+- Thời điểm snapshot xác định VP.
+- Địa chỉ ví tham gia.
+- Lựa chọn biểu quyết.
+- VP của từng ví.
+- Các thành phần VP.
+- VP được ủy quyền.
+- Ngưỡng thông qua.
+- Quy tắc biểu quyết áp dụng tại thời điểm đó.
+- Kết quả biểu quyết chính thức.
+- Trạng thái thực thi nếu có dữ liệu đáng tin cậy.
+
+Yêu cầu bắt buộc:
+
+- Kiểm tra phân trang API và giới hạn truy vấn.
+- Xử lý lỗi kết nối, timeout, retry và lưu cache.
+- Loại bỏ bản ghi trùng lặp.
+- Lưu dữ liệu thô trước khi xử lý.
+- Lưu nguồn dữ liệu, thời điểm thu thập và phương thức truy xuất.
+- Kiểm tra tính toàn vẹn dữ liệu bằng checksum.
+- Phân biệt dữ liệu quan sát thực tế với dữ liệu tổng hợp.
+- Không tự tạo dữ liệu giả để lấp khoảng trống.
+
+Đặc biệt, phải xác minh sự thay đổi trong quy tắc quản trị Decentraland qua từng giai đoạn từ 2020 đến 2026.
+
+Không áp dụng máy móc quy tắc biểu quyết của giai đoạn 2021–2023 cho các đề xuất năm 2024–2026.
+
+Nếu năm 2020 chưa có dữ liệu phù hợp hoặc một số giai đoạn không thể truy xuất, phải ghi nhận rõ nguyên nhân. Không được giả lập dữ liệu rồi trình bày như dữ liệu lịch sử.
+
+Nếu một đề xuất không xác minh được quy tắc hoặc ngưỡng thông qua, vẫn lưu trong dữ liệu thô nhưng không đưa vào các kiểm định yêu cầu quy tắc đã được xác minh.
+
+Xuất bảng thống kê dữ liệu theo từng năm:
+
+| Năm | Số đề xuất thu thập | Số phiếu | Số ví | Số đề xuất hợp lệ | Số đề xuất bị loại | Nguyên nhân loại |
+|---|---|---|---|---|---|---|
+
+Cung cấp sơ đồ hoặc bảng phễu dữ liệu từ dữ liệu ban đầu đến mẫu nghiên cứu chính thức.
+
+## 5. Phân tích lại dữ liệu thực nghiệm
+
+Tính toán lại toàn bộ các chỉ tiêu cần thiết trên bộ dữ liệu mở rộng:
+
+- Gini.
+- HHI.
+- Hệ số Nakamoto.
+- Top 1 VP Share.
+- Top 5 VP Share.
+- Top 10 VP Share.
+- Số ví tham gia biểu quyết.
+- Tổng VP tham gia.
+- Tỷ trọng VP ủy quyền.
+- Tỷ lệ thông qua đề xuất.
+- Tỷ lệ đề xuất có một ví chiếm đa số VP.
+- Tỷ lệ đề xuất phụ thuộc vào whale để đạt ngưỡng thông qua.
+- Tỷ lệ đề xuất mà việc rút hoặc đổi phiếu của whale làm thay đổi kết quả.
+
+Phân tích theo năm, theo loại đề xuất và theo mức độ tập trung VP.
+
+Tái dựng kết quả biểu quyết lịch sử bằng quy tắc tương ứng từng thời kỳ.
+
+Đo tỷ lệ khớp giữa kết quả tái dựng và kết quả chính thức. Phân tích nguyên nhân các trường hợp không khớp.
+
+Không đánh đồng quyền lực tập trung với bằng chứng thao túng thực tế.
+
+## 6. Phát triển cơ chế QC1
+
+Giữ lại đề xuất QC1 trong báo cáo hiện tại và tổng quát hóa thành tham số α.
+
+Cơ chế gốc M0 đối với các đề xuất áp dụng quy tắc:
+
+VP(Yes) > VP(No)
+
+và
+
+VP(Yes) ≥ T.
+
+Cơ chế cải tiến:
+
+VP(Yes) > VP(No)
+
+và
+
+Σ min(VP_i, α × T) ≥ T, với i thuộc tập ví bỏ phiếu Yes.
+
+Trong đó:
+
+- VP_i là quyền biểu quyết của ví i.
+- T là ngưỡng thông qua của đề xuất.
+- α là tỷ lệ đóng góp tối đa của mỗi ví vào ngưỡng thông qua.
+
+Kiểm tra các mức:
+
+| α | Số ví tối thiểu cần thiết về mặt lý thuyết |
+|---|---:|
+| 100% | 1 |
+| 50% | 2 |
+| 1/3 | 3 |
+| 25% | 4 |
+| 20% | 5 |
+| 10% | 10 |
+
+QC1 chỉ giới hạn VP được tính vào điều kiện ngưỡng, không giới hạn VP được sử dụng để xác định đa số.
+
+Không nhầm lẫn QC1 với Capping toàn bộ trọng số phiếu.
+
+Xử lý chính xác trường hợp α = 1/3, ngưỡng bằng 0, hòa phiếu và sai số số học.
+
+Các đề xuất có quy tắc khác phải được xử lý riêng hoặc loại khỏi phạm vi áp dụng QC1 với lý do rõ ràng.
+
+## 7. Giả thuyết nghiên cứu
+
+H1: Tồn tại mức α giúp giảm ít nhất 20% tỷ lệ đề xuất bị whale chi phối so với cơ chế gốc.
+
+H2: Tại mức α đó, tỷ lệ thông qua các đề xuất bình thường giảm không quá 5 điểm phần trăm so với cơ chế gốc.
+
+H3: Tại mức α đó, trong điều kiện whale có thể chia ví, tỷ lệ thao túng thành công không tăng quá 5 điểm phần trăm so với cơ chế gốc trong cùng điều kiện.
+
+Một mức α được xem là phù hợp khi đồng thời đáp ứng H1, H2 và H3.
+
+Trước khi thực nghiệm chính thức:
+
+- Định nghĩa chính xác thế nào là whale chi phối.
+- Định nghĩa thế nào là đề xuất bình thường.
+- Định nghĩa thế nào là thao túng thành công.
+- Xác định tử số và mẫu số của từng tỷ lệ.
+- Xây dựng giả thuyết không và giả thuyết đối.
+- Cố định tiêu chí đánh giá và phương pháp kiểm định.
+- Giải thích cơ sở lựa chọn mức 20% và 5 điểm phần trăm.
+
+Đây là các tiêu chí nghiên cứu đề xuất, không phải tiêu chuẩn chính thức của Decentraland.
+
+Kiểm tra xem H3 có thể tự động được thỏa mãn do cấu trúc toán học của QC1 hay không. Nếu có, phải báo cáo hạn chế này.
+
+Bổ sung chỉ tiêu đo mức hiệu quả phòng vệ bị mất khi whale chuyển từ một ví sang nhiều ví. Một cơ chế không được coi là chống Sybil hiệu quả chỉ vì tỷ lệ thao túng không vượt cơ chế gốc.
+
+Không thay đổi giả thuyết sau khi biết kết quả chính thức.
+
+## 8. Kiểm thử tính đúng đắn của mô hình
+
+Xây dựng hoặc mở rộng bộ kiểm thử tự động.
+
+Các kiểm thử bắt buộc:
+
+- Tính đúng VP, HHI, Gini và Nakamoto.
+- Tính đúng kết quả biểu quyết M0 và QC1.
+- α = 100% tương đương M0 trong phạm vi áp dụng.
+- Giảm α không làm tăng VP tính vào ngưỡng.
+- Khi giữ nguyên phiếu, giảm α không thể làm đề xuất đang thất bại trở thành thông qua.
+- Tổng VP không thay đổi khi chia ví.
+- Tổng ngân sách chủ sở hữu không tăng khi chia ví.
+- Không tính trùng VP ủy quyền.
+- Không tính trùng VP khi thay đổi phiếu.
+- Chia ví không làm thay đổi kết quả cơ chế tuyến tính nếu các yếu tố khác giữ nguyên.
+- Không sử dụng thông tin tương lai để ra quyết định.
+- Cùng cấu hình và seed phải tái tạo được kết quả.
+- Không tạo thêm nguồn lực ngoài quy tắc mô hình.
+
+Chạy toàn bộ bộ test và lưu kết quả.
+
+Không sử dụng kết quả của mô hình còn lỗi logic để kiểm định giả thuyết.
+
+## 9. Hiệu chỉnh và kiểm định mô hình M0
+
+Sử dụng dữ liệu thực tế đã thu thập để xây dựng và đối chiếu các mẫu hình:
+
+MH1: Phân bố VP tham gia biểu quyết.
+
+MH2: Phân bố hệ số Nakamoto.
+
+MH3: Tỷ lệ đề xuất có một ví chiếm đa số VP.
+
+MH4: Phân bố số ví tham gia biểu quyết.
+
+MH5: Tỷ lệ đề xuất thông qua.
+
+MH6: Mức độ phụ thuộc vào whale.
+
+MH7: Sự khác biệt giữa các loại đề xuất và các giai đoạn quản trị.
+
+Chia dữ liệu theo thời gian thành tập hiệu chỉnh và tập kiểm định ngoài mẫu.
+
+Ưu tiên giữ các giai đoạn gần đây có dữ liệu và quy tắc được xác minh làm tập kiểm định ngoài mẫu.
+
+Xác định mốc chia dữ liệu và tiêu chí chấp nhận M0 trước khi thực nghiệm.
+
+Không sử dụng dữ liệu kiểm định để tiếp tục hiệu chỉnh tham số.
+
+Nếu không đủ dữ liệu hoặc M0 không đáp ứng tiêu chí, phải công bố rõ. Khi đó chỉ được diễn giải kết quả là thực nghiệm trong mô hình giả định, không tuyên bố mô hình đã phản ánh chính xác Decentraland thực tế.
+
+## 10. Cải tiến mô hình đa tác tử ABM
+
+Kế thừa mô hình hành vi và kinh tế vi mô hiện tại.
+
+Phân biệt:
+
+- Chủ sở hữu tài sản.
+- Ví biểu quyết.
+- Whale.
+- Tác tử tham gia bình thường.
+- Tác tử có động cơ thao túng.
+
+Không mặc định mọi whale đều là tác tử thao túng.
+
+Mỗi tác tử có trạng thái, nguồn lực, sở thích, xác suất tham gia, ngân sách, hàm lợi ích và thông tin quan sát được.
+
+Cho phép tác tử phản ứng trước sự thay đổi cơ chế biểu quyết theo các quy tắc hành vi được công bố trước.
+
+Các ví cùng một chủ sở hữu phải chia sẻ tổng tài sản và ngân sách.
+
+Hành vi chia ví chỉ diễn ra trong môi trường mô phỏng và phải tuân thủ các giới hạn về thời điểm snapshot, khả năng phân bổ tài sản và VP ủy quyền.
+
+Phân biệt tham số được hiệu chỉnh bằng dữ liệu thực tế với tham số giả định.
+
+Mô tả đầy đủ mô hình theo giao thức ODD: Overview, Design Concepts và Details.
+
+Không gọi việc lặp lại các kịch bản độc lập là tương tác động qua nhiều vòng.
+
+## 11. Thiết kế và chạy thực nghiệm
+
+Thực hiện ba nhóm thực nghiệm.
+
+### E1. Historical Replay
+
+Sử dụng dữ liệu biểu quyết thực tế giai đoạn 2020–2026 đủ điều kiện kiểm định.
+
+Giữ nguyên phiếu bầu và VP, chỉ thay đổi α.
+
+Đánh giá:
+
+- Bao nhiêu đề xuất thay đổi kết quả.
+- Bao nhiêu đề xuất không đạt ngưỡng do QC1.
+- Tác động của QC1 theo từng năm.
+- Tác động theo loại đề xuất.
+- Khả năng hạn chế phụ thuộc vào whale.
+- Sự đánh đổi giữa mức giới hạn và tỷ lệ thông qua.
+
+### E2. ABM Experiment
+
+Cho phép tác tử phản ứng và thay đổi hành vi trước cơ chế biểu quyết.
+
+Thiết kế ma trận chính:
+
+| Biến thực nghiệm | Giá trị |
+|---|---|
+| α | 100%, 50%, 1/3, 25%, 20%, 10% |
+| Mức tập trung VP | Thấp, trung bình, cao |
+| Số ví whale kiểm soát | 1, 2, 4, 8, 16 |
+| Random seed | 50 seed độc lập ban đầu |
+
+Tổng số lượt dự kiến: 4.500 lượt mô phỏng.
+
+Mỗi lượt có thể bao gồm nhiều kỳ biểu quyết.
+
+Các cơ chế sử dụng cùng điều kiện ban đầu và nguồn ngẫu nhiên tương ứng để so sánh ghép cặp.
+
+Chạy pilot trước để đánh giá độ ổn định và xác định số seed cần thiết. Tăng số seed nếu độ chính xác thống kê chưa đạt yêu cầu.
+
+### E3. Sybil Stress Test
+
+Đánh giá khả năng duy trì hiệu quả của QC1 khi số ví thuộc cùng một chủ sở hữu tăng lên trong môi trường giả định.
+
+Đo đồng thời quyền lực cấp ví và quyền lực cấp chủ sở hữu.
+
+Xác định điều kiện mà giới hạn theo ví không còn đem lại hiệu quả phòng vệ đáng kể.
+
+Thực hiện toàn bộ thí nghiệm trong môi trường cục bộ. Không thực hiện giao dịch, bỏ phiếu hoặc tác động lên DAO thực tế.
+
+## 12. Kiểm soát sai lệch cấu trúc
+
+Chủ động tìm kiếm các hiện tượng tạo ra kết quả tốt giả tạo:
+
+- Whale không còn chi phối vì hầu hết đề xuất đều thất bại.
+- HHI giảm vì whale chia ví nhưng quyền lực chủ sở hữu không thay đổi.
+- Tỷ lệ thao túng thấp vì không có cơ hội thao túng khả thi.
+- Nakamoto tăng một cách cơ học do giới hạn VP.
+- Whale vẫn chi phối đa số mặc dù không thể tự đạt ngưỡng.
+- Tác tử sử dụng thông tin tương lai.
+- Tạo thêm VP hoặc ngân sách do lỗi mô hình.
+- Kết quả phụ thuộc quá mạnh vào một cấu hình hoặc random seed.
+
+Mọi trường hợp đình trệ, thất bại hoặc không xác định đều phải được lưu lại.
+
+Không loại bỏ các kết quả bất lợi để làm đẹp nghiên cứu.
+
+## 13. Hệ thống chỉ tiêu đánh giá
+
+Nhóm quyền lực:
+
+- Whale Dominance Rate.
+- Whale Pivotal Rate.
+- Manipulation Success Rate.
+- Whale Majority Control Rate.
+- Whale Threshold Dependency Rate.
+
+Nhóm khả năng vận hành:
+
+- Normal Proposal Pass Rate.
+- Threshold Failure Rate.
+- Majority Failure Rate.
+- Governance Paralysis Rate.
+- Participation Rate.
+
+Nhóm khả năng chống chia ví:
+
+- Sybil Manipulation Success Rate.
+- Sybil-induced Loss of Defense Effectiveness.
+- Wallet-level HHI.
+- Owner-level HHI.
+- Wallet-level Nakamoto.
+- Owner-level Nakamoto.
+
+Nhóm bổ trợ:
+
+- Gini.
+- Top VP Shares.
+- VP đóng góp hiệu dụng vào ngưỡng.
+- Chi phí kinh tế nếu có đủ căn cứ.
+
+Định nghĩa và giải thích công thức của từng chỉ tiêu.
+
+Nếu mẫu số bằng 0 thì ghi nhận không xác định, không tự động gán 0%.
+
+Phân biệt tỷ lệ thao túng trên toàn bộ đề xuất, trên cơ hội khả thi và trên số lần thực hiện hành vi trong mô hình.
+
+## 14. Kiểm định thống kê
+
+Tính toán cho từng cấu hình:
+
+- Trung bình.
+- Trung vị.
+- Độ lệch chuẩn.
+- Khoảng tin cậy 95%.
+- Chênh lệch tuyệt đối.
+- Chênh lệch tương đối.
+- Cỡ hiệu ứng.
+- Kết quả kiểm định giả thuyết.
+
+Sử dụng phương pháp kiểm định ghép cặp phù hợp.
+
+Ưu tiên paired bootstrap và kiểm định không thua kém đối với H2, H3.
+
+Xử lý sự phụ thuộc của nhiều đề xuất trong cùng một lượt mô phỏng.
+
+Kiểm soát sai số do kiểm định nhiều mức α.
+
+Đánh giá từng giả thuyết theo ba trạng thái:
+
+- Có đủ bằng chứng đáp ứng.
+- Có bằng chứng không đáp ứng.
+- Chưa đủ bằng chứng để kết luận.
+
+Không chỉ dựa vào p-value hoặc giá trị trung bình để kết luận.
+
+## 15. Xác định ngưỡng giới hạn phù hợp
+
+Xây dựng miền α đáp ứng đồng thời ba giả thuyết.
+
+Sử dụng Pareto Frontier để phân tích sự đánh đổi giữa:
+
+- Hiệu quả giảm quyền lực whale.
+- Khả năng vận hành DAO.
+- Khả năng duy trì hiệu quả trước chia ví.
+
+Nếu phát hiện vùng khả thi, có thể mở rộng lưới α quanh vùng đó và thực hiện thí nghiệm xác nhận riêng.
+
+Xác định kết luận thuộc trường hợp nào:
+
+1. Tồn tại một mức α phù hợp.
+2. Tồn tại một khoảng α phù hợp.
+3. Mức α phù hợp phụ thuộc vào loại đề xuất.
+4. Mức α phù hợp phụ thuộc vào mức tập trung VP.
+5. Không tồn tại mức α đáp ứng đồng thời các điều kiện đã kiểm tra.
+6. Chưa đủ bằng chứng để kết luận.
+
+Không tuyên bố đã tìm ra ngưỡng tối ưu toàn cục nếu chỉ kiểm tra một số giá trị hữu hạn.
+
+## 16. Phân tích độ nhạy và độ bền của kết quả
+
+Kiểm tra kết luận khi thay đổi:
+
+- Mức độ tập trung VP.
+- Mức tham gia cộng đồng.
+- Tiêu chí phân loại whale.
+- Số ví do một chủ sở hữu kiểm soát.
+- Tham số hành vi tác tử.
+- Tiêu chí giảm quyền lực whale.
+- Biên suy giảm tỷ lệ thông qua.
+- Biên đánh giá khả năng chống chia ví.
+- Loại đề xuất.
+- Giai đoạn quản trị.
+- Số seed và số vòng mô phỏng.
+
+Xác định kết luận nào ổn định và kết luận nào phụ thuộc vào giả định.
+
+## 17. Biểu đồ và bảng kết quả
+
+Xuất các biểu đồ chất lượng cao, có tiêu đề, đơn vị, chú thích và nguồn dữ liệu:
+
+1. Quy mô dữ liệu theo năm 2020–2026.
+2. Xu hướng tập trung VP theo năm.
+3. Phân bố hệ số Nakamoto.
+4. Tỷ trọng VP ủy quyền theo thời gian.
+5. Kết quả kiểm định M0 so với dữ liệu thực tế.
+6. Quan hệ giữa α và quyền lực whale.
+7. Quan hệ giữa α và tỷ lệ thông qua bình thường.
+8. Quan hệ giữa số ví và hiệu quả phòng vệ.
+9. Heatmap α và mức tập trung VP.
+10. Heatmap α và số ví whale kiểm soát.
+11. So sánh HHI cấp ví và cấp chủ sở hữu.
+12. So sánh Nakamoto cấp ví và cấp chủ sở hữu.
+13. Pareto Frontier.
+14. Miền α đáp ứng giả thuyết.
+15. Kết quả phân tích độ nhạy.
+16. Khoảng tin cậy của các kết quả chính.
+
+Xuất PNG độ phân giải 300 DPI và SVG nếu có thể.
+
+Mỗi biểu đồ phải có tệp dữ liệu tương ứng để có thể kiểm tra và vẽ lại.
+
+## 18. Cập nhật ứng dụng DAO Risk Simulator
+
+Sau khi hoàn thành kiểm thử và thực nghiệm khoa học, cập nhật ứng dụng hiện tại để:
+
+- Điều chỉnh α.
+- Điều chỉnh mức tập trung VP.
+- Điều chỉnh số ví whale kiểm soát.
+- So sánh M0 và QC1.
+- Hiển thị kết quả kiểm định giả thuyết.
+- Hiển thị mức đình trệ DAO.
+- Phân biệt quyền lực cấp ví và cấp chủ sở hữu.
+- Hiển thị miền giới hạn khả thi.
+- Xuất cấu hình và kết quả.
+
+Không hardcode kết quả nghiên cứu. Không ưu tiên giao diện hơn tính đúng đắn của mô hình.
+
+## 19. Đóng gói kết quả để chuyển cho AI viết báo cáo Word
+
+Đây là yêu cầu đặc biệt quan trọng.
+
+Tôi sẽ sử dụng ChatGPT để kiểm tra kết quả và viết lại báo cáo Word. Vì vậy, bạn không cần viết lại file Word hoàn chỉnh.
+
+Hãy tạo thư mục RESEARCH_HANDOVER với cấu trúc sau:
+
+    RESEARCH_HANDOVER/
+    ├── 00_README.md
+    ├── 01_EXECUTIVE_SUMMARY.md
+    ├── 02_CODE_AUDIT.md
+    ├── 03_DATA_COLLECTION_REPORT.md
+    ├── 04_DATA_DICTIONARY.md
+    ├── 05_THEORETICAL_FRAMEWORK.md
+    ├── 06_ABM_ODD_MODEL.md
+    ├── 07_EXPERIMENT_DESIGN.md
+    ├── 08_MODEL_VALIDATION.md
+    ├── 09_HYPOTHESIS_TESTING.md
+    ├── 10_EXPERIMENT_RESULTS.md
+    ├── 11_SENSITIVITY_ANALYSIS.md
+    ├── 12_OPTIMAL_THRESHOLD_ANALYSIS.md
+    ├── 13_DISCUSSION_AND_LIMITATIONS.md
+    ├── 14_REPORT_REVISION_GUIDE.md
+    ├── 15_REPRODUCIBILITY_GUIDE.md
+    ├── 16_REFERENCES.md
+    ├── 17_CHANGELOG.md
+    ├── CHATGPT_HANDOVER.md
+    ├── research_results.xlsx
+    ├── data/
+    ├── tables/
+    ├── figures/
+    ├── configs/
+    ├── logs/
+    └── tests/
+
+### Nội dung bắt buộc của CHATGPT_HANDOVER.md
+
+Đây là tài liệu bàn giao chính để ChatGPT hiểu toàn bộ nghiên cứu mà không phải chạy lại mọi thí nghiệm.
+
+Trình bày đầy đủ:
+
+1. Tên đề tài và mục tiêu nghiên cứu mới.
+2. Những thay đổi so với nghiên cứu cũ.
+3. Các nguồn dữ liệu đã sử dụng.
+4. Phạm vi dữ liệu thực tế thu thập được.
+5. Quy trình tiền xử lý và số liệu sau mỗi bước lọc.
+6. Công thức toán học đầy đủ.
+7. Các giả định và tham số của ABM.
+8. Cách hiệu chỉnh và kiểm định M0.
+9. Thiết kế thực nghiệm.
+10. Kết quả kiểm thử mã nguồn.
+11. Kết quả thực nghiệm chính kèm số liệu cụ thể.
+12. Kết quả kiểm định H1, H2, H3.
+13. Mức α phù hợp hoặc bằng chứng không tồn tại mức phù hợp trong phạm vi kiểm tra.
+14. Các hiện tượng sai lệch cấu trúc được phát hiện.
+15. Kết quả phân tích độ nhạy.
+16. Đóng góp khoa học của nghiên cứu.
+17. Ý nghĩa thực tiễn đối với quản trị DAO.
+18. Hạn chế và hướng nghiên cứu tiếp theo.
+19. Vị trí các bảng, biểu đồ và tệp dữ liệu liên quan.
+20. Các kết luận được phép đưa ra và các kết luận chưa có đủ căn cứ.
+21. Đề xuất bố cục và nội dung cần viết lại cho từng chương của báo cáo.
+
+Mỗi số liệu quan trọng phải chỉ rõ được lấy từ tệp nào, bảng nào hoặc lệnh chạy nào.
+
+### Nội dung bắt buộc của research_results.xlsx
+
+Tạo các sheet:
+
+- Data_Overview.
+- Annual_Statistics.
+- Proposal_Types.
+- Concentration_Metrics.
+- Historical_Replay.
+- Model_Validation.
+- ABM_Results.
+- Sybil_Results.
+- Hypothesis_Testing.
+- Confidence_Intervals.
+- Pareto_Frontier.
+- Sensitivity_Analysis.
+- Optimal_Alpha.
+- Parameters.
+- Data_Sources.
+
+Xuất toàn bộ kết quả cấp lượt chạy dưới dạng CSV hoặc Parquet để có thể kiểm tra lại.
+
+### Tài liệu tham khảo
+
+Lưu đầy đủ:
+
+- Tên tác giả hoặc tổ chức.
+- Tên tài liệu.
+- Năm công bố.
+- DOI hoặc URL có thể xác minh.
+- Ngày truy cập.
+- Nội dung nghiên cứu đã sử dụng.
+- Vị trí liên quan trong báo cáo.
+
+Không bịa nguồn tham khảo.
+
+Cuối cùng, tạo hai file:
+
+- RESEARCH_HANDOVER.zip: toàn bộ tài liệu bàn giao, kết quả, bảng, biểu đồ, cấu hình và log cần thiết để ChatGPT viết báo cáo.
+- RESEARCH_RAW_DATA.zip: dữ liệu thô và dữ liệu chi tiết nếu dung lượng lớn.
+
+Không đưa token API, thông tin xác thực hoặc dữ liệu bí mật vào các file bàn giao.
+
+## 20. Tiêu chuẩn hoàn thành
+
+Chỉ đánh dấu hoàn thành khi đã thực hiện:
+
+- [ ] Kiểm toán repository hiện tại.
+- [ ] Thu thập dữ liệu thực tế trong phạm vi 2020–2026.
+- [ ] Xác minh các quy tắc quản trị theo thời kỳ.
+- [ ] Làm sạch và thống kê dữ liệu.
+- [ ] Tái dựng kết quả biểu quyết lịch sử.
+- [ ] Hoàn thiện QC1.
+- [ ] Chạy kiểm thử tự động.
+- [ ] Hiệu chỉnh và kiểm định M0.
+- [ ] Chạy Historical Replay.
+- [ ] Chạy thực nghiệm ABM.
+- [ ] Chạy Sybil Stress Test.
+- [ ] Kiểm định H1, H2, H3.
+- [ ] Phân tích độ nhạy.
+- [ ] Xác định miền α khả thi.
+- [ ] Xuất toàn bộ bảng và biểu đồ.
+- [ ] Kiểm tra khả năng tái lập kết quả.
+- [ ] Cập nhật DAO Risk Simulator.
+- [ ] Tạo CHATGPT_HANDOVER.md.
+- [ ] Tạo research_results.xlsx.
+- [ ] Đóng gói RESEARCH_HANDOVER.zip.
+
+## 21. Nguyên tắc thực thi
+
+Hãy chủ động triển khai các giai đoạn liên tiếp, không dừng lại ở bước lập kế hoạch.
+
+Sử dụng terminal để chạy mã nguồn, kiểm tra kết quả, phát hiện lỗi và sửa lỗi.
+
+Nếu khối lượng tính toán lớn, sử dụng checkpoint, caching, xử lý song song phù hợp và khả năng tiếp tục từ lượt chạy chưa hoàn thành.
+
+Không tự ý giảm số lượt thực nghiệm để tạo ra kết quả có vẻ hoàn chỉnh.
+
+Nếu thiếu dữ liệu, quyền truy cập mạng hoặc tài nguyên tính toán, phải báo cáo chính xác phần đã thực hiện, phần chưa thực hiện và ảnh hưởng đến kết luận.
+
+Không được:
+
+- Bịa dữ liệu.
+- Bịa kết quả chạy.
+- Bịa tài liệu tham khảo.
+- Hardcode kết quả.
+- Thay đổi giả thuyết để phù hợp kết quả.
+- Che giấu kết quả thất bại.
+- Tuyên bố đã chạy một thí nghiệm khi chưa chạy.
+- Suy diễn kết quả mô phỏng thành sự kiện thao túng thực tế.
+
+Ưu tiên tính đúng đắn, giá trị khoa học, tính minh bạch và khả năng tái lập.
+
+Sau khi hoàn thành, báo cáo cho tôi đường dẫn chính xác đến các file bàn giao, số lượt thực nghiệm đã chạy thực tế, số lượt thất bại, kết quả kiểm định và các vấn đề còn tồn tại.
+
+BẮT ĐẦU THỰC HIỆN NGAY TRÊN REPOSITORY HIỆN TẠI.

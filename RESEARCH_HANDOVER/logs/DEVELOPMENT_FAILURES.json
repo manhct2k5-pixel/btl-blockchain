@@ -1,0 +1,10 @@
+{
+  "phase": "Before pilot and MAIN",
+  "initial_pytest_passed": 19,
+  "initial_pytest_failed": 1,
+  "test": "test_undefined_denominators",
+  "error": "numpy UFuncOutputCastingError: integer budget array minus float vote_cost",
+  "correction": "np.full(..., dtype=float)",
+  "final_test_status": "passed",
+  "independent_MAIN_failures": 0
+}

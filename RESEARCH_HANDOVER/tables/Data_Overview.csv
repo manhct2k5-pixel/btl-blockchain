@@ -1,0 +1,14 @@
+﻿key,value
+status,COLLECTED
+finished_utc,2026-12-01T03:12:47.317077+00:00
+proposals,2856
+votes,177802
+wallets,8695
+governance_records,2702
+new_proposals_vs_existing,4
+latest_proposal_utc,2026-11-27T20:27:22+00:00
+latest_vote_utc,2026-12-01T00:28:27+00:00
+vote_count_mismatches,0
+duplicate_wallet_proposals,0
+historical_replaced_votes_complete,False
+note,"Live APIs are not an atomic archive. Retained votes, not all replaced/deleted versions. Observed addresses are not verified people. Attack inputs are not observed."

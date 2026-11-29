@@ -1,0 +1,15 @@
+﻿parameter,value,basis
+alpha,1,assumed
+concentration,medium,assumed
+wallets,1,assumed
+seed,0,assumed
+rounds,24,assumed
+owners,86,training_scale_with_assumed_turnout
+participation,0.7,assumed
+threshold,0.39594279412251987,training_scale_with_assumed_turnout
+reaction,0.15,assumed
+whale_cutoff,0.1,assumed
+budget,100.0,assumed
+vote_cost,0.05,assumed
+split_cost,0.1,assumed
+learning,0.1,assumed

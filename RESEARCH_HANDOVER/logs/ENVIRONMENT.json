@@ -1,0 +1,16 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.3",
+    "pandas": "3.0.6",
+    "scipy": "1.13.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.32.2",
+    "pytest": "9.1.1",
+    "streamlit": "1.64.0",
+    "openpyxl": "3.1.5",
+    "tabulate": "0.10.0"
+  },
+  "timezone": "Asia/Saigon",
+  "run_date": "2026-12-01"
+}

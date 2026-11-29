@@ -1,0 +1,4 @@
+-r research/chapter4/dao_risk_simulator/ui_upgrade_v2/requirements-lock.txt
+-r qc2/requirements.txt
+openpyxl==3.1.5
+tabulate==0.10.0

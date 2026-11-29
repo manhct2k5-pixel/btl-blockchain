@@ -1,0 +1,10 @@
+{
+  "recomputed_main_runs": 4500,
+  "recomputed_total_cells": 5220,
+  "mismatches": [],
+  "raw_checksum_mismatches": [],
+  "raw_files_verified": 85,
+  "all_equal": true,
+  "method": "Fresh core calls compared field by field with JSON checkpoints; all MAIN seeds, first seed each sensitivity branch",
+  "completed_utc": "2026-12-01T03:33:32.638950+00:00"
+}

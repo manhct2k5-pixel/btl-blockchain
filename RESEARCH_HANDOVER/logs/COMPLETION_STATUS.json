@@ -1,0 +1,64 @@
+{
+  "fully_complete": false,
+  "items": [
+    {
+      "task": "Audit existing source and available Word",
+      "status": "partial",
+      "reason": "inventory and targeted scientific audit complete; exact named original Word unavailable"
+    },
+    {
+      "task": "Collect real 2020–2026 data",
+      "status": "partial",
+      "reason": "2021–2026 Snapshot recovered; pre-Snapshot 2020 not recovered"
+    },
+    {
+      "task": "Verify deployed rules per historical regime",
+      "status": "incomplete",
+      "reason": "repository history and observed thresholds only; deployment/config/budget history unavailable"
+    },
+    {
+      "task": "Data cleaning and descriptive metrics",
+      "status": "complete",
+      "reason": "new data, checksums and tables"
+    },
+    {
+      "task": "Formal E1 historical replay",
+      "status": "incomplete",
+      "reason": "strict eligible n=0; exploratory replay separately exported"
+    },
+    {
+      "task": "QC1 and automated tests",
+      "status": "complete",
+      "reason": "exact core and full scoped regression"
+    },
+    {
+      "task": "Empirical validation M0",
+      "status": "failed_validation",
+      "reason": "heldout MH1/MH2/MH3/MH4/MH6/MH7 not all met"
+    },
+    {
+      "task": "ABM MAIN and pilot",
+      "status": "complete",
+      "reason": "full declared finite grid"
+    },
+    {
+      "task": "Sybil stress, inference and sensitivity",
+      "status": "complete_conditional",
+      "reason": "synthetic assumptions only; no per-regime behavioral fit"
+    },
+    {
+      "task": "Feasible alpha for actual DAO",
+      "status": "inconclusive",
+      "reason": "M0/rules not validated"
+    },
+    {
+      "task": "Figures workbook documents ZIP UI",
+      "status": "complete",
+      "reason": "see manifest and validation logs"
+    }
+  ],
+  "successful_runs": 42300,
+  "failed_runs": 0,
+  "main_runs": 4500,
+  "feasible_synthetic_cells": 12
+}

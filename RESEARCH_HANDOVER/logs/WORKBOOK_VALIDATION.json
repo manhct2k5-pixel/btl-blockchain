@@ -1,0 +1,40 @@
+{
+  "sheets": [
+    "Data_Overview",
+    "Annual_Statistics",
+    "Proposal_Types",
+    "Concentration_Metrics",
+    "Historical_Replay",
+    "Model_Validation",
+    "ABM_Results",
+    "Sybil_Results",
+    "Hypothesis_Testing",
+    "Confidence_Intervals",
+    "Pareto_Frontier",
+    "Sensitivity_Analysis",
+    "Optimal_Alpha",
+    "Parameters",
+    "Data_Sources"
+  ],
+  "rows": {
+    "Data_Overview": 13,
+    "Annual_Statistics": 7,
+    "Proposal_Types": 49,
+    "Concentration_Metrics": 2856,
+    "Historical_Replay": 10692,
+    "Model_Validation": 8,
+    "ABM_Results": 810,
+    "Sybil_Results": 90,
+    "Hypothesis_Testing": 270,
+    "Confidence_Intervals": 270,
+    "Pareto_Frontier": 90,
+    "Sensitivity_Analysis": 720,
+    "Optimal_Alpha": 90,
+    "Parameters": 14,
+    "Data_Sources": 81
+  },
+  "formula_errors": 0,
+  "source": "CSV snapshot export",
+  "authoring": "openpyxl fallback: @oai/artifact-tool and managed runtime dependencies unavailable on this Windows host",
+  "validation": "Reopened with openpyxl; sheet names, row counts, numeric/null types and no executable formulas verified"
+}

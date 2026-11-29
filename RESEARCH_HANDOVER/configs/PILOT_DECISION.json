@@ -1,0 +1,8 @@
+{
+  "pilot_runs": 1800,
+  "max_pilot_halfwidth": 0.06846437137497684,
+  "projected_halfwidth_at_50": 0.04330067042331215,
+  "selected_main_seeds": 50,
+  "criterion": 0.05,
+  "method": "precision only; pilot excluded from formal inference"
+}

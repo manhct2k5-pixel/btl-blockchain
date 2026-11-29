@@ -1,0 +1,129 @@
+{
+  "scopes": [
+    {
+      "scope": "initialization",
+      "returncode": 0,
+      "passed": 33,
+      "failed": 0,
+      "log": "tests/initialization.log"
+    },
+    {
+      "scope": "behavior",
+      "returncode": 0,
+      "passed": 49,
+      "failed": 0,
+      "log": "tests/behavior.log"
+    },
+    {
+      "scope": "token_weighted",
+      "returncode": 0,
+      "passed": 31,
+      "failed": 0,
+      "log": "tests/token_weighted.log"
+    },
+    {
+      "scope": "qv",
+      "returncode": 0,
+      "passed": 32,
+      "failed": 0,
+      "log": "tests/qv.log"
+    },
+    {
+      "scope": "ve_cap",
+      "returncode": 0,
+      "passed": 52,
+      "failed": 0,
+      "log": "tests/ve_cap.log"
+    },
+    {
+      "scope": "attack_model",
+      "returncode": 0,
+      "passed": 50,
+      "failed": 0,
+      "log": "tests/attack_model.log"
+    },
+    {
+      "scope": "pilot",
+      "returncode": 0,
+      "passed": 30,
+      "failed": 0,
+      "log": "tests/pilot.log"
+    },
+    {
+      "scope": "main_mc",
+      "returncode": 0,
+      "passed": 10,
+      "failed": 0,
+      "log": "tests/main_mc.log"
+    },
+    {
+      "scope": "main_audit_v2",
+      "returncode": 0,
+      "passed": 3,
+      "failed": 0,
+      "log": "tests/main_audit_v2.log"
+    },
+    {
+      "scope": "sensitivity",
+      "returncode": 0,
+      "passed": 20,
+      "failed": 0,
+      "log": "tests/sensitivity.log"
+    },
+    {
+      "scope": "sensitivity_audit_v2",
+      "returncode": 0,
+      "passed": 43,
+      "failed": 0,
+      "log": "tests/sensitivity_audit_v2.log"
+    },
+    {
+      "scope": "baseline",
+      "returncode": 0,
+      "passed": 45,
+      "failed": 0,
+      "log": "tests/baseline.log"
+    },
+    {
+      "scope": "ch3_margins",
+      "returncode": 0,
+      "passed": 27,
+      "failed": 0,
+      "log": "tests/ch3_margins.log"
+    },
+    {
+      "scope": "ch3_critical",
+      "returncode": 0,
+      "passed": 18,
+      "failed": 0,
+      "log": "tests/ch3_critical.log"
+    },
+    {
+      "scope": "app",
+      "returncode": 0,
+      "passed": 62,
+      "failed": 0,
+      "log": "tests/app.log"
+    },
+    {
+      "scope": "ux_v2_behavior",
+      "returncode": 0,
+      "passed": 8,
+      "failed": 0,
+      "log": "tests/ux_v2_behavior.log"
+    },
+    {
+      "scope": "current_tests",
+      "returncode": 0,
+      "passed": 98,
+      "failed": 0,
+      "log": "tests/current_tests.log"
+    }
+  ],
+  "total_passed": 611,
+  "total_failed": 0,
+  "all_passed": true,
+  "excluded_archived_freeze_test": 1,
+  "reason": "Historic UI-only source freeze predates authorized research extension",
+  "qc1_test_sha256": "8b80cb1fc010dac08cfd7be4478039be87e990bc1a961a7dd8d5cfdd2990bf23"
+}

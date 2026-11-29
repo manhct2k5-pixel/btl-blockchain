@@ -1,0 +1,65 @@
+[
+  {
+    "name": "outcome_history",
+    "url": "https://api.github.com/repos/decentraland/governance/commits?path=src/entities/Proposal/outcome.ts&per_page=100",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:15.945430+00:00",
+    "sha256": "4daea60de647f748a00c3a155174153c540448ddbf5bb6713bdf07783b80c50b",
+    "file": "data/rule_sources/outcome_history.txt",
+    "attempt": 0
+  },
+  {
+    "name": "outcome_utils_history",
+    "url": "https://api.github.com/repos/decentraland/governance/commits?path=src/entities/Proposal/outcomeUtils.ts&per_page=100",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:16.433180+00:00",
+    "sha256": "84cd9921f7cb0a4ab6fe611e11f2898ff430640d09f2f3cdc154ae70024ce60b",
+    "file": "data/rule_sources/outcome_utils_history.txt",
+    "attempt": 0
+  },
+  {
+    "name": "proposal_utils_history",
+    "url": "https://api.github.com/repos/decentraland/governance/commits?path=src/entities/Proposal/utils.ts&per_page=100",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:17.319789+00:00",
+    "sha256": "fe377d5ba3ab0ca6c8c87775e2363c36354a9817a6d7e97c38e2800114a27b6c",
+    "file": "data/rule_sources/proposal_utils_history.txt",
+    "attempt": 0
+  },
+  {
+    "name": "repo_head",
+    "url": "https://api.github.com/repos/decentraland/governance/commits/master",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:17.758805+00:00",
+    "sha256": "b8bb9f34e1bd7c3619109fa612c277c3cf80b4c313db834c959c3124f8e120eb",
+    "file": "data/rule_sources/repo_head.txt",
+    "attempt": 0
+  },
+  {
+    "name": "userguide",
+    "url": "https://docs.decentraland.org/dao/dao-userguide",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:18.310853+00:00",
+    "sha256": "c13327f2d80862ed390afdd8c7a49431ecba8fe36a866383328b8484469012e8",
+    "file": "data/rule_sources/userguide.txt",
+    "attempt": 0
+  },
+  {
+    "name": "snapshot_docs",
+    "url": "https://docs.snapshot.box/tools/api",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:19.411227+00:00",
+    "sha256": "c39cc7968e5acb4f2a42b61f252a04c56fed57a8260321839183805e1d7d7fcc",
+    "file": "data/rule_sources/snapshot_docs.txt",
+    "attempt": 0
+  },
+  {
+    "name": "odd",
+    "url": "https://www.jasss.org/23/2/7.html",
+    "status": 200,
+    "retrieved_utc": "2026-12-01T03:18:21.002723+00:00",
+    "sha256": "f33043d21b6bf19316d95c229b32d9c205b564cc0889794cc3c32bcadbbece17",
+    "file": "data/rule_sources/odd.txt",
+    "attempt": 0
+  }
+]

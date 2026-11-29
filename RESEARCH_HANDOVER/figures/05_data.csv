@@ -1,0 +1,7 @@
+pattern,statistic,criterion,passed,note,observed,simulated
+MH1,0.62295197740113,0.2,False,"KS descriptive diagnostic; simulation rounds clustered, no independent-round p-value",,
+MH2,0.3141666666666666,0.2,False,"KS descriptive diagnostic; simulation rounds clustered, no independent-round p-value",,
+MH4,0.5623022598870057,0.2,False,"KS descriptive diagnostic; simulation rounds clustered, no independent-round p-value",,
+MH3,0.0592514124293785,0.05,False,proxy mismatch: owners unknown; MH5 normal/harmful mixture assumed,0.1949152542372881,0.2541666666666666
+MH5,0.0269632768361581,0.05,True,proxy mismatch: owners unknown; MH5 normal/harmful mixture assumed,0.5988700564971752,0.6258333333333334
+MH6,0.5165530303030303,0.05,False,proxy mismatch: owners unknown; MH5 normal/harmful mixture assumed,0.1676136363636363,0.6841666666666667

@@ -1,0 +1,50 @@
+{
+  "all_passed": true,
+  "verified_utc": "2026-12-01T03:42:35.571673+00:00",
+  "checks": {
+    "formal_and_sensitivity_cells": 40500,
+    "hypothesis_rows": 270,
+    "exploratory_replay_rows": 10692,
+    "figures_png_svg_csv": 16,
+    "workbook_sheets": [
+      "Data_Overview",
+      "Annual_Statistics",
+      "Proposal_Types",
+      "Concentration_Metrics",
+      "Historical_Replay",
+      "Model_Validation",
+      "ABM_Results",
+      "Sybil_Results",
+      "Hypothesis_Testing",
+      "Confidence_Intervals",
+      "Pareto_Frontier",
+      "Sensitivity_Analysis",
+      "Optimal_Alpha",
+      "Parameters",
+      "Data_Sources"
+    ],
+    "archived_input_preservation": {
+      "relocated_files": 2119,
+      "hashes_checked": 2117,
+      "intentional_source_changes": [
+        "chapter4/dao_risk_simulator/service.py"
+      ],
+      "generated_certificates": [
+        "chapter4/dao_risk_simulator/MODEL_MANIFEST.json",
+        "chapter4/dao_risk_simulator/VERIFICATION.json"
+      ]
+    },
+    "recomputed_cells": 5220,
+    "handover_file_hashes_verified": 1122
+  },
+  "archives": {
+    "RESEARCH_HANDOVER.zip": {
+      "bytes": 30370226,
+      "sha256": "93e628764ad9a93dff29ecea43b7247a437bdf9c9a9ef1a931c70e47d98919cb"
+    },
+    "RESEARCH_RAW_DATA.zip": {
+      "bytes": 85278051,
+      "sha256": "814ff873b65ad8a69506d4aee1a5c3fed913ddcb082ef9ee9f1ab5c8c214c49c"
+    }
+  }
+}
