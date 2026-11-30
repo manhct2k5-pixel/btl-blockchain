@@ -1,0 +1,9 @@
+{
+  "deterministic_scenario_rows": 1890,
+  "ballot_cases_per_row": 15,
+  "random_simulations": 0,
+  "real_transactions": 0,
+  "old_H3_rewritten": false,
+  "new_criterion": "At least .8 of positive one-wallet defense retained; otherwise undefined",
+  "empirical_costs_estimated": false
+}

@@ -1,0 +1,60 @@
+{
+  "fully_complete": false,
+  "evidence_A": 0,
+  "evidence_B": 133,
+  "successful_model_runs": 14773,
+  "failed_model_runs": 0,
+  "orchestration_errors": 1,
+  "scientific_correction_abort": 1,
+  "final_related_tests": 37,
+  "behavioral_configs_eligible": 0,
+  "new_confirmatory_QC1_runs": 0,
+  "V1_preserved": true,
+  "items": [
+    {
+      "task": "Governance Rule Registry",
+      "status": "complete_with_evidence_gaps",
+      "reason": "B scope bounded; A still unavailable"
+    },
+    {
+      "task": "Aragon 2020",
+      "status": "partial",
+      "reason": "Dated contract addresses recovered, historical voters not recovered"
+    },
+    {
+      "task": "Root cause and metric alignment",
+      "status": "complete",
+      "reason": "All models use shared wallet metrics; zero-VP MH6 corrected and rerun"
+    },
+    {
+      "task": "Three candidate models and nested calibration",
+      "status": "complete_execution",
+      "reason": "All fixed grids and folds evaluated; see individual pass/fail"
+    },
+    {
+      "task": "Empirical ABM validation",
+      "status": "not_achieved",
+      "reason": "No candidate clears all patterns and verified temporal support"
+    },
+    {
+      "task": "Historical Replay",
+      "status": "supplementary_B_complete_A_incomplete",
+      "reason": "133 B proposals, no outcome-match selection"
+    },
+    {
+      "task": "New QC1 confirmation",
+      "status": "not_run_gate_failed",
+      "reason": "Do not continue mass QC1 simulations without validated behavioral model and verified temporal scope"
+    },
+    {
+      "task": "Real DAO optimal alpha",
+      "status": "insufficient_evidence",
+      "reason": "Normal benefit, owners and costs not identified; validated ABM gate failed"
+    },
+    {
+      "task": "Handover V2",
+      "status": "complete",
+      "reason": "Docs, CSV, figures, workbook, code and validation logs"
+    }
+  ]
+}

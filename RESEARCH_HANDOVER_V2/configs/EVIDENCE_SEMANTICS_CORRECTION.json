@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-01T04:54:29.072429+00:00",
+  "classification_and_date_bounds_unchanged": true,
+  "discovery": "Current outcomeUtils.calculateWinnerChoice rounds winning VP before threshold comparison",
+  "exact_QC1_formula_unchanged": true,
+  "original_classification_lock_preserved": true,
+  "rule_confidence_not_upgraded_using_match": true
+}

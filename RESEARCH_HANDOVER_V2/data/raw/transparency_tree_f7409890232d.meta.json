@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repos/Decentraland-DAO/transparency/git/trees/main?recursive=1",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:33.649471+00:00",
+  "http_status": 200,
+  "sha256": "0904138669e63d8cfa40b5566c40310d291b729c1576a8898d437c9a360358af",
+  "raw_file": "data/raw/transparency_tree_f7409890232d.body",
+  "link_header": null,
+  "attempt": 0
+}

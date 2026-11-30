@@ -1,0 +1,163 @@
+﻿commit,date,path,message,ancestor_of_master,branch_scope
+33df44bed6d741ece7a13d176424ce42f253a81a,2026-11-30T17:07:20+01:00,src/entities/Proposal/jobs.ts,feat(badges): retire governance badges (#1974),True,master ancestry
+dae74129e92834d6db415baaf632b98de0601a80,2026-10-12T21:23:29-03:00,src/entities/Proposal/jobs.ts,"feat(discord): voting-ends-soon reminders, forum topic announcements and reliable channel posts (#1965)",True,master ancestry
+ee252bda48adbf6993e454cb6cb5b7bea56eb190,2026-10-12T15:55:08+02:00,src/entities/Proposal/jobs.ts,feat: remind the governance channel when voting ends soon,False,other branch; not proof of production
+128b2204c225e898519dadd08b1175615416e1b4,2026-08-12T11:03:37-03:00,src/entities/Proposal/jobs.ts,fix: elect a tender or bid winner only once (#1957),True,master ancestry
+cfe0d4a7a9a169dea8f360ed54c801f803564f5d,2026-07-28T16:45:24-03:00,src/entities/Proposal/jobs.ts,"fix: harden jobs, delegation webhook, and account linking from security audit (#1944)",True,master ancestry
+77373c38bbfe96c59f8013fb758b0aeb4a489783,2024-08-28T16:21:23-03:00,src/entities/Proposal/jobs.ts,chore: cliff ending soon notification (#1891),True,master ancestry
+05a963cd2e9199070f225a016d8d0f8df2d5005e,2024-07-04T11:05:46-03:00,src/entities/Proposal/jobs.ts,feat: New project events (#1874),True,master ancestry
+8a2246bccc544710820778812bb2e1c94d3242d5,2024-06-25T15:06:19-03:00,src/entities/Proposal/jobs.ts,refactor: remove back folder (#1869),True,master ancestry
+9f8efb9323f687ed8283d4084b8d55e733499ab2,2024-06-13T11:19:21-03:00,src/entities/Proposal/jobs.ts,feat: projects view (#1785),True,master ancestry
+77ee3028ca20e0467c07fa0b46af6d8a9f2e1916,2024-06-03T16:15:50-03:00,src/entities/Proposal/jobs.ts,refactor: disable logging finish proposal job run locally,False,other branch; not proof of production
+dd5556afb2866faede9e3368f6bb47c4f60d4ad3,2024-05-07T19:01:29+02:00,src/entities/Proposal/jobs.ts,chore: create projects per passed grants and bids proposals (#1784),False,other branch; not proof of production
+515d873b808d0640da2999b6aa409d36180ee8b3,2024-04-22T21:41:41+02:00,src/entities/Proposal/jobs.ts,refactor: notification service (#1753),True,master ancestry
+2caf256087182076c4b21255ec4eb3303d657c72,2024-03-08T10:04:46-03:00,src/entities/Proposal/jobs.ts,feat: start sending notifications to DCL notification service (#1697),True,master ancestry
+fc2212399e4a957dacf253927cea7158a3430e51,2024-01-31T13:01:16-03:00,src/entities/Proposal/jobs.ts,fix: delegation events dates (#1606),True,master ancestry
+67863be24eba4a0284e6cd0c4e56ee90da47e3dc,2024-01-17T15:00:59+01:00,src/entities/Proposal/jobs.ts,refactor: remove some decentraland-gatsby dependencies (#1557),True,master ancestry
+9a26eba5009ad1a07f8c6a928799077786ffc29e,2024-01-08T10:48:33-03:00,src/entities/Proposal/jobs.ts,chore: add logs to finish proposal job (#1524),True,master ancestry
+aa59ee19c1e4efb059f61ae985e4fbe77f6d5da2,2023-11-24T15:53:05+01:00,src/entities/Proposal/jobs.ts,feat: notifications through discord DM's (#1370),True,master ancestry
+0a13eeed562b72cb47b60923f57476f22cf6b77c,2023-10-31T08:47:02-03:00,src/entities/Proposal/jobs.ts,chore: remove comments (#1378),True,master ancestry
+0b25becfa97e388cbab8ea20f8fa8f98725ebf57,2023-10-30T13:17:47-03:00,src/entities/Proposal/jobs.ts,chore: finish proposal job (#1362),True,master ancestry
+37687885df38cba1a734bf4388a20c610525eea3,2023-10-24T21:15:31+02:00,src/entities/Proposal/jobs.ts,feat: Filter improvements (#1345),True,master ancestry
+f8b3f158443c02f6c489bae117e8dcd5ba2b3bd1,2023-10-20T19:54:53Z,src/entities/Proposal/jobs.ts,feat: integrate push notifications sdk (#1233),True,master ancestry
+9cfe4555b2452d52ee9c0b8f368ec073bd0a3798,2023-09-21T16:02:25-03:00,src/entities/Proposal/jobs.ts,fix: handle legislator badges errors when accepting proposals (#1284),True,master ancestry
+c99ff3779ac74be46f7ffe0f2d9e524380a01263,2023-08-15T10:56:43-03:00,src/entities/Proposal/jobs.ts,feat: legislator badge (#1157) (#1176),True,master ancestry
+9cf55eb6da6209c1281ff3ae129e6e24647e112a,2023-08-09T16:39:04-03:00,src/entities/Proposal/jobs.ts,feat: add comments to updates (#1161),True,master ancestry
+19378e2c5428ccf5e1216381c3ccfb297def7195,2023-08-02T14:17:41-03:00,src/entities/Proposal/jobs.ts,chore: move routes (#1135),True,master ancestry
+80a9ebfd113ba65524d247a7ffa249a87a07a288,2023-08-01T10:56:20-03:00,src/entities/Proposal/jobs.ts,fix: filter accepted outcomes in winning bid/tender function (#1148),True,master ancestry
+05b86a98c746ad80a0dc6b09d37baa611b08f63c,2023-07-28T09:46:48-03:00,src/entities/Proposal/jobs.ts,feat: submit bid proposal (#1114),True,master ancestry
+82df81670c2e13062d210bdfa48e3608ea5c7f09,2023-07-19T11:11:20-03:00,src/entities/Proposal/jobs.ts,chore: generic rollbar messages (#1099),True,master ancestry
+6d43496ecf0d7507e232d33a850aabe83d017007,2023-07-11T11:38:01-03:00,src/entities/Proposal/jobs.ts,chore: updates due dates (#1078),True,master ancestry
+e9fed03dab26953f8f677991fb6efdcc423bfce6,2023-06-08T15:23:32-03:00,src/entities/Proposal/jobs.ts,feat: tender updates (#995),True,master ancestry
+0476346c7895227afa93cc892cd8be4c8fa9acc1,2023-04-27T15:39:14+02:00,src/entities/Proposal/jobs.ts,refactor: simplify calculate outcome function (#942),True,master ancestry
+e5599bb2c766a374b844f9328c45b5d85eafc2a8,2023-03-13T11:31:32-03:00,src/entities/Proposal/jobs.ts,feat: budget section in proposal view (#784),True,master ancestry
+922f3edb14e85772d6126c6c3fd90b3b551b13cd,2023-02-27T15:56:02-03:00,src/entities/Proposal/jobs.ts,feat: new grants submit (#698),True,master ancestry
+206fed2a6617faef0b2229d50d1424ae7e4b2ec8,2022-12-12T16:05:20-03:00,src/entities/Proposal/jobs.ts,feat: discord integration (#602),True,master ancestry
+d5542bf4ac9ba02299c4fb3935d73d9831439f1b,2022-10-31T14:28:00-03:00,src/entities/Proposal/jobs.ts,feat: remove ipfs fetch on proposal creation (#586),True,master ancestry
+e05af5e6d6295e75665a8e8cd65e42ec5f59cf9f,2022-10-26T16:24:59-03:00,src/entities/Proposal/jobs.ts,feat: Voted proposals on profile (#582),True,master ancestry
+f445561e643e582557f6dbc13e9c358d303cddf6,2022-10-19T16:08:21-03:00,src/entities/Proposal/jobs.ts,chore: use proposal graphql endpoint to get scores (#576),True,master ancestry
+d59a0ac8d7bd577cd2bb1d175641adbd2d805520,2022-07-27T11:12:20-03:00,src/entities/Proposal/jobs.ts,Release 07-27-2022 (#446),False,other branch; not proof of production
+4bc07befaf6bc11aea47a54e59b5675f237d8959,2022-07-26T12:55:50-03:00,src/entities/Proposal/jobs.ts,feat: create updates when proposal status changes to passed (#417),True,master ancestry
+c96f1219dc0dcad0613d2694dbe054b9907db902,2022-06-01T10:57:49-03:00,src/entities/Proposal/jobs.ts,Release 05-31-2022 (#343),False,other branch; not proof of production
+0731a47e1902e6fdfe842157fdd08e7490a243e1,2022-05-24T15:38:32-03:00,src/entities/Proposal/jobs.ts,Delegation dashboard (#330),True,master ancestry
+9dca8654765086f4530692f4d2ec315fc9c7b6f5,2021-11-16T11:59:43-06:00,src/entities/Proposal/jobs.ts,Automated post in forum thread with the results of the votation (#134),True,master ancestry
+83ffa82f2acbe408481760b580a46d4091ba46aa,2021-09-02T19:51:42+02:00,src/entities/Proposal/jobs.ts,"feat: add the invalid question to polls (resolve #109, resolve #111)",True,master ancestry
+8daa5752ab83719fd763a21bd180217426fde06b,2021-06-17T12:26:14-03:00,src/entities/Proposal/jobs.ts,feat: add minimum vp to pass,True,master ancestry
+8932e972fa3b32fa3c3cd37fb6a7b7f707ecca8a,2021-05-31T22:48:49-03:00,src/entities/Proposal/jobs.ts,fix: remove unuse import,True,master ancestry
+51c4835c3708ffe0cd04cd7e1aaea0967a7a0418,2021-05-31T22:48:17-03:00,src/entities/Proposal/jobs.ts,fix: update votes before change a proposal state,True,master ancestry
+8b1e29b50cbfcb142a569cc7dc9a1ea3aa8bc4b5,2021-05-24T15:03:27-03:00,src/entities/Proposal/jobs.ts,fix: add `for`/`against` options,True,master ancestry
+b1c650563dbbcc3c798abffb59fe5e6b85aba8da,2021-05-23T20:24:45-03:00,src/entities/Proposal/jobs.ts,fix: status resolve,True,master ancestry
+5e6b0182fa98680e4e919e4c6692556d20320b76,2021-05-22T00:45:59-03:00,src/entities/Proposal/jobs.ts,fix: finish status,True,master ancestry
+173cee84f1d1040713e009512b54e6d87f5c85a3,2021-05-18T23:16:59-03:00,src/entities/Proposal/jobs.ts,fix: use UTC date,True,master ancestry
+bca408730f7e8bec80040e96af1f8a7f92996adf,2021-05-18T13:33:51-03:00,src/entities/Proposal/jobs.ts,feat: snapshot implementation,True,master ancestry
+8aa5fa449395e7d88df69b86c2542e1b18aab4cf,2025-11-25T12:02:50+01:00,src/entities/Proposal/outcome.ts,Treat yes/no/invalid poll as standard poll in outcome calculation,False,other branch; not proof of production
+67863be24eba4a0284e6cd0c4e56ee90da47e3dc,2024-01-17T15:00:59+01:00,src/entities/Proposal/outcome.ts,refactor: remove some decentraland-gatsby dependencies (#1557),True,master ancestry
+0b25becfa97e388cbab8ea20f8fa8f98725ebf57,2023-10-30T13:17:47-03:00,src/entities/Proposal/outcome.ts,chore: finish proposal job (#1362),True,master ancestry
+80a9ebfd113ba65524d247a7ffa249a87a07a288,2023-08-01T10:56:20-03:00,src/entities/Proposal/outcome.ts,fix: filter accepted outcomes in winning bid/tender function (#1148),True,master ancestry
+05b86a98c746ad80a0dc6b09d37baa611b08f63c,2023-07-28T09:46:48-03:00,src/entities/Proposal/outcome.ts,feat: submit bid proposal (#1114),True,master ancestry
+e9fed03dab26953f8f677991fb6efdcc423bfce6,2023-06-08T15:23:32-03:00,src/entities/Proposal/outcome.ts,feat: tender updates (#995),True,master ancestry
+0476346c7895227afa93cc892cd8be4c8fa9acc1,2023-04-27T15:39:14+02:00,src/entities/Proposal/outcome.ts,refactor: simplify calculate outcome function (#942),True,master ancestry
+5e28acc6cfd9c18ec69a6805d2ffb57eed663a21,2023-03-24T16:39:07+01:00,src/entities/Proposal/outcome.ts,fix: Outcome calculation for proposals with legacy options (#873),True,master ancestry
+7846e827a1b7c884a94aac3685937278f5cc6436,2023-03-17T20:36:17+01:00,src/entities/Proposal/outcome.ts,feat: Added 'Abstain' as default option for voting (#811),True,master ancestry
+922f3edb14e85772d6126c6c3fd90b3b551b13cd,2023-02-27T15:56:02-03:00,src/entities/Proposal/outcome.ts,feat: new grants submit (#698),True,master ancestry
+4a42c9579995597c121c4c29df9293a39403ef75,2023-12-22T20:02:31+01:00,src/entities/Proposal/outcomeUtils.ts,fix: vp decimals (#1490),True,master ancestry
+1ce25b85c4a6199b4aa635bf920c5de2c3ad43bc,2023-09-06T10:39:09-03:00,src/entities/Proposal/outcomeUtils.ts,refactor: general refactors (#1228),True,master ancestry
+05b86a98c746ad80a0dc6b09d37baa611b08f63c,2023-07-28T09:46:48-03:00,src/entities/Proposal/outcomeUtils.ts,feat: submit bid proposal (#1114),True,master ancestry
+7846e827a1b7c884a94aac3685937278f5cc6436,2023-03-17T20:36:17+01:00,src/entities/Proposal/outcomeUtils.ts,feat: Added 'Abstain' as default option for voting (#811),True,master ancestry
+33df44bed6d741ece7a13d176424ce42f253a81a,2026-11-30T17:07:20+01:00,.env.example,feat(badges): retire governance badges (#1974),True,master ancestry
+dae74129e92834d6db415baaf632b98de0601a80,2026-10-12T21:23:29-03:00,.env.example,"feat(discord): voting-ends-soon reminders, forum topic announcements and reliable channel posts (#1965)",True,master ancestry
+cbebe31c1ffe976f501a9ac247f0486fbd3fb399,2026-10-12T20:49:16-03:00,.env.example,fix(webhooks): verify Alchemy delegation logs on chain before recording them (#1964),True,master ancestry
+d9352d0d0e4aa14ef5276256c3b38464f4fdc28c,2026-10-12T16:08:15+02:00,.env.example,feat: announce new Governance and Regenesis Labs forum topics on Discord,False,other branch; not proof of production
+cfe0d4a7a9a169dea8f360ed54c801f803564f5d,2026-07-28T16:45:24-03:00,.env.example,"fix: harden jobs, delegation webhook, and account linking from security audit (#1944)",True,master ancestry
+bd7f749493ddeaa368c59d75a6a77f27ab170532,2026-06-02T12:07:02-03:00,.env.example,Replace Blocknative gas API with Polygon Gas Station (#1927),True,master ancestry
+a1dc8e12dcb043f82f81db95848090071b14a5b7,2024-08-13T12:58:49-03:00,.env.example,feat: add whale vote and voted on behalf notifications (#1889),True,master ancestry
+1541215cf0673ff4426de94b9b514446d3c1ad07,2024-05-02T15:51:02-03:00,.env.example,refactor: remove frontend code (#1761),True,master ancestry
+ba897a0617f9da058b828f7b92270d19852d497b,2024-04-17T14:56:45-03:00,.env.example,chore: update vesting urls (#1750),True,master ancestry
+c994b71705a3064c00c7d4095a7217541d7c4a98,2024-04-04T15:18:11-03:00,.env.example,fix: duplicate bids publication (#1747),True,master ancestry
+e264140f629278e37ad807a0af68a683bd6ce36a,2024-03-26T18:31:46+01:00,.env.example,fix: backend crashing when dao rollbar token is missing (#1738),True,master ancestry
+2caf256087182076c4b21255ec4eb3303d657c72,2024-03-08T10:04:46-03:00,.env.example,feat: start sending notifications to DCL notification service (#1697),True,master ancestry
+b3f63f24fb39a989cc106ad8a7a7a57611eaad8b,2024-02-14T12:40:40-03:00,.env.example,chore: airdrops general improvements (#1642),True,master ancestry
+0514f1cc6eb50468f6eb2726efe7b1a994410f88,2024-02-01T13:01:56-03:00,.env.example,chore: envs cleanup (#1626),True,master ancestry
+e467ae1da327a453281cd931d2f0a1f91f0ea320,2024-01-25T15:41:31-03:00,.env.example,feat: delegation events (#1587),True,master ancestry
+8f47ede6f6b97fba1a0448c34641418b5c716c25,2024-01-22T09:34:59-03:00,.env.example,feat: discourse comments on activity ticker (#1559),True,master ancestry
+ba2114a22c89d63539808cfbb727d609774fbe0c,2023-12-13T15:46:28-03:00,.env.example,feat: set only new rollout (#1460),True,master ancestry
+9b2406222eb82845305d2d2557ae2144671ebd42,2023-12-12T11:49:17-03:00,.env.example,feat: move governance app to path (#1454),True,master ancestry
+2c1058b5561f655720911f01cbad5ecbd46f2ee9,2023-12-11T15:58:05-03:00,.env.example,feat: pending update confirmation modal (#1450),True,master ancestry
+aa59ee19c1e4efb059f61ae985e4fbe77f6d5da2,2023-11-24T15:53:05+01:00,.env.example,feat: notifications through discord DM's (#1370),True,master ancestry
+f8b3f158443c02f6c489bae117e8dcd5ba2b3bd1,2023-10-20T19:54:53Z,.env.example,feat: integrate push notifications sdk (#1233),True,master ancestry
+3678efa26bec611579bcb764ddd71d163877f578,2023-10-20T11:03:14-03:00,.env.example,feat: add submission threshold to grant proposal request (#1346),True,master ancestry
+075967a89c5501e82bd0296947e59f3085c5af9b,2023-10-10T11:04:08-03:00,.env.example,fix: snapshot status banner (#1323),True,master ancestry
+070e0bab40139da55282b23f84be35f7e15f158c,2023-08-31T17:40:45-03:00,.env.example,feat: top voter badge (#1224),True,master ancestry
+9c909e4e19542a540a571c87013ad583e0338f41,2023-08-29T16:04:00-03:00,.env.example,chore: upload badge spec to ipfs (#1214),True,master ancestry
+51d831fcbe5a93f9b67e0e8c2b783194fa2a9f37,2023-08-29T11:29:31-03:00,.env.example,feat: integrate beehiiv newsletter subscription (#1208),True,master ancestry
+fd975cb1670c9b9038a52fad7bc1b20b7c8b87b6,2023-08-25T17:38:38-03:00,.env.example,feat: Land owner badge (#1199),True,master ancestry
+d32f062ffe26ecfa756e6cb4ec5b20144500df96,2023-08-23T10:15:37-03:00,.env.example,feat: Integrate SSO (#1200),True,master ancestry
+c99ff3779ac74be46f7ffe0f2d9e524380a01263,2023-08-15T10:56:43-03:00,.env.example,feat: legislator badge (#1157) (#1176),True,master ancestry
+0005b203c544f695c23c3ca7fc55cf7e04213737,2023-07-31T11:52:23-03:00,.env.example,fix: show bid proposals on tender view (#1145),True,master ancestry
+2c79efa5bba1a0c2404163b4006bf87ba24ef3b4,2023-07-28T14:42:04-03:00,.env.example,chore: update snapshot dev env vars (#1143),True,master ancestry
+05b86a98c746ad80a0dc6b09d37baa611b08f63c,2023-07-28T09:46:48-03:00,.env.example,feat: submit bid proposal (#1114),True,master ancestry
+82df81670c2e13062d210bdfa48e3608ea5c7f09,2023-07-19T11:11:20-03:00,.env.example,chore: generic rollbar messages (#1099),True,master ancestry
+8411b806f39f4eb6756602dd12d7cc452d759f9b,2023-06-16T16:04:24+02:00,.env.example,refactor: remove useAsyncMemo (#1022),True,master ancestry
+e9fed03dab26953f8f677991fb6efdcc423bfce6,2023-06-08T15:23:32-03:00,.env.example,feat: tender updates (#995),True,master ancestry
+737d06c32057d70e9ac1262764051aa6cdc8e2ea,2023-05-24T15:45:43-03:00,.env.example,fix: report is not a function error (#985),True,master ancestry
+1d2517ff91669fe74cc7df212506b7353a617013,2023-05-18T18:25:46+02:00,.env.example,feat: Link forum profile with DAO profile (#955),True,master ancestry
+1fed9180cb973242bf79a6d7bde86e60a0adebc0,2023-05-10T16:12:34-03:00,.env.example,feat: display Otterspace badges in user profile (#915),True,master ancestry
+ae76b1eaa74c04f208f9534499cadd7a044b8716,2023-04-27T16:20:27-03:00,.env.example,feat: bidding and tendering (#936),True,master ancestry
+8a2b9b7d706cfa5a605b1c113cd5f8961d3eb690,2023-04-13T21:59:59+02:00,.env.example,feat: Hiring proposal (#913),True,master ancestry
+ee598256e6300a4da49f7089d664151892bab303,2023-03-29T15:51:12-03:00,.env.example,chore: add heroku db init workflow (#883),True,master ancestry
+cf4e9f071b76c3185ad35fb29ef4227cf6446729,2023-03-22T16:27:41-03:00,.env.example,feat: add competing proposals sidebar to proposal view  (#786),True,master ancestry
+125681e126a837b2caef24df05776484e3942159,2023-03-20T15:07:55-03:00,.env.example,chore: get avatars from forum (#829),True,master ancestry
+922f3edb14e85772d6126c6c3fd90b3b551b13cd,2023-02-27T15:56:02-03:00,.env.example,feat: new grants submit (#698),True,master ancestry
+5a3395001140f07ab9ab7b14549dde1e0492b682,2023-02-14T09:40:52-03:00,.env.example,feat: change subscribe endpoint (#725),True,master ancestry
+206fed2a6617faef0b2229d50d1424ae7e4b2ec8,2022-12-12T16:05:20-03:00,.env.example,feat: discord integration (#602),True,master ancestry
+9bd7d7fbc81f7642c50b8f7027bc3f6deda55478,2022-11-09T12:03:02-03:00,.env.example,fix: pending updates submit not working (#603),True,master ancestry
+c0b636ab26b79d2abe84e496bd312bc4b19df398,2022-11-03T10:37:46-03:00,.env.example,feat: fetch all comments from discourse (#595),True,master ancestry
+d5542bf4ac9ba02299c4fb3935d73d9831439f1b,2022-10-31T14:28:00-03:00,.env.example,feat: remove ipfs fetch on proposal creation (#586),True,master ancestry
+f745f3b98fb97957e08732e22ab7a093303bd3c4,2022-09-27T15:19:45-03:00,.env.example,Release 09-27-2022 (#541),False,other branch; not proof of production
+fc5979e81ce379c9bfff827a6dd25d9f09cd4ff2,2022-09-27T14:39:39-03:00,.env.example,feat: allow plazas as valid POIs (#536),True,master ancestry
+db031dfe443e37b22c76cc53ef713a193d6beaa6,2022-09-06T17:27:53+02:00,.env.example,Release 09-06-2022 (#500),False,other branch; not proof of production
+8bf6dfd00b193ddb636a4030fa0d2b58a33c5127,2022-09-05T12:29:54-03:00,.env.example,DCL Gatsby upgrade (#499),True,master ancestry
+2269838636cc16c24397614a2e628cae08c97189,2022-09-01T13:07:49-03:00,.env.example,chore: remove new relic and unused env vars (#496),True,master ancestry
+750f9cf0cae360f0a2663609eca8cfdd829c7152,2022-08-19T10:31:32-03:00,.env.example,Release 08-19-2022 (#479),False,other branch; not proof of production
+16c7b513c2bd72e3ad4cab439b49133d63c5eec9,2022-08-17T18:16:28-03:00,.env.example,chore: alchemy provider replaced by decentraland rpc provider (#474),False,other branch; not proof of production
+470be2e96c52163bc5337d1b9a53f41ac12af2f7,2022-08-17T15:33:08-03:00,.env.example,chore: alchemy provider replaced by decentraland rpc provider (#475),True,master ancestry
+053c161aca4ed1af5c06be5e0533d2700a08759c,2022-08-16T11:54:43-03:00,.env.example,feat: new home (#452),True,master ancestry
+0cbb17760fbd5c35e6018ea922a760f68080e7e9,2022-06-27T09:24:55-03:00,.env.example,Release 06-27-2022 (#390),False,other branch; not proof of production
+a45a117323caf7b9fb053b7b83aafc520c92d662,2022-06-24T12:37:16-03:00,.env.example,Rename admin addresses to debug addresses (#391),True,master ancestry
+98c1b68005628659e97b8e6ac332dbb6624210f4,2022-06-14T12:11:12-03:00,.env.example,Error handling improvements (#370),True,master ancestry
+9eed61575521eb4e659dfe87d727aa569951f3d2,2022-06-08T10:28:36-03:00,.env.example,Release 06-08-2022 (#357),False,other branch; not proof of production
+260cd3303ac5a716c3b73eace8de1a5ecd8eb538,2022-06-06T19:58:29-03:00,.env.example,Add env var to disable new relic locally (#354),True,master ancestry
+e355934438428b489a06df05c395289afd7a9c95,2022-06-06T13:13:17-03:00,.env.example,feat: proposal creation optimizations (#349),True,master ancestry
+d12b82b83148176820ad499c53d3114dfa69ae12,2022-06-06T09:51:53-03:00,.env.example,Release 06-06-2022 (#353),False,other branch; not proof of production
+20b2986fa67db1a95ca1ed36c08f32affa6e902c,2022-06-02T10:55:11-03:00,.env.example,Feat: Vesting section on enacted grants (#328) (#347),False,other branch; not proof of production
+0d76881c4fb1869f6177257c138f14e48a83614c,2022-06-01T18:16:51-03:00,.env.example,Add new relic (#344),True,master ancestry
+e0576e68bf41b45fd105f086900e05d2a65d0596,2022-06-01T17:32:47-03:00,.env.example,Feat: Vesting section on enacted grants (#328),True,master ancestry
+c96f1219dc0dcad0613d2694dbe054b9907db902,2022-06-01T10:57:49-03:00,.env.example,Release 05-31-2022 (#343),False,other branch; not proof of production
+0731a47e1902e6fdfe842157fdd08e7490a243e1,2022-05-24T15:38:32-03:00,.env.example,Delegation dashboard (#330),True,master ancestry
+0d387e3ca1151a925dce05ba53c889246a33b568,2022-04-26T15:50:49-03:00,.env.example,Feat: Delegation Banner (#262),False,other branch; not proof of production
+b2e103ebfd5e838c9ee9a39e6b8eae05d2c0ee45,2022-04-25T16:58:04-03:00,.env.example,Feat: Delegation Banner (#262),True,master ancestry
+1424bbcf54c92259e0ba6cde51b0cfd2671b42ce,2022-04-14T14:22:18-03:00,.env.example,fix: avatars not showing up on comments (#253),False,other branch; not proof of production
+142dc033fbbc9b7920d681bbe23322309b3f1d2b,2022-04-13T12:24:33-03:00,.env.example,fix: avatars not showing up on comments (#253),True,master ancestry
+c6f26a0cf2aa4346ea12c476d3e45f0e937b1ee4,2022-04-05T14:59:53-03:00,.env.example,Feat: Linked Wearables Category (#187),True,master ancestry
+f36a17e92b4a7cb487752c3a83159a32d3588b2e,2022-03-24T12:59:25-06:00,.env.example,Force grant tiers to be enforced (#207),True,master ancestry
+97ec7679890c9f470bbd31d5ab39d134c5dd7288,2022-02-11T14:37:30-06:00,.env.example,feat: transparency page v1 (#175),True,master ancestry
+4a5e4078cc92a815240e30f1378162458b1a0d44,2022-01-24T10:09:14-06:00,.env.example,Three stage proposals v1.1 (#161),True,master ancestry
+0de1a6a055ea47b3a7e83584f518aeffa4ececee,2022-01-24T12:30:00-03:00,.env.example,fix: add configuration,True,master ancestry
+4dc0bbbc3a3e2efc75b279e5aad5f2681017d82c,2022-01-19T08:06:17-06:00,.env.example,Suscribe to dao updates via email (#143),True,master ancestry
+b464671a7543a5ef9b1ea2b531ef3c4658d6a370,2021-12-09T11:41:25-06:00,.env.example,feat: customize grants thresholds and duration per tier (#139),True,master ancestry
+4eac5a6133747b01b6b201a92c9eb9338a7480ef,2021-12-09T11:40:16-06:00,.env.example,feat: discourse comments in proposal page (#140),True,master ancestry
+91ccabbda9a702f9796e97e9da7265fb76f6ee58,2021-12-09T09:26:55-06:00,.env.example,feat: Success page after proposal creation (#145),True,master ancestry
+1656d27889ce6b44ed227481870fb00ff0f10239,2021-08-13T19:28:40+02:00,.env.example,chore: change snapshot hub domain,True,master ancestry
+4895edfa2999f017d2ddfe89b73217db57a89d16,2021-07-16T20:53:54-03:00,.env.example,feat: ff update + delegation + ens,True,master ancestry
+7a914bde4495ac718f2f7de9bcc9cfbe97304123,2021-07-07T13:26:09-03:00,.env.example,fix: get snapshot votes,True,master ancestry
+8daa5752ab83719fd763a21bd180217426fde06b,2021-06-17T12:26:14-03:00,.env.example,feat: add minimum vp to pass,True,master ancestry
+1b4afe14397ff9f23623fab5d33f5e371a8c486f,2021-06-04T16:51:28-03:00,.env.example,docs: add comments to .env,True,master ancestry
+bca408730f7e8bec80040e96af1f8a7f92996adf,2021-05-18T13:33:51-03:00,.env.example,feat: snapshot implementation,True,master ancestry
+6ace01091307207983f047b99e31968dc2ef8c02,2020-09-10T10:10:19-03:00,.env.example,feat: new titles,True,master ancestry
+5dc95b1b60c5f50a0022ddd8bb5baccfcf6fd69a,2020-09-08T12:21:24-03:00,.env.example,chore: add deploy script,True,master ancestry
+6b2f17159435f7f9959f5202a456f8cf09833222,2020-09-07T18:45:32-03:00,.env.example,chore: upgrade aragon api,True,master ancestry
+031199d74f02f74b364e2ea5bfd39b634456fe90,2020-09-02T16:51:33-03:00,.env.example,feat: HomePage,True,master ancestry
+d8682756d0ed927adc791330a0d3bc57623e838b,2020-08-27T10:51:09-03:00,.env.example,feat: initial commit,True,master ancestry
+8e7ed7d8a74c99f2f791e870da4a9454471c83b4,2022-10-10T09:40:28-03:00,.github/workflows/deploy.yml,chore: update master build workflow + service name (#566),True,master ancestry
+7f8ce8c416134fbe10180fdbf756b10b4578590a,2022-09-19T13:38:22-03:00,.github/workflows/deploy.yml,Release 09-19-2022 (#523),False,other branch; not proof of production
+34dafe6ad2d9d430a8e21b759d8227c266f1b93c,2022-09-13T16:28:22-03:00,.github/workflows/deploy.yml,chore: add action to deploy manually (#514),True,master ancestry

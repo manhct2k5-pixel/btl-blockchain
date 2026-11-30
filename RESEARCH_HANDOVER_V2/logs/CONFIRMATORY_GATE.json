@@ -1,0 +1,7 @@
+{
+  "eligible_behavioral_configurations": 0,
+  "new_confirmatory_QC1_ABM_runs": 0,
+  "status": "not_run_gate_failed",
+  "reason": "Do not continue mass QC1 simulations without validated behavioral model and verified temporal scope",
+  "no_pristine_holdout": true
+}

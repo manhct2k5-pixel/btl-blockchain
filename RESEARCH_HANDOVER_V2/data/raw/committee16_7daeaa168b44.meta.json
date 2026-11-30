@@ -1,0 +1,11 @@
+{
+  "url": "https://decentraland.org/blog/project-updates/dao-committee-report-16-2",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:32.844902+00:00",
+  "http_status": 200,
+  "sha256": "951405e31e181430384da87a901d9b627db6633ab0db2bee3fdee79fc91ed2ac",
+  "raw_file": "data/raw/committee16_7daeaa168b44.body",
+  "link_header": null,
+  "attempt": 0
+}

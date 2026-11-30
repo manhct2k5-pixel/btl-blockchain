@@ -1,0 +1,86 @@
+{
+  "fold": {
+    "name": "F1",
+    "train_end": "2022-01-01",
+    "select_end": "2023-01-01",
+    "test_end": "2024-01-01"
+  },
+  "model": "V1",
+  "development_n": 287,
+  "selection_n": 686,
+  "test_n": 439,
+  "model_source_sha256": "58f874f3dbdf8d34d8ad81ea6ac3d068e061a19ca3f89ff40cec009949eefdc1",
+  "selection_grid": [],
+  "tested_candidates": [
+    {
+      "config_id": 0,
+      "config": {},
+      "selection_pass": false,
+      "diagnostic_test_pass": false,
+      "summary": {
+        "MH1": {
+          "mean": 0.9977220956719816,
+          "ci_low": 0.9977220956719816,
+          "ci_high": 0.9977220956719816,
+          "passed": false,
+          "n": 198
+        },
+        "MH2": {
+          "mean": 0.5191205908745772,
+          "ci_low": 0.5130273303912449,
+          "ci_high": 0.5252138513579094,
+          "passed": false,
+          "n": 198
+        },
+        "MH3": {
+          "mean": 0.1617542164239203,
+          "ci_low": 0.15862426225566326,
+          "ci_high": 0.16488417059217733,
+          "passed": false,
+          "n": 198
+        },
+        "MH4": {
+          "mean": 0.9932008007178851,
+          "ci_low": 0.9931617040787841,
+          "ci_high": 0.993239897356986,
+          "passed": false,
+          "n": 198
+        },
+        "MH5": {
+          "mean": 0.19361036331423578,
+          "ci_low": 0.19096572497044056,
+          "ci_high": 0.196255001658031,
+          "passed": false,
+          "n": 198
+        },
+        "MH6": {
+          "mean": 0.20137594625066152,
+          "ci_low": 0.19875127019317196,
+          "ci_high": 0.20400062230815108,
+          "passed": false,
+          "n": 198
+        },
+        "MH7": {
+          "mean": 7.951825951825953,
+          "ci_low": 7.8249939913024384,
+          "ci_high": 8.078657912349467,
+          "passed": false,
+          "n": 198
+        }
+      },
+      "selected_by_development": true,
+      "validation_seeds": 198,
+      "pilot_max_normalized_halfwidth": 0.44485715207172344,
+      "precision_target": 0.1
+    }
+  ],
+  "selection_seed_count": 10,
+  "test_seed_count": "precision pilot determined, min 50",
+  "selection_successful_runs": 0,
+  "test_successful_runs": 198,
+  "failed_runs": 0,
+  "precision_pilot_successful_runs": 10,
+  "untouched_confirmatory_holdout": false,
+  "metadata_conditioning": "type/start/retrospectively stored threshold",
+  "fit_basis": "nested temporal selection; online features use only closed observations; no test-based hyperparameter selection"
+}

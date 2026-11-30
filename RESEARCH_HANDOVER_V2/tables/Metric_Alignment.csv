@@ -1,0 +1,2 @@
+﻿metric,V1,V2,old_v1_unchanged,criterion
+MH6,Historical withdrawal-only on nonmissing whale subset versus synthetic withdrawal-or-switch owner rate,Largest participating wallet >=.1 share; withdrawal-only outcome change; denominator all eligible binary positive-total proposals,True,0.05

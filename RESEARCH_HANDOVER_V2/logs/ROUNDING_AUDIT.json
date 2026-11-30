@@ -1,0 +1,10 @@
+{
+  "observed_B_cases": 133,
+  "observed_rounding_changes": 0,
+  "verified_POI_forecasts": 246762,
+  "forecast_rounding_changes": 0,
+  "observed_withdrawal_rounding_changes": 0,
+  "potential_forecast_withdrawal_rounding_boundaries": 0,
+  "exact_QC1_breakpoints_scope": "Counterfactual user-specified raw threshold mechanism; not rounded production-code breakpoints",
+  "source_mechanism_and_counterfactual_distinguished": true
+}

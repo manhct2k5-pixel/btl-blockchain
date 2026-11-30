@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "V1_handover_files_preserved": 1122,
+  "V1_archives_preserved": true,
+  "completed_feature_rows_checked": 1758,
+  "model_fold_configs_recomputed": 16,
+  "forecast_rows_recomputed": 3172,
+  "model_batches": 16,
+  "metric_tolerance_relative": 1e-12,
+  "metric_tolerance_absolute": 1e-08,
+  "final_tests": {
+    "passed": 37,
+    "failed": 0,
+    "scope": "New V2 and related QC1 invariant tests; V1 full certificate remains historical",
+    "source_hashes": {
+      "tests\\test_qc1_v2.py": "cacd569c13825e544993061c69f9ef56200f708d30e39d4a0c6700299b3d7c53",
+      "tests\\test_qc1_research.py": "8b80cb1fc010dac08cfd7be4478039be87e990bc1a961a7dd8d5cfdd2990bf23"
+    }
+  },
+  "registry_classification_before_replay": true
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repositories/285420045/deployments?per_page=100&page=12",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:42.591348+00:00",
+  "http_status": 200,
+  "sha256": "562c0c24d8119e20510bda8b0259df7c7c944407b23baf5db410f96e9ae31613",
+  "raw_file": "data/raw/deployments_1b11e6b9bbe8.body",
+  "link_header": "<https://api.github.com/repositories/285420045/deployments?per_page=100&page=11>; rel=\"prev\", <https://api.github.com/repositories/285420045/deployments?per_page=100&page=13>; rel=\"next\", <https://api.github.com/repositories/285420045/deployments?per_page=100&page=34>; rel=\"last\", <https://api.github.com/repositories/285420045/deployments?per_page=100&page=1>; rel=\"first\"",
+  "attempt": 0
+}

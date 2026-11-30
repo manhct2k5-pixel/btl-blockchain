@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-12-01T04:10:37.822909+00:00",
+  "registry_sha256": "8f9ad2216384cbe14252ed8913fa372bdb4e0d1d5b941c06ef81639d31d39de6",
+  "selected_before_replay": true,
+  "A_rules": 0,
+  "B_rules": 3,
+  "poi_confirmation_post": 10,
+  "poi_confirmation_timestamp": "2025-04-11T03:07:40.822Z",
+  "source_history_fix": "The 2025 Yes/No/Invalid commit belongs to an unmerged branch; no V1 master-history omission established",
+  "poll_exclusion": "Policy promotion threshold is not synonymous with acceptance; exclude from B QC1",
+  "classification_unchanged": true,
+  "semantics_annotation_corrected_after_initial_replay": true
+}

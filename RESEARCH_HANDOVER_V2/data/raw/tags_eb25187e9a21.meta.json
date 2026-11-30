@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repositories/285420045/tags?per_page=100&page=2",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:58.573355+00:00",
+  "http_status": 200,
+  "sha256": "d01be1f0224ce54db9278223e1c660e11f105aa60c135c204e766daeb22a5de2",
+  "raw_file": "data/raw/tags_eb25187e9a21.body",
+  "link_header": "<https://api.github.com/repositories/285420045/tags?per_page=100&page=1>; rel=\"prev\", <https://api.github.com/repositories/285420045/tags?per_page=100&page=1>; rel=\"first\"",
+  "attempt": 0
+}

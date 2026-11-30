@@ -1,0 +1,52 @@
+{
+  "source_commit": "593121078e093e1b30aaddd3b59897d29fb7b23a",
+  "contract_addresses": {
+    "INBOX": "0x0741ab50b28ed40ed81acc1867cf4d57004c29b6",
+    "COMMUNITY": "0x2aa9074caa11e30838caf681d34b981ffd025a8b",
+    "SAB": "0x41e83d829459f99bf4ee2e26d0d79748fb16b94f",
+    "POI": "0x0ef15a1c7a49429a36cb46d4da8c53119242b54e",
+    "Catalyst": "0x4a2f10076101650f40342885b99b6b101d83c486",
+    "BanName": "0x0c4c90a4f29872a2e9ef4c4be3d419792bca9a36",
+    "Tokens": "0xb43504e5381ec9941cead3d74377cb63cba3b901",
+    "Finance": "0x08cde5fec827ecad8c2ef0ed5b895ab38409dd43",
+    "Agent": "0x9a6ebe7e2a7722f8200d0ffb63a1f6406a0d7dce",
+    "Delay": "0x4c0071d31cc9aecb8748c686b56cdb0a2cb08b21"
+  },
+  "block_probe": "0xb077c8",
+  "probes": [
+    {
+      "url": "https://ethereum-rpc.publicnode.com",
+      "response": [
+        {
+          "error": {
+            "code": 4444,
+            "message": "pruned history unavailable: requested 11565000, earliest available 15500000"
+          },
+          "id": 1,
+          "jsonrpc": "2.0"
+        },
+        {
+          "jsonrpc": "2.0",
+          "error": {
+            "code": -32602,
+            "message": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+          },
+          "id": 2
+        },
+        {
+          "id": 3,
+          "jsonrpc": "2.0",
+          "result": "0xde4f6347cf5624270c69400399cd74f60ebda85ad43086c86cfbb6b81aa46abd"
+        }
+      ],
+      "status": "retained_for_inspection"
+    },
+    {
+      "url": "https://eth.llamarpc.com",
+      "status": "unavailable"
+    }
+  ],
+  "transaction_or_vote_sent": false,
+  "historical_voter_records_recovered": false,
+  "note": "Aragon vote semantics differ from Snapshot absolute Yes quorum. No fabricated 2020 ballots."
+}

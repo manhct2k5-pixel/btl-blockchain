@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repos/decentraland/governance/tags?per_page=100",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:33.548086+00:00",
+  "http_status": 200,
+  "sha256": "42e3c206a0634c7f4defa4fa1ef7b2164734246a4a7d047a48c301df7ffe289c",
+  "raw_file": "data/raw/tags_6947c465b19d.body",
+  "link_header": "<https://api.github.com/repositories/285420045/tags?per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/285420045/tags?per_page=100&page=2>; rel=\"last\"",
+  "attempt": 0
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repos/decentraland/governance/deployments?per_page=100",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:33.541488+00:00",
+  "http_status": 200,
+  "sha256": "8d36dde2b3a8611110acaecd9181dd4c9282191b4379f29fcfbfa4c547a6a5f3",
+  "raw_file": "data/raw/deployments_2220b83bafe1.body",
+  "link_header": "<https://api.github.com/repositories/285420045/deployments?per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/285420045/deployments?per_page=100&page=34>; rel=\"last\"",
+  "attempt": 0
+}

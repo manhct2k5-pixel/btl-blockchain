@@ -1,0 +1,11 @@
+{
+  "url": "https://docs.decentraland.org/dao/dao-userguide",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:32.569662+00:00",
+  "http_status": 200,
+  "sha256": "c13327f2d80862ed390afdd8c7a49431ecba8fe36a866383328b8484469012e8",
+  "raw_file": "data/raw/userguide_a151cf9e0e3b.body",
+  "link_header": null,
+  "attempt": 0
+}

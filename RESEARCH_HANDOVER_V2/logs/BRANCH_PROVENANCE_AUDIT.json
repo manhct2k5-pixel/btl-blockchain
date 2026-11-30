@@ -1,0 +1,14 @@
+{
+  "master_head": "aa222fd21e60265901a075d5a4cb8ee0f73074f2",
+  "investigated_2025_commit": "8aa5fa449395e7d88df69b86c2542e1b18aab4cf",
+  "ancestor_of_master": false,
+  "branches_containing_commit": [
+    "  origin/fix-poll-invalid-option-outcome"
+  ],
+  "V1_outcome_commits": 9,
+  "master_outcome_commits": 9,
+  "master_commits_absent_from_V1": [],
+  "earlier_annotation_corrected": true,
+  "rule_classification_unchanged": true,
+  "note": "Original lock retained for transparency; source branch annotation did not select the B sample."
+}

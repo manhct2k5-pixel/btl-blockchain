@@ -1,0 +1,11 @@
+{
+  "url": "https://web.archive.org/cdx/search/cdx?url=governance.decentraland.org/&output=json&filter=statuscode:200&filter=mimetype:text/html&from=2020&to=2020&collapse=timestamp:6",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:34.307596+00:00",
+  "http_status": 200,
+  "sha256": "daab40f9b830480beb02ac3e12780a151789f65d9ddde81f5a1c0868d1b90190",
+  "raw_file": "data/raw/archive2020_9914aa7979ec.body",
+  "link_header": null,
+  "attempt": 0
+}

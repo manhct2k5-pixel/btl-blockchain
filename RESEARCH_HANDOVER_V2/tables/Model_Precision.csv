@@ -1,0 +1,17 @@
+﻿fold,model,config,validation_seeds,pilot_max_normalized_halfwidth,final_max_normalized_halfwidth,target,precision_achieved,note
+F1,M0-A,0,80,0.2812978326033065,0.09176473852390732,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F1,M0-B,8,99,0.3138008694531467,0.07733980139618471,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F1,M0-C,22,127,0.3553520978613769,0.06782721989925841,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F1,V1,0,198,0.44485715207172344,0.06259908336514075,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F2,M0-A,0,144,0.3784261121860234,0.09772293092118467,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F2,M0-B,2,142,0.3763612571263729,0.06814210987496058,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F2,M0-C,5,159,0.3982071583027883,0.07264639604650999,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F2,V1,0,130,0.35966331621985237,0.09029005436537507,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F3,M0-A,2,790,0.8887118429236309,0.06377010194847654,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F3,M0-B,7,860,0.9272711141170314,0.06204660349503177,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F3,M0-C,3,674,0.8204290183886578,0.07433410328139711,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F3,V1,0,682,0.8255391831413205,0.07106443555447206,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F4,M0-A,0,2847,1.6872829024126024,0.057506657840019626,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F4,M0-B,2,2010,1.417683107577878,0.08114689490136828,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F4,M0-C,5,1663,1.2893217865566424,0.08976554325712871,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation
+F4,V1,0,2528,1.5896820133074223,0.07522220807067215,0.1,True,Fixed final N from pilot; pilot excluded; unmet precision never counts as evidence of successful validation

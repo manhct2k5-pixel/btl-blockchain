@@ -1,0 +1,10 @@
+{
+  "successful_selection_runs": 1480,
+  "successful_test_runs": 13133,
+  "failed_runs": 0,
+  "successful_precision_pilot_runs": 160,
+  "eligible_model_fold_configurations": 0,
+  "no_fresh_holdout": true,
+  "calibration_method": "Pattern-oriented simulated method of moments over fixed finite grids",
+  "inferential_limit": "Intervals quantify simulation seed uncertainty; do not include all observed-sample or ownership uncertainty"
+}

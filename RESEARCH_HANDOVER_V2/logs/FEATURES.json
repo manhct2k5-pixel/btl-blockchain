@@ -1,0 +1,8 @@
+{
+  "targets": 1758,
+  "maximum_risk_set": 4160,
+  "no_current_ballots_in_features": true,
+  "all_history_closed_before_start": true,
+  "eligible_population_unknown": true,
+  "prequential_updates": "Previously closed observed proposals update state; hyperparameters frozen in test"
+}

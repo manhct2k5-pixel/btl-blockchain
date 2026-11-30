@@ -1,0 +1,10 @@
+{
+  "eligible_cards": 1782,
+  "grades": {
+    "C": 1649,
+    "B": 133
+  },
+  "zero_threshold": 86,
+  "V1_raw_unchanged": true,
+  "definition_locked_before_validation": true
+}

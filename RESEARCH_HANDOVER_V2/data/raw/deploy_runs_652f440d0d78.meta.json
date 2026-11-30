@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repos/decentraland/governance/actions/workflows/deploy.yml/runs?per_page=100",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:34.223994+00:00",
+  "http_status": 200,
+  "sha256": "06002c8c49e4d16a3b766e4e2f486a69344aa7b6467bc4d5ec1c3706b3523293",
+  "raw_file": "data/raw/deploy_runs_652f440d0d78.body",
+  "link_header": null,
+  "attempt": 0
+}

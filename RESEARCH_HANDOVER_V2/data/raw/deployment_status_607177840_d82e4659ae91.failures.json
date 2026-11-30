@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://api.github.com/repos/decentraland/governance/deployments/607177840/statuses?per_page=100",
+    "method": "GET",
+    "payload": null,
+    "retrieved_utc": "2026-12-01T04:05:19.819845+00:00",
+    "http_status": 429,
+    "sha256": "81f520b618012a0475df0e95fa57329e6cb5625ab65f3f2323e2ea893375295a",
+    "raw_file": "data/raw/deployment_status_607177840_d82e4659ae91.body",
+    "link_header": null,
+    "attempt": 0
+  },
+  {
+    "url": "https://api.github.com/repos/decentraland/governance/deployments/607177840/statuses?per_page=100",
+    "method": "GET",
+    "payload": null,
+    "retrieved_utc": "2026-12-01T04:05:20.984267+00:00",
+    "http_status": 429,
+    "sha256": "81f520b618012a0475df0e95fa57329e6cb5625ab65f3f2323e2ea893375295a",
+    "raw_file": "data/raw/deployment_status_607177840_d82e4659ae91.body",
+    "link_header": null,
+    "attempt": 1
+  },
+  {
+    "url": "https://api.github.com/repos/decentraland/governance/deployments/607177840/statuses?per_page=100",
+    "method": "GET",
+    "payload": null,
+    "retrieved_utc": "2026-12-01T04:05:23.162032+00:00",
+    "http_status": 429,
+    "sha256": "81f520b618012a0475df0e95fa57329e6cb5625ab65f3f2323e2ea893375295a",
+    "raw_file": "data/raw/deployment_status_607177840_d82e4659ae91.body",
+    "link_header": null,
+    "attempt": 2
+  }
+]

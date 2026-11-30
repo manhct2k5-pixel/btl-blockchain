@@ -1,0 +1,11 @@
+{
+  "url": "https://docs.decentraland.org/dao/dao/what-can-you-do-with-the-dao",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:33.793829+00:00",
+  "http_status": 200,
+  "sha256": "5463be9c774efbf40de8878e96e67de72db514e474cdb78db0b11aa030d21990",
+  "raw_file": "data/raw/governance_docs_dfc91b3433f7.body",
+  "link_header": null,
+  "attempt": 0
+}

@@ -1,0 +1,11 @@
+{
+  "failed_orchestration_launches": 1,
+  "successful_simulation_runs_before_failure": 0,
+  "error": "EOFError when validation launched before feature gzip serialization completed",
+  "correction": "Wait for FEATURES completion marker; future builds use temporary file and atomic rename",
+  "statistical_results_discarded": 0,
+  "aborted_for_scientific_correction": 1,
+  "correction_MH6": "positive-total denominator now applied to observed and simulated proposals, including NaN exclusion",
+  "superseded_results": "data/development_model_runs_precheck",
+  "completed_superseded_batches": 11
+}

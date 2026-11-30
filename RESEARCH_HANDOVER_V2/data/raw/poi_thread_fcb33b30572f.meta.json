@@ -1,0 +1,11 @@
+{
+  "url": "https://forum.decentraland.org/t/24018.json",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:32.757125+00:00",
+  "http_status": 200,
+  "sha256": "a75d74bebc7829ec7a5667963abddd9d35ab79a4149c31eb3401d8b2035f29a4",
+  "raw_file": "data/raw/poi_thread_fcb33b30572f.body",
+  "link_header": null,
+  "attempt": 0
+}

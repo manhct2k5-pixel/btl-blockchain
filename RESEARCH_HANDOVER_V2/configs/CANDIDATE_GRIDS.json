@@ -1,0 +1,239 @@
+{
+  "registered_utc": "2026-12-01T04:23:12.712575+00:00",
+  "grids": {
+    "M0-A": [
+      {
+        "lookback": 365
+      },
+      {
+        "lookback": 730
+      },
+      {
+        "lookback": 10000
+      }
+    ],
+    "M0-B": [
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.1
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.3
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.6
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.0
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.4
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.1
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.3
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.6
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.0
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.4
+      }
+    ],
+    "M0-C": [
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.3,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.3,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.3,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.3,
+        "half_life": 365,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.6,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.6,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.6,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 0.6,
+        "half_life": 365,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.4,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.4,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.4,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 5,
+        "scale": 1.4,
+        "half_life": 365,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.3,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.3,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.3,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.3,
+        "half_life": 365,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.6,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.6,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.6,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 0.6,
+        "half_life": 365,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.4,
+        "half_life": 90,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.4,
+        "half_life": 90,
+        "adaptation": 0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.4,
+        "half_life": 365,
+        "adaptation": -0.5
+      },
+      {
+        "lookback": 365,
+        "prior": 20,
+        "scale": 1.4,
+        "half_life": 365,
+        "adaptation": 0.5
+      }
+    ]
+  },
+  "rationale": "Broad participation log-odds calibration for the observed-wallet risk set; selected by patterns, never QC1 outcome"
+}

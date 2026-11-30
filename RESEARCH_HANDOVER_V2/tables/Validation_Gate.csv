@@ -1,0 +1,13 @@
+﻿fold,model,config,selection_pass,test_pass,eligible_for_confirmation
+F1,M0-A,0,False,False,False
+F1,M0-B,8,False,False,False
+F1,M0-C,22,False,False,False
+F2,M0-A,0,False,False,False
+F2,M0-B,2,False,False,False
+F2,M0-C,5,False,False,False
+F3,M0-A,2,False,False,False
+F3,M0-B,7,False,False,False
+F3,M0-C,3,False,False,False
+F4,M0-A,0,False,False,False
+F4,M0-B,2,False,False,False
+F4,M0-C,5,False,False,False

@@ -1,0 +1,391 @@
+{
+  "all_equal": true,
+  "checks": 48,
+  "details": [
+    {
+      "fold": "F1",
+      "model": "M0-A",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.35763097949886113,
+      "saved_KS_D": 0.357630979498861
+    },
+    {
+      "fold": "F1",
+      "model": "M0-A",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.35307517084282464,
+      "saved_KS_D": 0.3530751708428246
+    },
+    {
+      "fold": "F1",
+      "model": "M0-A",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.33940774487471526,
+      "saved_KS_D": 0.3394077448747152
+    },
+    {
+      "fold": "F1",
+      "model": "M0-B",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.14123006833712984,
+      "saved_KS_D": 0.1412300683371298
+    },
+    {
+      "fold": "F1",
+      "model": "M0-B",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2733485193621868,
+      "saved_KS_D": 0.2733485193621868
+    },
+    {
+      "fold": "F1",
+      "model": "M0-B",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.7175398633257403,
+      "saved_KS_D": 0.7175398633257403
+    },
+    {
+      "fold": "F1",
+      "model": "M0-C",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.10706150341685652,
+      "saved_KS_D": 0.1070615034168565
+    },
+    {
+      "fold": "F1",
+      "model": "M0-C",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2596810933940774,
+      "saved_KS_D": 0.2596810933940774
+    },
+    {
+      "fold": "F1",
+      "model": "M0-C",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.7676537585421412,
+      "saved_KS_D": 0.7676537585421412
+    },
+    {
+      "fold": "F1",
+      "model": "V1",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.9977220956719818,
+      "saved_KS_D": 0.9977220956719818
+    },
+    {
+      "fold": "F1",
+      "model": "V1",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.5512528473804099,
+      "saved_KS_D": 0.55125284738041
+    },
+    {
+      "fold": "F1",
+      "model": "V1",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.9931662870159453,
+      "saved_KS_D": 0.9931662870159452
+    },
+    {
+      "fold": "F2",
+      "model": "M0-A",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.1769911504424779,
+      "saved_KS_D": 0.1769911504424778
+    },
+    {
+      "fold": "F2",
+      "model": "M0-A",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.32743362831858414,
+      "saved_KS_D": 0.3274336283185841
+    },
+    {
+      "fold": "F2",
+      "model": "M0-A",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.40265486725663713,
+      "saved_KS_D": 0.4026548672566372
+    },
+    {
+      "fold": "F2",
+      "model": "M0-B",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.11504424778761069,
+      "saved_KS_D": 0.1150442477876106
+    },
+    {
+      "fold": "F2",
+      "model": "M0-B",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.0663716814159292,
+      "saved_KS_D": 0.0663716814159292
+    },
+    {
+      "fold": "F2",
+      "model": "M0-B",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.5,
+      "saved_KS_D": 0.5
+    },
+    {
+      "fold": "F2",
+      "model": "M0-C",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.10176991150442477,
+      "saved_KS_D": 0.1017699115044247
+    },
+    {
+      "fold": "F2",
+      "model": "M0-C",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.0619469026548673,
+      "saved_KS_D": 0.0619469026548672
+    },
+    {
+      "fold": "F2",
+      "model": "M0-C",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.48672566371681414,
+      "saved_KS_D": 0.4867256637168141
+    },
+    {
+      "fold": "F2",
+      "model": "V1",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.915929203539823,
+      "saved_KS_D": 0.915929203539823
+    },
+    {
+      "fold": "F2",
+      "model": "V1",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2654867256637169,
+      "saved_KS_D": 0.2654867256637168
+    },
+    {
+      "fold": "F2",
+      "model": "V1",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.7079646017699115,
+      "saved_KS_D": 0.7079646017699115
+    },
+    {
+      "fold": "F3",
+      "model": "M0-A",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.25,
+      "saved_KS_D": 0.25
+    },
+    {
+      "fold": "F3",
+      "model": "M0-A",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2403846153846153,
+      "saved_KS_D": 0.2403846153846154
+    },
+    {
+      "fold": "F3",
+      "model": "M0-A",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2980769230769231,
+      "saved_KS_D": 0.2980769230769231
+    },
+    {
+      "fold": "F3",
+      "model": "M0-B",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.2596153846153846,
+      "saved_KS_D": 0.2596153846153846
+    },
+    {
+      "fold": "F3",
+      "model": "M0-B",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.3942307692307693,
+      "saved_KS_D": 0.3942307692307692
+    },
+    {
+      "fold": "F3",
+      "model": "M0-B",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.25,
+      "saved_KS_D": 0.25
+    },
+    {
+      "fold": "F3",
+      "model": "M0-C",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.23076923076923084,
+      "saved_KS_D": 0.2307692307692307
+    },
+    {
+      "fold": "F3",
+      "model": "M0-C",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.34615384615384615,
+      "saved_KS_D": 0.3461538461538461
+    },
+    {
+      "fold": "F3",
+      "model": "M0-C",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.13461538461538458,
+      "saved_KS_D": 0.1346153846153846
+    },
+    {
+      "fold": "F3",
+      "model": "V1",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.27884615384615385,
+      "saved_KS_D": 0.2788461538461538
+    },
+    {
+      "fold": "F3",
+      "model": "V1",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.28846153846153844,
+      "saved_KS_D": 0.2884615384615384
+    },
+    {
+      "fold": "F3",
+      "model": "V1",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.7211538461538461,
+      "saved_KS_D": 0.7211538461538461
+    },
+    {
+      "fold": "F4",
+      "model": "M0-A",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.29166666666666663,
+      "saved_KS_D": 0.2916666666666667
+    },
+    {
+      "fold": "F4",
+      "model": "M0-A",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.08333333333333331,
+      "saved_KS_D": 0.0833333333333333
+    },
+    {
+      "fold": "F4",
+      "model": "M0-A",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.29166666666666663,
+      "saved_KS_D": 0.2916666666666667
+    },
+    {
+      "fold": "F4",
+      "model": "M0-B",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.41666666666666674,
+      "saved_KS_D": 0.4166666666666667
+    },
+    {
+      "fold": "F4",
+      "model": "M0-B",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.16666666666666663,
+      "saved_KS_D": 0.1666666666666666
+    },
+    {
+      "fold": "F4",
+      "model": "M0-B",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.375,
+      "saved_KS_D": 0.375
+    },
+    {
+      "fold": "F4",
+      "model": "M0-C",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.45833333333333337,
+      "saved_KS_D": 0.4583333333333333
+    },
+    {
+      "fold": "F4",
+      "model": "M0-C",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.16666666666666663,
+      "saved_KS_D": 0.1666666666666666
+    },
+    {
+      "fold": "F4",
+      "model": "M0-C",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.375,
+      "saved_KS_D": 0.375
+    },
+    {
+      "fold": "F4",
+      "model": "V1",
+      "metric": "MH1",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.45833333333333337,
+      "saved_KS_D": 0.4583333333333333
+    },
+    {
+      "fold": "F4",
+      "model": "V1",
+      "metric": "MH2",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.25,
+      "saved_KS_D": 0.25
+    },
+    {
+      "fold": "F4",
+      "model": "V1",
+      "metric": "MH4",
+      "seed": 3000000,
+      "independent_ECDF_D": 0.9166666666666666,
+      "saved_KS_D": 0.9166666666666666
+    }
+  ],
+  "note": "SciPy may warn when exact p-value computation falls back to asymptotic. V2 uses D only, not that p-value; independent ECDF confirms D."
+}

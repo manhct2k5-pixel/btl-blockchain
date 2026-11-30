@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repos/decentraland/governance/releases?per_page=100",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:33.606320+00:00",
+  "http_status": 200,
+  "sha256": "05990098cfe9aff5f07b398115b5b81949a925c6428055a91fd39bbddd31a1a1",
+  "raw_file": "data/raw/releases_7fb34b4f3531.body",
+  "link_header": "<https://api.github.com/repositories/285420045/releases?per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/285420045/releases?per_page=100&page=2>; rel=\"last\"",
+  "attempt": 0
+}

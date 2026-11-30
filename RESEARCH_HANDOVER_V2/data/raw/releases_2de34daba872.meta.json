@@ -1,0 +1,11 @@
+{
+  "url": "https://api.github.com/repositories/285420045/releases?per_page=100&page=2",
+  "method": "GET",
+  "payload": null,
+  "retrieved_utc": "2026-12-01T04:04:57.999985+00:00",
+  "http_status": 200,
+  "sha256": "ec7433d24d8f38ea0536fedff17673e0bbeeb9d71ee06d09623041ad13ff89dc",
+  "raw_file": "data/raw/releases_2de34daba872.body",
+  "link_header": "<https://api.github.com/repositories/285420045/releases?per_page=100&page=1>; rel=\"prev\", <https://api.github.com/repositories/285420045/releases?per_page=100&page=1>; rel=\"first\"",
+  "attempt": 0
+}

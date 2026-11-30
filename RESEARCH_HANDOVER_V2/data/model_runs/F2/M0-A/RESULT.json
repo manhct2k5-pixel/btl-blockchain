@@ -1,0 +1,266 @@
+{
+  "fold": {
+    "name": "F2",
+    "train_end": "2023-01-01",
+    "select_end": "2024-01-01",
+    "test_end": "2025-01-01"
+  },
+  "model": "M0-A",
+  "development_n": 968,
+  "selection_n": 439,
+  "test_n": 226,
+  "model_source_sha256": "58f874f3dbdf8d34d8ad81ea6ac3d068e061a19ca3f89ff40cec009949eefdc1",
+  "selection_grid": [
+    {
+      "config_id": 0,
+      "config": {
+        "lookback": 365
+      },
+      "objective": 4.320168341818061,
+      "selection_pass": false,
+      "summary": {
+        "MH1": {
+          "mean": 0.344874715261959,
+          "ci_low": 0.3373797353841651,
+          "ci_high": 0.3523696951397529,
+          "passed": false,
+          "n": 10
+        },
+        "MH2": {
+          "mean": 0.36059225512528476,
+          "ci_low": 0.347992314598254,
+          "ci_high": 0.3731921956523155,
+          "passed": false,
+          "n": 10
+        },
+        "MH3": {
+          "mean": 0.12414578587699317,
+          "ci_low": 0.11454377905859942,
+          "ci_high": 0.13374779269538692,
+          "passed": false,
+          "n": 10
+        },
+        "MH4": {
+          "mean": 0.3138952164009111,
+          "ci_low": 0.3040041239740837,
+          "ci_high": 0.3237863088277385,
+          "passed": false,
+          "n": 10
+        },
+        "MH5": {
+          "mean": 0.058769931662870166,
+          "ci_low": 0.04692430823914883,
+          "ci_high": 0.07061555508659151,
+          "passed": false,
+          "n": 10
+        },
+        "MH6": {
+          "mean": 0.012300683371298402,
+          "ci_low": 0.005045733362730369,
+          "ci_high": 0.019555633379866433,
+          "passed": true,
+          "n": 10
+        },
+        "MH7": {
+          "mean": 3.4126577126577127,
+          "ci_low": 3.044203945697739,
+          "ci_high": 3.781111479617686,
+          "passed": false,
+          "n": 10
+        }
+      }
+    },
+    {
+      "config_id": 1,
+      "config": {
+        "lookback": 730
+      },
+      "objective": 14.49560714812678,
+      "selection_pass": false,
+      "summary": {
+        "MH1": {
+          "mean": 0.4835990888382688,
+          "ci_low": 0.47172237285378305,
+          "ci_high": 0.49547580482275455,
+          "passed": false,
+          "n": 10
+        },
+        "MH2": {
+          "mean": 0.4964500057207643,
+          "ci_low": 0.48376125813017185,
+          "ci_high": 0.5091387533113568,
+          "passed": false,
+          "n": 10
+        },
+        "MH3": {
+          "mean": 0.27995444191343966,
+          "ci_low": 0.266485321183723,
+          "ci_high": 0.29342356264315633,
+          "passed": false,
+          "n": 10
+        },
+        "MH4": {
+          "mean": 0.5127562642369021,
+          "ci_low": 0.492777443617378,
+          "ci_high": 0.5327350848564263,
+          "passed": false,
+          "n": 10
+        },
+        "MH5": {
+          "mean": 0.09088838268792712,
+          "ci_low": 0.07804722869888275,
+          "ci_high": 0.10372953667697149,
+          "passed": false,
+          "n": 10
+        },
+        "MH6": {
+          "mean": 0.038582914677400895,
+          "ci_low": 0.02521844669788175,
+          "ci_high": 0.05194738265692004,
+          "passed": false,
+          "n": 10
+        },
+        "MH7": {
+          "mean": 7.466992266992267,
+          "ci_low": 6.719895094572583,
+          "ci_high": 8.21408943941195,
+          "passed": false,
+          "n": 10
+        }
+      }
+    },
+    {
+      "config_id": 2,
+      "config": {
+        "lookback": 10000
+      },
+      "objective": 15.41317460854635,
+      "selection_pass": false,
+      "summary": {
+        "MH1": {
+          "mean": 0.48883826879271075,
+          "ci_low": 0.4781611135309753,
+          "ci_high": 0.4995154240544462,
+          "passed": false,
+          "n": 10
+        },
+        "MH2": {
+          "mean": 0.49880696060993746,
+          "ci_low": 0.4875966807278755,
+          "ci_high": 0.5100172404919995,
+          "passed": false,
+          "n": 10
+        },
+        "MH3": {
+          "mean": 0.282004555808656,
+          "ci_low": 0.2718776473769087,
+          "ci_high": 0.2921314642404033,
+          "passed": false,
+          "n": 10
+        },
+        "MH4": {
+          "mean": 0.5189066059225513,
+          "ci_low": 0.49874623277251223,
+          "ci_high": 0.5390669790725904,
+          "passed": false,
+          "n": 10
+        },
+        "MH5": {
+          "mean": 0.09134396355353078,
+          "ci_low": 0.0757245941893309,
+          "ci_high": 0.10696333291773065,
+          "passed": false,
+          "n": 10
+        },
+        "MH6": {
+          "mean": 0.03876441892636856,
+          "ci_low": 0.02727631384844026,
+          "ci_high": 0.05025252400429686,
+          "passed": false,
+          "n": 10
+        },
+        "MH7": {
+          "mean": 8.061538461538461,
+          "ci_low": 7.300469003148882,
+          "ci_high": 8.822607919928041,
+          "passed": false,
+          "n": 10
+        }
+      }
+    }
+  ],
+  "tested_candidates": [
+    {
+      "config_id": 0,
+      "config": {
+        "lookback": 365
+      },
+      "selection_pass": false,
+      "diagnostic_test_pass": false,
+      "summary": {
+        "MH1": {
+          "mean": 0.17241273352999018,
+          "ci_low": 0.16977500495458459,
+          "ci_high": 0.17505046210539577,
+          "passed": true,
+          "n": 144
+        },
+        "MH2": {
+          "mean": 0.28168018682399215,
+          "ci_low": 0.2772704594146025,
+          "ci_high": 0.2860899142333818,
+          "passed": false,
+          "n": 144
+        },
+        "MH3": {
+          "mean": 0.13470993117010815,
+          "ci_low": 0.13190118070193704,
+          "ci_high": 0.13751868163827927,
+          "passed": false,
+          "n": 144
+        },
+        "MH4": {
+          "mean": 0.41067477876106195,
+          "ci_low": 0.40771884816698556,
+          "ci_high": 0.41363070935513835,
+          "passed": false,
+          "n": 144
+        },
+        "MH5": {
+          "mean": 0.060195427728613526,
+          "ci_low": 0.05530928118255429,
+          "ci_high": 0.06508157427467276,
+          "passed": false,
+          "n": 144
+        },
+        "MH6": {
+          "mean": 0.051898967551622405,
+          "ci_low": 0.048630013507685164,
+          "ci_high": 0.055167921595559645,
+          "passed": false,
+          "n": 144
+        },
+        "MH7": {
+          "mean": 4.281871930731455,
+          "ci_low": 4.169595057855977,
+          "ci_high": 4.394148803606933,
+          "passed": false,
+          "n": 144
+        }
+      },
+      "selected_by_development": true,
+      "validation_seeds": 144,
+      "pilot_max_normalized_halfwidth": 0.3784261121860234,
+      "precision_target": 0.1
+    }
+  ],
+  "selection_seed_count": 10,
+  "test_seed_count": "precision pilot determined, min 50",
+  "selection_successful_runs": 30,
+  "test_successful_runs": 144,
+  "failed_runs": 0,
+  "precision_pilot_successful_runs": 10,
+  "untouched_confirmatory_holdout": false,
+  "metadata_conditioning": "type/start/retrospectively stored threshold",
+  "fit_basis": "nested temporal selection; online features use only closed observations; no test-based hyperparameter selection"
+}

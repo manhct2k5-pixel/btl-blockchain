@@ -1,0 +1,116 @@
+[
+  {
+    "url": "https://eth.llamarpc.com",
+    "method": "POST",
+    "payload": [
+      {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0xb077c8",
+          false
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "eth_getCode",
+        "params": [
+          "0x2aa9074caa11e30838caf681d34b981ffd025a8b",
+          "0xb077c8"
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "web3_sha3",
+        "params": [
+          "0x766f7465734c656e6774682829"
+        ]
+      }
+    ],
+    "retrieved_utc": "2026-12-01T04:15:28.340816+00:00",
+    "http_status": 525,
+    "sha256": "7ebd39d7a288697d71abc9b0cbc50c066094ac1f9525b23640ffd3812faf4762",
+    "raw_file": "data/raw/aragon_rpc_probe_393698275270.body",
+    "link_header": null,
+    "attempt": 0
+  },
+  {
+    "url": "https://eth.llamarpc.com",
+    "method": "POST",
+    "payload": [
+      {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0xb077c8",
+          false
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "eth_getCode",
+        "params": [
+          "0x2aa9074caa11e30838caf681d34b981ffd025a8b",
+          "0xb077c8"
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "web3_sha3",
+        "params": [
+          "0x766f7465734c656e6774682829"
+        ]
+      }
+    ],
+    "retrieved_utc": "2026-12-01T04:15:29.930574+00:00",
+    "http_status": 525,
+    "sha256": "31c112897eb3aab95518c83f790834d712860aa16ba950da90e4b576d0426660",
+    "raw_file": "data/raw/aragon_rpc_probe_393698275270.body",
+    "link_header": null,
+    "attempt": 1
+  },
+  {
+    "url": "https://eth.llamarpc.com",
+    "method": "POST",
+    "payload": [
+      {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0xb077c8",
+          false
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "eth_getCode",
+        "params": [
+          "0x2aa9074caa11e30838caf681d34b981ffd025a8b",
+          "0xb077c8"
+        ]
+      },
+      {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "web3_sha3",
+        "params": [
+          "0x766f7465734c656e6774682829"
+        ]
+      }
+    ],
+    "retrieved_utc": "2026-12-01T04:15:32.485884+00:00",
+    "http_status": 525,
+    "sha256": "008e1b843f70a248403c7f643dceedb5cc78826327fef0011377688ff5d75e3e",
+    "raw_file": "data/raw/aragon_rpc_probe_393698275270.body",
+    "link_header": null,
+    "attempt": 2
+  }
+]

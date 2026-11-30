@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://api.thegraph.com/subgraphs/name/aragon/aragon-mainnet",
+    "error": "HTTPSConnectionPool(host='error.thegraph.com', port=443): Max retries exceeded with url: /apierror.json (Caused by NameResolutionError(\"HTTPSConnection(host='error.thegraph.com', port=443): Failed to resolve 'error.thegraph.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "attempt": 0,
+    "retrieved_utc": "2026-12-01T04:15:21.594407+00:00"
+  },
+  {
+    "url": "https://api.thegraph.com/subgraphs/name/aragon/aragon-mainnet",
+    "error": "HTTPSConnectionPool(host='error.thegraph.com', port=443): Max retries exceeded with url: /apierror.json (Caused by NameResolutionError(\"HTTPSConnection(host='error.thegraph.com', port=443): Failed to resolve 'error.thegraph.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "attempt": 1,
+    "retrieved_utc": "2026-12-01T04:15:22.684124+00:00"
+  },
+  {
+    "url": "https://api.thegraph.com/subgraphs/name/aragon/aragon-mainnet",
+    "error": "HTTPSConnectionPool(host='error.thegraph.com', port=443): Max retries exceeded with url: /apierror.json (Caused by NameResolutionError(\"HTTPSConnection(host='error.thegraph.com', port=443): Failed to resolve 'error.thegraph.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "attempt": 2,
+    "retrieved_utc": "2026-12-01T04:15:24.783740+00:00"
+  }
+]

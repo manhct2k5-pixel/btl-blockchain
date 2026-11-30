@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-12-01T04:16:36.725293+00:00",
+  "stage": "Before candidate selection or validation runs",
+  "reason": "Determine validation seeds from precision rather than fixed count",
+  "pilot_seeds": [
+    4000000,
+    4000001,
+    4000002,
+    4000003,
+    4000004,
+    4000005,
+    4000006,
+    4000007,
+    4000008,
+    4000009
+  ],
+  "final_seed_start": 3000000,
+  "minimum": 50,
+  "formula": "ceil(10*(max normalized 95% pilot halfwidth/.1)^2), at least 50",
+  "normalization": "MH1-MH6 limits remain unchanged; target halfwidth .02 KS and .005 rate",
+  "pilot_excluded_from_final_intervals": true,
+  "directional_results_not_used_for_hyperparameter_selection": true
+}

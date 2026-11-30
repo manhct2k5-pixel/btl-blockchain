@@ -1,0 +1,397 @@
+# NHIỆM VỤ GIAI ĐOẠN 2: KHẮC PHỤC HẠN CHẾ VÀ NÂNG CAO GIÁ TRỊ THỰC CHỨNG CỦA NGHIÊN CỨU DECENTRALAND DAO
+
+## 1. Bối cảnh
+
+Tiếp tục phát triển repository:
+https://github.com/manhct2k5-pixel/btl-blockchain
+
+Sử dụng toàn bộ mã nguồn, dữ liệu và kết quả nghiên cứu đã thực hiện ở giai đoạn trước.
+
+Kết quả hiện tại:
+
+- 2.856 đề xuất.
+- 177.802 phiếu biểu quyết.
+- 8.695 địa chỉ ví.
+- 42.300 lượt mô phỏng thành công.
+- 4.500 lượt mô phỏng chính.
+- 12/90 cấu hình giả định đáp ứng đồng thời H1, H2 và H3.
+- Chưa có đề xuất đủ điều kiện xác minh nghiêm ngặt để thực hiện Formal Historical Replay.
+- M0 không vượt qua kiểm định ngoài mẫu.
+- Chưa đủ bằng chứng xác định ngưỡng giới hạn phù hợp cho Decentraland DAO thực tế.
+
+Đọc lại toàn bộ RESEARCH_HANDOVER, RESEARCH_RAW_DATA, COMPLETION_STATUS.json, cấu hình thí nghiệm, mã nguồn và kết quả kiểm định trước khi triển khai.
+
+Không làm lại các công việc đã hoàn thành đúng.
+
+## 2. Mục tiêu trọng tâm
+
+Khắc phục ba vấn đề:
+
+1. Xác minh quy tắc biểu quyết lịch sử.
+2. Cải tiến M0 để có khả năng tái hiện dữ liệu thực tế.
+3. Nâng cao mức độ bằng chứng khi xác định miền giới hạn quyền biểu quyết phù hợp.
+
+Không được điều chỉnh kết quả, nới lỏng tiêu chí kiểm định hoặc thay đổi giả thuyết chỉ để đánh dấu các nhiệm vụ là hoàn thành.
+
+## 3. Khôi phục và xác minh quy tắc quản trị lịch sử
+
+Thu thập bổ sung từ:
+
+- https://github.com/decentraland/governance
+- https://github.com/Decentraland-DAO/transparency
+- https://docs.decentraland.org/
+- https://forum.decentraland.org/
+- https://governance.decentraland.org/api/proposals
+- Snapshot GraphQL API.
+- DAO Committee Reports.
+- Lịch sử Git commit, release, tag và deployment.
+- Lịch sử cấu hình ngưỡng biểu quyết.
+- Dữ liệu Aragon và Ethereum có thể xác minh.
+- Các bản lưu trữ website nếu có.
+
+Đặc biệt khai thác:
+
+https://decentraland.org/blog/project-updates/dao-committee-report-16-2
+
+Tìm bằng chứng xác định thời điểm thay đổi quy tắc và thời điểm triển khai thực tế.
+
+Phân biệt thời điểm đề xuất thay đổi quy tắc, thời điểm đề xuất được thông qua và thời điểm quy tắc thực sự có hiệu lực.
+
+Xây dựng Governance Rule Registry:
+
+| Rule ID | Thời gian hiệu lực | Loại đề xuất | Điều kiện đa số | Ngưỡng VP | Điều kiện bổ sung | Nguồn chứng minh | Mức tin cậy |
+
+Phân loại bằng chứng:
+
+- A: Quy tắc thực thi có bằng chứng trực tiếp.
+- B: Quy tắc được xác nhận bằng nhiều nguồn chính thức độc lập, có căn cứ về thời gian áp dụng.
+- C: Chỉ xác minh được một phần từ API hoặc tài liệu.
+- D: Không đủ bằng chứng.
+
+Xác định tiêu chí phân loại trước khi thực hiện replay.
+
+Không sử dụng việc kết quả tính lại tình cờ khớp kết quả chính thức làm bằng chứng duy nhất để xác minh quy tắc.
+
+Thực hiện replay chính trên tập A và phân tích bổ sung riêng trên tập B.
+
+Không yêu cầu tất cả 2.856 đề xuất đều phải đủ điều kiện. Ưu tiên chất lượng xác minh hơn số lượng.
+
+Tách các trường hợp can thiệp thủ công, thiếu ngân sách tài trợ, thay đổi trạng thái sau kiểm phiếu và chưa thực thi khỏi kết quả biểu quyết thuần túy.
+
+Nếu không thể xác minh được một giai đoạn, thu hẹp phạm vi kết luận thực chứng nhưng vẫn giữ dữ liệu đó cho phân tích mô tả.
+
+Tiếp tục tìm dữ liệu Aragon năm 2020 nếu có thể. Không để việc thiếu năm 2020 cản trở toàn bộ nghiên cứu.
+
+## 4. Phân tích nguyên nhân M0 thất bại
+
+Kết quả lần trước:
+
+| Mẫu hình | Sai lệch | Giới hạn |
+|---|---:|---:|
+| MH1 | 0.623 | 0.20 |
+| MH2 | 0.314 | 0.20 |
+| MH3 | 0.059 | 0.05 |
+| MH4 | 0.562 | 0.20 |
+| MH5 | 0.027 | 0.05 |
+| MH6 | 0.517 | 0.05 |
+| MH7 | Không đạt | Chưa đủ căn cứ |
+
+Mô hình hiện tại còn các giả định:
+
+- Số chủ sở hữu cơ sở cố định là 86.
+- Xác suất tham gia cơ sở 0,7.
+- Whale nắm 15%, 40% hoặc 70% tổng VP.
+- VP còn lại phân bổ bằng Dirichlet.
+- Đề xuất bình thường và có hại xuất hiện luân phiên.
+- Ngưỡng VP chuẩn hóa cố định.
+- Chi phí và ngân sách chưa được hiệu chỉnh thực nghiệm.
+
+Kiểm tra chi tiết core.py, pipeline.py và FITTED_PARAMETERS.json.
+
+Đặc biệt kiểm tra sự nhất quán giữa chỉ tiêu lịch sử cấp ví và chỉ tiêu mô phỏng cấp chủ sở hữu.
+
+MH6 hiện so sánh các đại lượng chưa hoàn toàn tương đương. Xây dựng lại định nghĩa để chỉ tiêu quan sát và chỉ tiêu mô phỏng sử dụng cùng điều kiện, mẫu số và phép kiểm tra phản thực tế.
+
+Xuất Root Cause Analysis cho từng mẫu hình thất bại.
+
+Không chỉ thay đổi tham số nếu nguyên nhân nằm ở cấu trúc mô hình.
+
+## 5. Xây dựng các mô hình M0 ứng viên
+
+Phát triển và so sánh ít nhất ba mô hình cơ sở:
+
+### M0-A: Empirical Resampling
+
+Khởi tạo từ phân bố VP, số ví tham gia, loại đề xuất và ngưỡng VP thực tế.
+
+Lấy mẫu có điều kiện từ tập phát triển, giữ các mối phụ thuộc quan trọng giữa những biến này.
+
+Đây là mô hình đối chứng thống kê, không mặc định là ABM hành vi.
+
+### M0-B: Data-Driven Behavioral ABM
+
+Ước lượng hành vi tác tử dựa trên các biến quan sát được:
+
+- Lịch sử tham gia.
+- Tần suất bỏ phiếu.
+- Phân nhóm VP.
+- Loại đề xuất.
+- Thời gian hoạt động.
+- Xu hướng lựa chọn biểu quyết.
+- Hành vi theo các giai đoạn quản trị.
+
+Cho phép số lượng tác tử, VP và mức tham gia thay đổi giữa các đề xuất.
+
+Ước lượng xác suất tham gia bằng phương pháp phù hợp như logistic regression phân cấp hoặc mô hình xác suất theo nhóm.
+
+Xác định rõ tập ví có quyền tham gia. Nếu không có dữ liệu đầy đủ về các ví đủ điều kiện, chỉ mô hình hóa xác suất có điều kiện trên tập ví quan sát được và ghi rõ hạn chế.
+
+### M0-C: Heterogeneous Adaptive ABM
+
+Mở rộng M0-B với sự khác biệt giữa các tác tử và khả năng thích nghi qua nhiều vòng.
+
+Chỉ bổ sung hành vi có cơ sở lý thuyết hoặc có khả năng kiểm định.
+
+So sánh với M0-B để xác định thành phần thích nghi có thực sự cải thiện khả năng dự báo hay không.
+
+Không tăng độ phức tạp nếu không cải thiện chất lượng mô hình.
+
+## 6. Hiệu chỉnh hành vi bằng dữ liệu thực tế
+
+Phân tích phân bố thực nghiệm theo từng loại đề xuất và giai đoạn.
+
+Không tiếp tục sử dụng một xác suất tham gia chung cho mọi tác tử nếu dữ liệu cho thấy sự khác biệt đáng kể.
+
+Xây dựng:
+
+- Phân bố VP theo nhóm ví.
+- Phân bố số người tham gia theo loại đề xuất.
+- Phân bố ngưỡng thông qua.
+- Xác suất tham gia có điều kiện.
+- Phân bố tỷ lệ Yes/No.
+- Mức độ phụ thuộc vào ví lớn.
+- Mối quan hệ giữa mức tham gia và tập trung VP.
+
+Đối với danh tính chủ sở hữu, động cơ thao túng, sở thích riêng, chi phí chia ví và các biến không quan sát được, phải sử dụng nhiều giả định hợp lý và phân tích độ nhạy.
+
+Không gán nhãn đề xuất lịch sử là có hại hoặc thao túng nếu không có bằng chứng độc lập.
+
+Tách riêng hiệu chỉnh hành vi biểu quyết thông thường và các kịch bản thao túng giả định.
+
+## 7. Hiệu chỉnh đa mục tiêu
+
+Sử dụng Pattern-Oriented Modeling kết hợp phương pháp hiệu chỉnh phù hợp:
+
+- Approximate Bayesian Computation.
+- Simulated Method of Moments.
+- Bayesian Optimization.
+- Hoặc phương pháp hiệu chỉnh đa mục tiêu có căn cứ.
+
+Không hiệu chỉnh chỉ để khớp tỷ lệ thông qua.
+
+Xây dựng hàm sai lệch gồm MH1 đến MH7.
+
+Chuẩn hóa sai lệch theo đơn vị và giới hạn tương ứng.
+
+Tìm tập cấu hình có khả năng tái hiện đồng thời nhiều mẫu hình.
+
+Giữ lại nhiều cấu hình M0 khả thi để đánh giá bất định tham số, thay vì chỉ sử dụng cấu hình có sai số thấp nhất.
+
+Nếu các mẫu hình xung đột, phân tích nguyên nhân và khả năng nhận diện tham số.
+
+Không được tự ý nới lỏng giới hạn kiểm định cũ.
+
+Nếu cần sửa định nghĩa một chỉ tiêu do phát hiện sai đơn vị đo, phải ghi rõ lý do, lưu kết quả cũ và xác định lại tiêu chí trước khi kiểm định phiên bản mới.
+
+## 8. Kiểm định ngoài mẫu phiên bản mới
+
+Tập holdout cũ đã được sử dụng để phát hiện các hạn chế của mô hình. Vì vậy, không được tiếp tục gọi đây là tập kiểm định hoàn toàn độc lập.
+
+Thiết kế đánh giá theo thời gian bằng rolling-origin validation hoặc nested temporal validation.
+
+Trong từng fold:
+
+- Chỉ dùng dữ liệu quá khứ để hiệu chỉnh.
+- Dùng giai đoạn tiếp theo để lựa chọn mô hình.
+- Không sử dụng dữ liệu tương lai để dự đoán quá khứ.
+
+Nếu tìm được một nguồn dữ liệu độc lập hoặc giai đoạn dữ liệu chưa từng được sử dụng, giữ riêng để kiểm định xác nhận.
+
+Nếu không có tập kiểm định hoàn toàn độc lập, công bố chính xác mức độ độc lập của kết quả.
+
+Báo cáo riêng MH1–MH7 cho từng mô hình ứng viên.
+
+So sánh:
+
+- M0 cũ.
+- M0-A.
+- M0-B.
+- M0-C.
+
+Chọn mô hình dựa trên khả năng tái hiện và dự báo dữ liệu, không dựa trên việc mô hình nào cho QC1 kết quả tốt nhất.
+
+Nếu không có M0 nào vượt qua kiểm định, phải báo cáo nguyên nhân thay vì ép mô hình đạt.
+
+## 9. Xây dựng bằng chứng lịch sử về QC1
+
+Thực hiện Historical Replay trên các đề xuất đủ điều kiện.
+
+Kiểm tra tác động khi giữ nguyên phiếu và thay đổi α.
+
+Đo:
+
+- Tỷ lệ đề xuất giữ nguyên kết quả.
+- Tỷ lệ đề xuất bị chặn bởi QC1.
+- Tỷ lệ phụ thuộc vào ví lớn để đạt ngưỡng.
+- Tính quyết định của whale.
+- Tác động theo loại đề xuất và thời kỳ.
+
+Xác định các điểm tới hạn α của từng đề xuất bằng phương pháp toán học hoặc thuật toán đơn điệu phù hợp.
+
+Xây dựng đường cong đánh đổi giữa mức hạn chế quyền lực và tỷ lệ duy trì kết quả biểu quyết lịch sử.
+
+Không gọi tất cả đề xuất đã thông qua là đề xuất bình thường hoặc hợp lệ về lợi ích xã hội. Tỷ lệ giữ nguyên kết quả lịch sử là một chỉ tiêu riêng.
+
+## 10. Cải tiến đánh giá khả năng chống Sybil
+
+Giữ lại kết quả H3 cũ để so sánh, nhưng kiểm tra tính hữu ích của giả thuyết này.
+
+Trong replay giữ nguyên phiếu, QC1 chỉ bổ sung điều kiện hạn chế thông qua. Vì vậy, tỷ lệ thao túng không vượt cơ chế gốc có thể là hệ quả cơ học, không phải bằng chứng cơ chế chống Sybil tốt.
+
+Bổ sung tiêu chí đánh giá mức suy giảm hiệu quả phòng vệ khi chuyển từ một ví sang nhiều ví.
+
+Xây dựng giới hạn lý thuyết của QC1 trong các trường hợp:
+
+- Không chia ví.
+- Chia ví bị giới hạn.
+- Chia ví có chi phí.
+- VP ủy quyền hoặc tài sản không thể tự do phân bổ.
+- Trường hợp giả định chia ví không bị giới hạn.
+
+Phân biệt quyền lực ở cấp ví và cấp chủ sở hữu.
+
+Đánh giá khả năng tồn tại ngưỡng phù hợp dưới các giả định khác nhau, không khẳng định một trần theo ví có thể chống chia ví trong mọi điều kiện.
+
+Nếu đề xuất sửa giả thuyết H3 thành tiêu chí nghiêm ngặt hơn, phải tạo phiên bản thiết kế nghiên cứu mới trước khi chạy và báo cáo song song kết quả theo H3 cũ.
+
+## 11. Chạy thực nghiệm xác nhận
+
+Sau khi hoàn thiện mô hình cơ sở, chạy lại các thí nghiệm chính trên những cấu hình M0 đáp ứng tiêu chí kiểm định.
+
+Giữ lại các mức α cũ:
+
+100%, 50%, 1/3, 25%, 20%, 10%.
+
+Bổ sung phân tích khám phá với lưới α từ 5% đến 100%, bước 5 điểm phần trăm.
+
+Nếu phát hiện miền tiềm năng, khảo sát chi tiết với bước 1 điểm phần trăm và thực nghiệm xác nhận bằng seed mới.
+
+Không sử dụng kết quả khám phá làm bằng chứng xác nhận trực tiếp.
+
+Phân tích theo:
+
+- Loại đề xuất.
+- Mức tập trung VP.
+- Mức tham gia.
+- Số ví cùng chủ sở hữu.
+- Các cấu hình M0 khả thi.
+- Các giả định chưa được nhận diện từ dữ liệu.
+
+Xác định số lượt chạy dựa trên độ chính xác của khoảng tin cậy, không chỉ dựa vào số lượng mô phỏng.
+
+Bảo đảm so sánh ghép cặp và khả năng tái lập.
+
+## 12. Xác định miền giới hạn phù hợp
+
+Không bắt buộc tồn tại một α chung cho toàn bộ DAO.
+
+Xác định miền giới hạn riêng cho từng loại đề xuất có đủ dữ liệu.
+
+Xây dựng tối ưu hóa có ràng buộc:
+
+- Mục tiêu: giảm khả năng chi phối hoặc thao túng của whale.
+- Ràng buộc 1: duy trì tỷ lệ thông qua đề xuất bình thường trong mô hình.
+- Ràng buộc 2: duy trì hiệu quả phòng vệ khi có chia ví trong phạm vi giả định.
+- Ràng buộc 3: không tạo đình trệ quản trị nghiêm trọng.
+
+Xác định trước quy tắc lựa chọn tối ưu khi tồn tại nhiều mức khả thi.
+
+Sử dụng Pareto Frontier và Robust Optimization để đánh giá mức độ ổn định giữa các cấu hình M0 và kịch bản.
+
+Báo cáo:
+
+- α phù hợp nhất theo từng loại đề xuất.
+- Miền α khả thi.
+- Khoảng bất định.
+- Điều kiện để miền khả thi tồn tại.
+- Các trường hợp cơ chế mất tác dụng.
+- Độ nhạy với giả định không quan sát được.
+
+Nếu không tồn tại ngưỡng đáp ứng trong phạm vi nghiên cứu, phân biệt bằng chứng không đáp ứng với trường hợp chưa đủ bằng chứng.
+
+Không tuyên bố tìm ra ngưỡng tối ưu cho DAO thực tế nếu bằng chứng chỉ đến từ mô phỏng giả định.
+
+## 13. Tiêu chuẩn nâng cấp mức độ bằng chứng
+
+Phân loại kết luận theo bốn cấp:
+
+Cấp 1: Kết quả toán học và kiểm thử cơ chế.
+
+Cấp 2: Kết quả đối chứng trên dữ liệu lịch sử với quy tắc được xác minh.
+
+Cấp 3: Kết quả ABM có hiệu chỉnh và kiểm định ngoài mẫu.
+
+Cấp 4: Kết quả có độ bền trên nhiều cấu hình đã kiểm định, nhiều giả định hợp lý và thực nghiệm xác nhận.
+
+Ưu tiên đạt cấp 3 và cấp 4.
+
+Ngay cả khi đạt cấp 4, phải phân biệt khuyến nghị chính sách dựa trên mô hình với bằng chứng hiệu quả sau khi triển khai QC1 thực tế.
+
+## 14. Sản phẩm bàn giao
+
+Tạo RESEARCH_HANDOVER_V2.zip và research_results_v2.xlsx.
+
+Bổ sung các tài liệu:
+
+- ROOT_CAUSE_ANALYSIS.md
+- GOVERNANCE_RULE_REGISTRY.csv
+- GOVERNANCE_RULE_EVIDENCE.md
+- VERIFIED_PROPOSALS.csv
+- MODEL_COMPARISON.md
+- CALIBRATION_REPORT.md
+- TEMPORAL_VALIDATION_REPORT.md
+- HISTORICAL_REPLAY_V2.md
+- SYBIL_THEORETICAL_ANALYSIS.md
+- HYPOTHESIS_TESTING_V2.md
+- ROBUST_OPTIMAL_ALPHA.md
+- EVIDENCE_LEVEL_ASSESSMENT.md
+- CHATGPT_HANDOVER_V2.md
+- COMPLETION_STATUS_V2.json
+
+Bổ sung bảng, biểu đồ, cấu hình, mã nguồn, dữ liệu kết quả từng lượt chạy và log kiểm thử.
+
+Tạo bảng so sánh trước và sau nâng cấp:
+
+| Chỉ tiêu | Kết quả V1 | Kết quả V2 | Mức cải thiện | Căn cứ | Hạn chế còn lại |
+
+Tập trung báo cáo ba hạng mục:
+
+1. Số lượng và phạm vi đề xuất đã xác minh được quy tắc.
+2. Mức cải thiện MH1–MH7 và kết quả kiểm định M0.
+3. Bằng chứng về sự tồn tại hoặc không tồn tại miền giới hạn α phù hợp.
+
+Không viết lại báo cáo Word. ChatGPT sẽ chịu trách nhiệm kiểm tra và viết báo cáo dựa trên tài liệu bàn giao V2.
+
+## 15. Yêu cầu thực thi
+
+Bắt đầu trực tiếp từ repository và kết quả hiện tại.
+
+Không dừng ở việc lập kế hoạch. Hãy thực sự thu thập dữ liệu, sửa mã nguồn, hiệu chỉnh, kiểm thử và chạy thực nghiệm.
+
+Không ghi đè hoặc xóa kết quả V1.
+
+Ưu tiên xử lý xác minh quy tắc và M0 trước khi tiếp tục chạy hàng loạt mô phỏng QC1.
+
+Không sử dụng việc đạt được một ngưỡng α đẹp làm tiêu chuẩn lựa chọn mô hình.
+
+Mục tiêu cuối cùng là nâng cao độ tin cậy khoa học của nghiên cứu, không phải làm cho tất cả trạng thái trong COMPLETION_STATUS chuyển thành hoàn thành bằng mọi giá.

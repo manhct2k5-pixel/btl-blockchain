@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://api.github.com/repos/decentraland/governance/deployments/1123499794/statuses?per_page=100",
+    "method": "GET",
+    "payload": null,
+    "retrieved_utc": "2026-12-01T04:07:50.935948+00:00",
+    "http_status": 403,
+    "sha256": "d8d758e18af9e31549c0fbb627b5773189c92d875fe08cc860d5622eb64f7656",
+    "raw_file": "data/raw/deployment_status_1123499794_32f9a5ce1754.body",
+    "link_header": null,
+    "attempt": 0
+  }
+]

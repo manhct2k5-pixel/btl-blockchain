@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-12-01T04:10:37.822909+00:00",
+  "registry_sha256": "0bc7b87c5828e39c442d97da4bffc9c797c834cd77eed6a23ef5395b702589f1",
+  "selected_before_replay": true,
+  "A_rules": 0,
+  "B_rules": 3,
+  "poi_confirmation_post": 10,
+  "poi_confirmation_timestamp": "2025-04-11T03:07:40.822Z",
+  "source_history_fix": "V1 API snapshot omitted 2025 outcome.ts change; V2 full git history replaces incomplete discovery, not V1 results",
+  "poll_exclusion": "Policy promotion threshold is not synonymous with acceptance; exclude from B QC1"
+}

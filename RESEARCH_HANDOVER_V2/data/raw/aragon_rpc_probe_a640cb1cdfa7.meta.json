@@ -1,0 +1,38 @@
+{
+  "url": "https://ethereum-rpc.publicnode.com",
+  "method": "POST",
+  "payload": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0xb077c8",
+        false
+      ]
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "eth_getCode",
+      "params": [
+        "0x2aa9074caa11e30838caf681d34b981ffd025a8b",
+        "0xb077c8"
+      ]
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "web3_sha3",
+      "params": [
+        "0x766f7465734c656e6774682829"
+      ]
+    }
+  ],
+  "retrieved_utc": "2026-12-01T04:15:27.983964+00:00",
+  "http_status": 200,
+  "sha256": "4a4a7ea28865b6d0ad31753bdd5ae501b6a5e335022b666c896030a7fa80b270",
+  "raw_file": "data/raw/aragon_rpc_probe_a640cb1cdfa7.body",
+  "link_header": null,
+  "attempt": 0
+}

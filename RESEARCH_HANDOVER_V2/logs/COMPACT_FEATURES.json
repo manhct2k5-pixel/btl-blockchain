@@ -1,0 +1,8 @@
+{
+  "targets": 1758,
+  "risk_entries": 4900327,
+  "npz_sha256": "b5f8d5f81fe17a420083efb7644826df2a2f7b525bc07f6c6267a7ad9871cdf5",
+  "exact_float64_vp": true,
+  "counts_int32": true,
+  "source_fields_unchanged": true
+}
