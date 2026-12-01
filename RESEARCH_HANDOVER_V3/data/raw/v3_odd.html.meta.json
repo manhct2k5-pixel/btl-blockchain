@@ -1,0 +1,5 @@
+{
+  "url": "https://jasss.soc.surrey.ac.uk/23/2/7.html",
+  "error": "HTTPSConnectionPool(host='jasss.soc.surrey.ac.uk', port=443): Max retries exceeded with url: /23/2/7.html (Caused by NewConnectionError(\"HTTPSConnection(host='jasss.soc.surrey.ac.uk', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+  "file": "data\\raw\\v3_odd.html"
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://hub.snapshot.org/graphql",
+  "status": 200,
+  "query": "{proposals(first:1000,where:{space:\"snapshot.dcl.eth\",created_gte:1577836800,created_lt:1609459200},orderBy:\"created\",orderDirection:asc){id created start end snapshot choices}}",
+  "sha256": "699671a256296a7dda710792eb11c9dc11bb7087387f2ef3057e17e5e669cda4",
+  "retrieved_utc": "2026-12-01T07:13:24.332093+00:00",
+  "proposals": 0,
+  "errors": null,
+  "file": "data\\raw\\retry_v3_snapshot_2020.json"
+}

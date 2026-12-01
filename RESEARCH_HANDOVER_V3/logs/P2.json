@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "A": 0,
+  "B": 133,
+  "baseline_pivotal": 25,
+  "third_pivotal": 28,
+  "third_blocked": 13,
+  "matches_V2_reference": true,
+  "protocol_sha256": "4e40d1c70ea18258b59000c380cba6a59b7db489180d2a7ba97d2e6d5fe0a053"
+}

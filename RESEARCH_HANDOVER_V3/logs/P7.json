@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "checks": {
+    "V1_V2_files_verified": {
+      "RESEARCH_HANDOVER": 1122,
+      "RESEARCH_HANDOVER_V2": 2168
+    },
+    "V1_V2_archives_unchanged": true,
+    "protocol_unchanged": true,
+    "tests": 146,
+    "test_failures": 0,
+    "replay_rows": 798,
+    "scenario_rows": 189000,
+    "figure_count": 17,
+    "exact_roots_checked": 133,
+    "feature_temporal_records_checked": 1758,
+    "data_component_reconciliation": true,
+    "source_cache_lock_valid": true
+  }
+}

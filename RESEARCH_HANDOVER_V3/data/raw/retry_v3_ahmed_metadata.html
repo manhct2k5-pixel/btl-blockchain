@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><!-- inj yui3-seed: --><script type='text/javascript' src='//cdnjs.cloudflare.com/ajax/libs/yui/3.6.0/yui/yui-min.js'></script><script type='text/javascript' src='//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script><!-- Adobe Analytics --><script type='text/javascript' src='https://assets.adobedtm.com/4a848ae9611a/d0e96722185b/launch-d525bb0064d8.min.js'></script><script type='text/javascript' src=/assets/nr_browser_production.js></script>
+
+<!-- def.1 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>
+"Vote Delegation and Conformity in DAO Governance" by Ali Ahmed
+</title>
+ 
+
+<!-- FILE article_meta-tags.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/article_meta-tags.inc -->
+<meta itemprop="name" content="Vote Delegation and Conformity in DAO Governance">
+<meta property="og:title" content="Vote Delegation and Conformity in DAO Governance">
+<meta name="twitter:title" content="Vote Delegation and Conformity in DAO Governance">
+<meta property="article:author" content="Ali Ahmed">
+<meta name="author" content="Ali Ahmed">
+<meta name="robots" content="noodp, noydir">
+<meta name="description" content="Decentralized Autonomous Organizations (DAOs) typically govern collective decisions through token-based voting rather than centralized authority. To address participation inequality, many DAOs allow members to delegate their voting rights to other participants. While delegation is widely promoted as a governance mechanism that improves participation and representation, little is known about how delegated voting power shapes individual voting behavior during the decision-making process. Drawing on principal-agent and accountability theory, we examine whether delegated voting power facilitates independent judgment or conformity with the leading outcomes during DAO voting. Using fine-grained voting data from a leading DAO, we find that voters with greater delegated voting power are significantly more likely to support the current leading outcome, whereas personal voting power is not associated with such behavior. We further find that delegated voting power is associated with reduced opposition when rejection is leading, but has no significant effect when approval is leading. Our findings also reveal that greater delegated voting power is associated with earlier participation, and earlier participation increases the likelihood of supporting the leading outcome. Overall, our findings show that delegated voting power operates as an accountability mechanism that encourages conformity and may induce centralization in decentralized governance systems.">
+<meta itemprop="description" content="Decentralized Autonomous Organizations (DAOs) typically govern collective decisions through token-based voting rather than centralized authority. To address participation inequality, many DAOs allow members to delegate their voting rights to other participants. While delegation is widely promoted as a governance mechanism that improves participation and representation, little is known about how delegated voting power shapes individual voting behavior during the decision-making process. Drawing on principal-agent and accountability theory, we examine whether delegated voting power facilitates independent judgment or conformity with the leading outcomes during DAO voting. Using fine-grained voting data from a leading DAO, we find that voters with greater delegated voting power are significantly more likely to support the current leading outcome, whereas personal voting power is not associated with such behavior. We further find that delegated voting power is associated with reduced opposition when rejection is leading, but has no significant effect when approval is leading. Our findings also reveal that greater delegated voting power is associated with earlier participation, and earlier participation increases the likelihood of supporting the leading outcome. Overall, our findings show that delegated voting power operates as an accountability mechanism that encourages conformity and may induce centralization in decentralized governance systems.">
+<meta name="twitter:description" content="Decentralized Autonomous Organizations (DAOs) typically govern collective decisions through token-based voting rather than centralized authority. To address participation inequality, many DAOs allow members to delegate their voting rights to other participants. While delegation is widely promoted as a governance mechanism that improves participation and representation, little is known about how delegated voting power shapes individual voting behavior during the decision-making process. Drawing on principal-agent and accountability theory, we examine whether delegated voting power facilitates independent judgment or conformity with the leading outcomes during DAO voting. Using fine-grained voting data from a leading DAO, we find that voters with greater delegated voting power are significantly more likely to support the current leading outcome, whereas personal voting power is not associated with such behavior. We further find that delegated voting power is associated with reduced opposition when rejection is leading, but has no significant effect when approval is leading. Our findings also reveal that greater delegated voting power is associated with earlier participation, and earlier participation increases the likelihood of supporting the leading outcome. Overall, our findings show that delegated voting power operates as an accountability mechanism that encourages conformity and may induce centralization in decentralized governance systems.">
+<meta property="og:description" content="Decentralized Autonomous Organizations (DAOs) typically govern collective decisions through token-based voting rather than centralized authority. To address participation inequality, many DAOs allow members to delegate their voting rights to other participants. While delegation is widely promoted as a governance mechanism that improves participation and representation, little is known about how delegated voting power shapes individual voting behavior during the decision-making process. Drawing on principal-agent and accountability theory, we examine whether delegated voting power facilitates independent judgment or conformity with the leading outcomes during DAO voting. Using fine-grained voting data from a leading DAO, we find that voters with greater delegated voting power are significantly more likely to support the current leading outcome, whereas personal voting power is not associated with such behavior. We further find that delegated voting power is associated with reduced opposition when rejection is leading, but has no significant effect when approval is leading. Our findings also reveal that greater delegated voting power is associated with earlier participation, and earlier participation increases the likelihood of supporting the leading outcome. Overall, our findings show that delegated voting power operates as an accountability mechanism that encourages conformity and may induce centralization in decentralized governance systems.">
+<meta name="keywords" content="Decentralized Autonomous Organizations (DAO), Blockchain, Decentraland, Vote Delegation, Metaverse.">
+<meta name="bepress_citation_journal_title" content="Communications of the Association for Information Systems">
+<meta name="bepress_citation_firstpage" content="58">
+<meta name="bepress_citation_author" content="Ahmed, Ali">
+<meta name="bepress_citation_author_institution" content="Louisiana State University">
+<meta name="bepress_citation_title" content="Vote Delegation and Conformity in DAO Governance">
+<meta name="bepress_citation_date" content="2026">
+<meta name="bepress_citation_volume" content="59">
+<meta name="bepress_citation_issue" content="1">
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/article_meta-tags.inc (cont) -->
+<meta name="bepress_citation_pdf_url" content="https://aisel.aisnet.org/cgi/viewcontent.cgi?article=4894&amp;context=cais">
+<meta name="bepress_citation_abstract_html_url" content="https://aisel.aisnet.org/cais/vol59/iss1/58">
+<meta name="bepress_citation_issn" content="1529-3181">
+<meta name="bepress_citation_online_date" content="2026/9/20">
+<meta name="viewport" content="width=device-width">
+<!-- Additional Twitter data -->
+<meta name="twitter:card" content="summary">
+<!-- Additional Open Graph data -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aisel.aisnet.org/cais/vol59/iss1/58">
+<meta property="og:site_name" content="AIS Electronic Library (AISeL)">
+
+
+
+
+<!-- FILE: article_meta-tags.inc (cont) -->
+<meta name="bepress_is_article_cover_page" content="1">
+
+
+<!-- sh.1 -->
+<link rel="stylesheet" href="/cais/ir-journal-style.css" type="text/css" media="screen">
+<link rel="alternate" type="application/rss+xml" title="The Communications of the Association for Information Systems Newsfeed" href="/cais/recent.rss">
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+<link type="text/css" rel="stylesheet" href="/assets/floatbox/floatbox.css">
+<link rel="stylesheet" href="/ir-print.css" type="text/css" media="print">
+<!--[if IE]>
+<link rel="stylesheet" href="/ir-ie.css" type="text/css" media="screen">
+<![endif]-->
+
+<!-- JS -->
+<script type="text/javascript" src="/assets/jsUtilities.js"></script>
+<script type="text/javascript" src="/assets/footnoteLinks.js"></script>
+
+<!-- end sh.1 -->
+
+
+
+
+<script type="text/javascript">var pageData = {"page":{"environment":"prod","productName":"bpdg","language":"en","name":"ir_journal:volume:issue:article","businessUnit":"els:rp:st"},"visitor":{}};</script>
+
+</head>
+<body >
+<!-- FILE /srv/sequoia/main/data/assets/site/ir_journal/header.pregen -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_inherit.inc --><div id="cais">
+	
+    		<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/header.pregen --><!-- FILE: /srv/sequoia/main/data/assets/site/mobile_nav.inc --><!--[if !IE]>-->
+<script src="/assets/scripts/dc-mobile/dc-responsive-nav.js"></script>
+
+<header id="mobile-nav" class="nav-down device-fixed-height" style="visibility: hidden;">
+  
+  
+  <nav class="nav-collapse">
+    <ul>
+      <li class="menu-item active device-fixed-width"><a href="https://aisel.aisnet.org" title="Home" data-scroll >Home</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://aisel.aisnet.org/do/search/advanced/" title="Search" data-scroll ><i class="icon-search"></i> Search</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://aisel.aisnet.org/communities.html" title="Browse" data-scroll >Browse All Content</a></li>
+      <li class="menu-item device-fixed-width"><a href="/cgi/myaccount.cgi?context=" title="My Account" data-scroll >My Account</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://aisel.aisnet.org/about.html" title="About" data-scroll >About</a></li>
+      <li class="menu-item device-fixed-width"><a href="https://network.bepress.com" title="Digital Commons Network" data-scroll ><img width="16" height="16" alt="DC Network" style="vertical-align:top;" src="/assets/md5images/8e240588cf8cd3a028768d4294acd7d3.png"> Digital Commons Network™</a></li>
+    </ul>
+  </nav>
+</header>
+
+<script src="/assets/scripts/dc-mobile/dc-mobile-nav.js"></script>
+<!--<![endif]-->
+<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/header.pregen (cont) -->
+
+
+
+<div id="ais">
+	<div id="container">
+		<a href="#main" class="skiplink" accesskey="2" >Skip to main content</a>
+
+					
+			<div id="header" role="banner">
+				<a href="https://aisel.aisnet.org" id="banner_link" title="AIS Electronic Library (AISeL)" >
+					<img id="banner_image" alt="AIS Electronic Library (AISeL)" width='1960' height='276' src="/assets/md5images/280c274de42a34f3263149d5e175f83e.png">
+				</a>	
+				
+					<a href="http://ais.site-ym.com/" id="logo_link" title="Association for Information Systems" >
+						<img id="logo_image" alt="Association for Information Systems" width='362' height='140' src="/assets/md5images/6979cf156159b3483ddf6e0614ab67bb.png">
+					</a>	
+				
+			</div>
+					
+			<div id="navigation">
+				<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/ir_navigation.inc -->
+
+
+  <div id="tabs" role="navigation" aria-label="Main">
+    <ul>
+      <li id="tabfive"><a href="https://aisel.aisnet.org" title="eLibrary Home" ><span>eLibrary Home</span></a></li>
+      <li id="tabfour"><a href="https://aisnet.org/" title="AIS Home" ><span>AIS Home</span></a></li>
+      <li id="tabthree"><a href="https://aisel.aisnet.org/cgi/myaccount.cgi?context=" title="eLibrary Login" ><span>eLibrary Login</span></a></li>
+      <li id="tabtwo"><a href="https://aisnet.org/membership/membership-benefits/" title="Join AIS" ><span>Join AIS</span></a></li>
+      <li id="tabone"><a href="https://aisnet.org/resources/your-elibrary-assistant/" title="<em>New!</em> AI Assistant" ><span><em>New!</em> AI Assistant</span></a></li>
+    </ul>
+  </div>
+<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/header.pregen (cont) -->
+			</div>
+		
+
+		<div id="wrapper">
+			<div id="content">
+				<div id="main" class="text" role="main">
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_inherit.inc (cont) -->
+    
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_breadcrumb.inc -->
+	<ul id="pager">
+		<li>&nbsp;</li>
+		 
+		<li>&nbsp;</li> 
+		
+	</ul>
+
+<div class="crumbs" role="navigation" aria-label="Breadcrumb">
+	<p>
+		
+
+		
+		
+		
+			<a href="https://aisel.aisnet.org" class="ignore" >Home</a>
+		
+		
+		
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://aisel.aisnet.org/journals" class="ignore" >Journals</a>
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://aisel.aisnet.org/ais-journals" class="ignore" >AIS Journals</a>
+		
+		
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://aisel.aisnet.org/cais" class="ignore" >CAIS</a>
+		
+		
+		
+		 <span aria-hidden="true">&gt;</span> 
+			<a href="https://aisel.aisnet.org/cais/vol59" class="ignore" >Vol. 59 (2026)</a>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	</p>
+</div>
+
+<div class="clear">&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_inherit.inc (cont) -->
+
+
+
+
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/volume/issue/ir_journal_logo.inc -->
+
+
+
+
+
+ 
+
+
+
+
+	
+		<a href="https://aisel.aisnet.org/cais" >
+			
+			
+				<img alt="Communications of the Association for Information Systems" style="height:auto;width:667px;" class="ignore" width='3524' height='907' src="/assets/md5images/7ae5a9f0db7e1b11ff05eacd8344aab6.png">
+			
+		</a>
+	
+	
+
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header_inherit.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/header.pregen (cont) -->
+
+ 
+<script type="text/javascript" src="/assets/floatbox/floatbox.js"></script>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_article_header.inc --><div id="sub">
+<div id="alpha"><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) --><div id='title' class='element'>
+<h1><a href='https://aisel.aisnet.org/cgi/viewcontent.cgi?article=4894&amp;context=cais'>Vote Delegation and Conformity in DAO Governance</a></h1>
+</div>
+<div class='clear'></div>
+<div id='authors' class='element'>
+<h2 class='visually-hidden'>Authors</h2>
+<ul class="author"><li><a href='https://aisel.aisnet.org/do/search/?q=%28author%3A%22Ali%20Ahmed%22%20AND%20-bp_author_id%3A%5B%2A%20TO%20%2A%5D%29%20OR%20bp_author_id%3A%28%222c412118-2f0b-4e2a-a527-19fcb1db3c52%22%29&start=0&context=509156'><strong>Ali Ahmed</strong>, <em>Louisiana State University</em></a><a rel="nofollow" href="https://network.bepress.com/api/follow/subscribe?user=OWY0ZDdhYzk5YmIzM2JmZQ%3D%3D&amp;institution=NWQ1NzUyN2I3ZmY0OTU5NQ%3D%3D&amp;format=html" data-follow-set="user:OWY0ZDdhYzk5YmIzM2JmZQ== institution:NWQ1NzUyN2I3ZmY0OTU5NQ==" title="Follow Ali Ahmed" class="btn followable">Follow</a></li>
+</ul></div>
+<div class='clear'></div>
+<div id='orcid' class='element'>
+<h2 class='field-heading'>Author ORCID Identifier</h2>
+<p>Ali Ahmed: 0009-0002-9932-9078</p>
+</div>
+<div class='clear'></div>
+<div id='abstract' class='element'>
+<h2 class='field-heading'>Abstract</h2>
+<p>Decentralized Autonomous Organizations (DAOs) typically govern collective decisions through token-based voting rather than centralized authority. To address participation inequality, many DAOs allow members to delegate their voting rights to other participants. While delegation is widely promoted as a governance mechanism that improves participation and representation, little is known about how delegated voting power shapes individual voting behavior during the decision-making process. Drawing on principal-agent and accountability theory, we examine whether delegated voting power facilitates independent judgment or conformity with the leading outcomes during DAO voting. Using fine-grained voting data from a leading DAO, we find that voters with greater delegated voting power are significantly more likely to support the current leading outcome, whereas personal voting power is not associated with such behavior. We further find that delegated voting power is associated with reduced opposition when rejection is leading, but has no significant effect when approval is leading. Our findings also reveal that greater delegated voting power is associated with earlier participation, and earlier participation increases the likelihood of supporting the leading outcome. Overall, our findings show that delegated voting power operates as an accountability mechanism that encourages conformity and may induce centralization in decentralized governance systems.</p>
+</div>
+<div class='clear'></div>
+<div id='recommended_citation' class='element'>
+<h2 class='field-heading'>Recommended Citation</h2>
+<!-- FILE: /srv/sequoia/main/data/journals/aisel.aisnet.org/cais/assets/ir_citation.inc -->
+<p>
+        Ahmed, A.
+		(In press).
+    Vote Delegation and Conformity in DAO Governance.
+    <em>Communications of the Association for Information Systems</em>, <em>59</em>, pp-pp.
+        Retrieved from https://aisel.aisnet.org/cais/vol59/iss1/58
+</p>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) --></div>
+<div class='clear'></div>
+</div>
+    </div>
+    <div id='beta_7-3'>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_download_link.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_download_button.inc --><div class="aside download-button">
+      <a id="pdf" class="btn" href="https://aisel.aisnet.org/cgi/viewcontent.cgi?article=4894&amp;context=cais" title="PDF (621&nbsp;KB) opens in new window" target="_blank" > 
+    	<i class="icon-download-alt" aria-hidden="true"></i>
+        Download
+      </a>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_embargo.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_custom_upper.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_openurl.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_article_metrics.inc -->
+<div id="article-stats" class="aside hidden">
+    <p class="article-downloads-wrapper hidden"><span id="article-downloads"></span> DOWNLOADS</p>
+    <p class="article-stats-date hidden">Since September 20, 2026</p>
+<script type="text/javascript">
+// magic has trouble rendering macros embedded directly in the the plumx-widget tag
+// so we have to emit the macro value into some js and let js
+// render and append the plumx-widget tag at view time
+const widget = document.createElement('plumx-widget');
+widget.setAttribute('type', 'artifact');
+widget.setAttribute('identifier-type', 'repo_url');
+widget.setAttribute('identifier', 'https://aisel.aisnet.org/cais/vol59/iss1/58');
+widget.setAttribute('display', 'badge');
+widget.setAttribute('theme', 'bigben');
+widget.setAttribute('config', '{"hideWhenEmpty":true}');
+document.querySelector('#article-stats').appendChild(widget);
+</script>
+</div>
+<script src="https://plumx.elsevier.com/widget/plumx-widget.js" defer></script>
+<!-- Article Download Counts -->
+<script type="text/javascript" src="/assets/scripts/article-downloads.pack.js"></script>
+<script type="text/javascript">
+    insertDownloads(40730764);
+</script>
+<!-- Add border to Plum badge & download counts when visible -->
+<script>
+// bind to event when PlumX widget loads
+widget.addEventListener('plumx:load', (event) => {
+  jQuery('#article-stats').removeClass('hidden');
+  jQuery('.article-stats-date').addClass('plum-border');
+});
+// bind to event when page loads
+jQuery(window).on('load',function(e){
+// if DC downloads are visible
+  if (jQuery('#article-downloads').text().length > 0) {
+// add border to aside
+  jQuery('#article-stats').removeClass('hidden');
+  }
+});
+</script>
+<!-- Adobe Analytics: Download Click Tracker -->
+<script>
+$(function() {
+  // Download button click event tracker for PDFs
+  $(".aside.download-button").on("click", "a#pdf", function(event) {
+    pageDataTracker.trackEvent('navigationClick', {
+      link: {
+          location: 'aside download-button',
+          name: 'pdf'
+      }
+    });
+  });
+  // Download button click event tracker for native files
+  $(".aside.download-button").on("click", "a#native", function(event) {
+    pageDataTracker.trackEvent('navigationClick', {
+        link: {
+            location: 'aside download-button',
+            name: 'native'
+        }
+     });
+  });
+});
+</script>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_disciplines.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/bookmark_widget.inc -->
+<div id="share" class="aside">
+<h2>Share</h2>
+	<div class="a2a_kit a2a_kit_size_24 a2a_default_style">
+    	<a class="a2a_button_facebook"></a>
+    	<a class="a2a_button_linkedin"></a>
+		<a class="a2a_button_whatsapp"></a>
+		<a class="a2a_button_email"></a>
+    	<a class="a2a_dd"></a>
+    	<script async src="https://static.addtoany.com/menu/page.js"></script>
+	</div>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_geolocate.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_geolocate_enabled_and_displayed.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_geolocate.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/zotero_coins.inc -->
+<span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft_id=https%3A%2F%2Faisel.aisnet.org%2Fcais%2Fvol59%2Fiss1%2F58&amp;rft.atitle=Vote%20Delegation%20and%20Conformity%20in%20DAO%20Governance&amp;rft.aufirst=Ali&amp;rft.aulast=Ahmed&amp;rft.jtitle=Communications%20of%20the%20Association%20for%20Information%20Systems&amp;rft.volume=59&amp;rft.issue=1&amp;rft.issn=1529-3181&amp;rft.date=2026-01-01">COinS</span>
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/ir_journal/info_box_custom_lower.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/info_box_7_3.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) --></div>
+<div class='clear'>&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/journals/aisel.aisnet.org/cais/assets/volume/issue/article/ir_article_custom_fields.inc --><div id='custom-fields'>
+<p>When commenting on articles, please be friendly, welcoming, respectful and abide by the AIS eLibrary Discussion Thread Code of Conduct posted <a href="https://aisel.aisnet.org/discussion_code_conduct.html" target="_blank" >here</a>.</p>
+<script>
+var idcomments_acct = 'f7adf0ab0cf62c94aff44ecb45f117d7';
+var idcomments_post_id;
+var idcomments_post_url;
+</script>
+<span id="IDCommentsPostTitle" style="display:none"></span>
+<script type='text/javascript' src='https://www.intensedebate.com/js/genericCommentWrapperV2.js'></script>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/article_info.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/volume/issue/article/index.html (cont) --> 
+
+<!-- FILE /srv/sequoia/main/data/assets/site/ir_journal/footer.pregen -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_inherit_7_8.inc -->					</div>
+
+	<div class="verticalalign">&nbsp;</div>
+	<div class="clear">&nbsp;</div>
+
+				</div>
+
+					<div id="sidebar">
+						<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc -->
+
+	<!-- FILE: /srv/sequoia/main/data/journals/aisel.aisnet.org/cais/assets/ir_journal_sidebar_links_7_8.inc --><ul class="sb-custom-journal">
+	<li class="sb-home">
+		<a href="https://aisel.aisnet.org/cais" title="Communications of the Association for Information Systems" accesskey="1" >
+				Journal Home
+		</a>
+	</li>
+		<li class="sb-about">
+			<a href="https://aisel.aisnet.org/cais/about.html" >
+				About This Journal
+			</a>
+		</li>
+	<li><a href="https://aisel.aisnet.org/cais/getting_involved_cais.html" >Getting Involved with CAIS</a></li>
+		<li class="sb-aims">
+			<a href="https://aisel.aisnet.org/cais/aimsandscope.html" >
+				Resources
+			</a>
+		</li>
+	<li><a href="https://aisel.aisnet.org/cais/is_practitioners_resources.html" >IS for Practitioners Resources</a></li>
+		<li class="sb-ed-board">
+			<a href="https://aisel.aisnet.org/cais/editorialboard.html" >
+				Editorial Board
+			</a>
+		</li>
+		<li class="sb-policies">
+			<a href="https://aisel.aisnet.org/cais/policies.html" >
+				Policies
+			</a>
+		</li>
+		<li><a href="https://aisel.aisnet.org/cais/format.html" title="Format Requirements" >Submission Requirements</a></li>
+		<li><a href="https://aisel.aisnet.org/cais/bestofcais.html" title="Best of CAIS" >Best of CAIS</a></li>
+		<li><a href="https://aisel.aisnet.org/cais/pasteic.html" >Past Editors-in-Chief</a></li>
+		<li><a href="https://aisel.aisnet.org/cais/authorvideos.html" >Submit an Author-Video Here</a></li>
+</ul><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+		<!-- FILE: /srv/sequoia/main/data/assets/site/urc_badge.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_navcontainer_7_8.inc --><div id="navcontainer">
+	<ul id="navlist">
+			<li class="sb-popular">
+				<a href="https://aisel.aisnet.org/cais/topdownloads.html" title="View the top downloaded papers" >
+						Most Popular Papers
+				</a>
+			</li>
+			<li class="sb-rss">
+				<a href="https://aisel.aisnet.org/cais/announcements.html" title="Receive notifications of new content" >
+					Receive Email Notices or RSS
+				</a>
+			</li>
+	</ul>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_special_issue_7_8.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_navcontainer_7_8.inc (cont) -->
+</div><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_search_7_8.inc --><div class="sidebar-search">
+	<form method="post" action="https://aisel.aisnet.org/cgi/redirect.cgi" id="browse">
+		<label for="url">
+			Select a volume:
+		</label>
+			<br>
+		<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_volume_issue_popup_7_8.inc --><div>
+	<span class="border">
+							<select name="url" id="url">
+						<option value="https://aisel.aisnet.org/cais/all_issues.html">
+							All Issues
+						</option>
+								<option value="https://aisel.aisnet.org/cais/vol59">
+									Vol. 59
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol58">
+									Vol. 58
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol57">
+									Vol. 57
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol56">
+									Vol. 56
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol55">
+									Vol. 55
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol54">
+									Vol. 54
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol53">
+									Vol. 53
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol52">
+									Vol. 52
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol51">
+									Vol. 51
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol50">
+									Vol. 50
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol49">
+									Vol. 49
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol48">
+									Vol. 48
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol47">
+									Vol. 47
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol46">
+									Vol. 46
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol45">
+									Vol. 45
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol44">
+									Vol. 44
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol43">
+									Vol. 43
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol42">
+									Vol. 42
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol41">
+									Vol. 41
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol40">
+									Vol. 40
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol39">
+									Vol. 39
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol38">
+									Vol. 38
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol37">
+									Vol. 37
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol36">
+									Vol. 36
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol35">
+									Vol. 35
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol34">
+									Vol. 34
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol33">
+									Vol. 33
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol32">
+									Vol. 32
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol31">
+									Vol. 31
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol30">
+									Vol. 30
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol29">
+									Vol. 29
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol28">
+									Vol. 28
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol27">
+									Vol. 27
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol26">
+									Vol. 26
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol25">
+									Vol. 25
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol24">
+									Vol. 24
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol23">
+									Vol. 23
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol22">
+									Vol. 22
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol21">
+									Vol. 21
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol20">
+									Vol. 20
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol19">
+									Vol. 19
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol18">
+									Vol. 18
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol17">
+									Vol. 17
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol16">
+									Vol. 16
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol15">
+									Vol. 15
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol14">
+									Vol. 14
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol13">
+									Vol. 13
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol12">
+									Vol. 12
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol11">
+									Vol. 11
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol10">
+									Vol. 10
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol9">
+									Vol. 9
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol8">
+									Vol. 8
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol7">
+									Vol. 7
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol6">
+									Vol. 6
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol5">
+									Vol. 5
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol4">
+									Vol. 4
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol3">
+									Vol. 3
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol2">
+									Vol. 2
+								</option>
+								<option value="https://aisel.aisnet.org/cais/vol1">
+									Vol. 1
+								</option>
+					</select>
+		<input type="submit" value="Browse" class="searchbutton" style="font-size:11px;">
+	</span>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_search_7_8.inc (cont) -->
+			<div style="clear:left;">&nbsp;</div>
+	</form>
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_search_7_8.inc --><h2>Search</h2>
+<form method='get' action='https://aisel.aisnet.org/do/search/' id="sidebar-search">
+	<label for="search" accesskey="4">
+		Enter search terms:
+	</label>
+		<div>
+			<span class="border">
+				<input type="text" name='q' class="search" id="search">
+			</span> 
+			<input type="submit" value="Search" class="searchbutton" style="font-size:11px;">
+		</div>
+	<label for="context">
+		Select context to search:
+	</label> 
+		<div>
+			<span class="border">
+				<select name="fq" id="context">
+						<option value='virtual_ancestor_link:"https://aisel.aisnet.org/cais"'>in this journal</option>
+					<option value='virtual_ancestor_link:"https://aisel.aisnet.org"'>in this repository</option>
+					<option value='virtual_ancestor_link:"http:/"'>across all repositories</option>
+				</select>
+			</span>
+		</div>
+</form>
+<p class="advanced">
+		<a href="https://aisel.aisnet.org/do/search/advanced/?fq=virtual_ancestor_link:%22https://aisel.aisnet.org/cais%22" >
+			Advanced Search
+		</a>
+</p>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_search_7_8.inc (cont) -->
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_issn_7_8.inc -->
+	<div id="issn">
+		<p class="sb-issn">ISSN: 1529-3181</p>
+	</div>
+	<div class="clear">&nbsp;</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_custom_lower_7_8.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_custom_sidebar_images.inc --><div id="sidebar-images">
+				<a href="http://www.info.sciverse.com/scopus/" title="Extra Image Link" >
+					<img height="150" width="150" src="/assets/md5images/75a954eed8259fcbce6eccd152723ecd.gif" alt="">
+				</a>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_geolocate.inc --><!-- FILE: /srv/sequoia/main/data/assets/site/ir_geolocate_enabled_and_displayed.inc -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_sidebar_geolocate.inc (cont) -->
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+	<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/ir_journal/ir_journal_custom_lowest_7_8.inc --><div id="sb-custom">
+		<ul class="sb-custom-ul">
+			<li class="sb-custom-li">
+				<a href="https://aisnet.org/page/MembershipBenefits" >Join AIS</a>
+			</li>
+		</ul>
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/ir_journal_sidebar_7_8.inc (cont) -->
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_inherit_7_8.inc (cont) -->
+							<div class="verticalalign">&nbsp;</div>
+					</div>
+
+			</div>
+
+			
+				<!-- FILE: /srv/sequoia/main/data/assets/site/ir_footer_content.inc --><div id="footer" role="contentinfo">
+	
+	
+	<!-- FILE: /srv/sequoia/main/data/assets/site/ir_bepress_logo.inc --><div id="bepress">
+
+<a href="https://www.elsevier.com/solutions/digital-commons" title="Elsevier - Digital Commons" >
+	<em>Elsevier - Digital Commons</em>
+</a>
+
+</div>
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_footer_content.inc (cont) -->
+	<p>
+		<a href="https://aisel.aisnet.org" title="Home page" accesskey="1" >Home</a> | 
+		<a href="https://aisel.aisnet.org/about.html" title="About" >About</a> | 
+		<a href="https://aisel.aisnet.org/faq.html" title="FAQ" >FAQ</a> | 
+		<a href="/cgi/myaccount.cgi?context=" title="My Account Page" accesskey="3" >My Account</a> | 
+		<a href="https://aisel.aisnet.org/accessibility.html" title="Accessibility Statement" accesskey="0" >Accessibility Statement</a>
+	</p>
+	<p>
+	
+	
+		<a class="secondary-link" href="https://www.elsevier.com/legal/privacy-policy" title="Privacy Policy" >Privacy</a>
+	
+		<a class="secondary-link" href="https://www.elsevier.com/legal/elsevier-website-terms-and-conditions" title="Copyright Policy" >Copyright</a>	
+	</p> 
+	
+</div>
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_inherit_7_8.inc (cont) -->
+					
+
+		</div>
+	</div>
+</div>
+
+<!-- FILE: /srv/sequoia/main/data/aisel.aisnet.org/assets/ir_analytics.inc --><script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-5499681-7', 'auto');
+  ga('create', 'UA-19199428-1', 'auto', {'name': 'newTracker'});  // Admin tracker.
+
+  ga('send', 'pageview');
+  ga('newTracker.send', 'pageview'); // Send page view for admin tracker.
+
+
+</script><!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer_inherit_7_8.inc (cont) -->
+
+<!-- FILE: /srv/sequoia/main/data/assets/site/ir_journal/footer.pregen (cont) -->
+
+<script type='text/javascript' src='/assets/scripts/bpbootstrap-20160726.pack.js'></script><script type='text/javascript'>BPBootstrap.init({appendCookie:''})</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63049e8bb8d5e3a',t:'MTc5NjEwOTIwMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63049e8bb8d5e3a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

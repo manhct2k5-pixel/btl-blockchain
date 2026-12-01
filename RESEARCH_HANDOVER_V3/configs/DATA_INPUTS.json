@@ -1,0 +1,22 @@
+{
+  "datasets\\decentraland_2020_2026_research\\proposals.json": {
+    "sha256": "8a939c56adfedc816404d5ce78e2ae6fa0b6432fe7b089c76923c1bb1dbbe648",
+    "bytes": 24882035
+  },
+  "datasets\\decentraland_2020_2026_research\\votes.json": {
+    "sha256": "aec1ca992096e6c21f6313a6f2f34ba98e93a06e0a486e6b64719bb950c5567d",
+    "bytes": 107303065
+  },
+  "datasets\\decentraland_2020_2026_research\\governance.json": {
+    "sha256": "65621ef813113833bd0b2cd1645263bb5975084f8be350df93d062f1f6a7c991",
+    "bytes": 39045702
+  },
+  "datasets\\decentraland_2020_2026_research\\collection_config.json": {
+    "sha256": "033a75976dc8fcfabe8b71566e518590f708ddd93b83e9b69879bee30dec97c5",
+    "bytes": 242
+  },
+  "RESEARCH_HANDOVER_V2\\data\\proposal_cards.json.gz": {
+    "sha256": "b64e804762d775947b6ddf7167d666ea97683e0b90d44e86b19ba6a7c6637b1b",
+    "bytes": 1756541
+  }
+}

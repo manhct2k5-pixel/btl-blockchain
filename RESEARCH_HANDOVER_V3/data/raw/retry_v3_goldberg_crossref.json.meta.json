@@ -1,0 +1,8 @@
+{
+  "url": "https://api.crossref.org/works/10.1016/j.jbusres.2023.113764",
+  "retrieved_utc": "2026-12-01T07:13:21.986089+00:00",
+  "status": 200,
+  "file": "data\\raw\\retry_v3_goldberg_crossref.json",
+  "sha256": "f8ed395e616b351aa3a05ff2ee342520baf0acf945ab8fb097fbbe81f306a283",
+  "bytes": 27582
+}

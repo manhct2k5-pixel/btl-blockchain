@@ -1,0 +1,22 @@
+{
+  "pre_n": 42,
+  "post_n": 58,
+  "occupied_months": {
+    "post": 8,
+    "pre": 7
+  },
+  "earliest_observed_500k": {
+    "id": "0xf29fc0306de013c43829ce7e9d9bda0c46375bf6c86cb3e9b30918bedfe60c44",
+    "start_utc": "2025-04-12T00:31:00+00:00",
+    "threshold": 500000,
+    "meaning": "Current API metadata for a historical proposal, not proof of deployment time or non-retroactivity"
+  },
+  "transition_lower": 1743438626.199,
+  "transition_upper": 1744340860.822,
+  "mean_patterns_pass": false,
+  "benchmark_superiority_certified": false,
+  "eligible": false,
+  "reason": "No identified behavioral T elasticity; superiority criterion not certified. T reform is not QC1 field validation.",
+  "ITS_status": "not_run_insufficient_occupied_months",
+  "causal_identified": false
+}

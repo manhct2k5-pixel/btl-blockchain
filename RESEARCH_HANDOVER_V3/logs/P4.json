@@ -1,0 +1,7 @@
+{
+  "status": "executed",
+  "eligible": 0,
+  "validation_sequences": 200,
+  "calibration_sequences": 80,
+  "confirmed_QC1_field_response": false
+}

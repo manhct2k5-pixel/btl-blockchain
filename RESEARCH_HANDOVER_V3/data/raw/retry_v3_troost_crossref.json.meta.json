@@ -1,0 +1,8 @@
+{
+  "url": "https://api.crossref.org/works/10.1016/j.envsoft.2022.105559",
+  "retrieved_utc": "2026-12-01T07:13:22.519148+00:00",
+  "status": 200,
+  "file": "data\\raw\\retry_v3_troost_crossref.json",
+  "sha256": "10f26bec6faf7761ff86a847dce2a5f61e39e596080b9a27d3efb1d7b5e545e3",
+  "bytes": 57173
+}

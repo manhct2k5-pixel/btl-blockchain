@@ -1,0 +1,5 @@
+{
+  "url": "https://aisel.aisnet.org/cais/vol59/iss1/58/",
+  "error": "HTTPSConnectionPool(host='aisel.aisnet.org', port=443): Max retries exceeded with url: /cais/vol59/iss1/58/ (Caused by NewConnectionError(\"HTTPSConnection(host='aisel.aisnet.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+  "file": "data\\raw\\v3_ahmed_metadata.html"
+}

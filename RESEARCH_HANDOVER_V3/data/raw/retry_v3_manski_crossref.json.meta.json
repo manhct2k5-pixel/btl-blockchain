@@ -1,0 +1,8 @@
+{
+  "url": "https://api.crossref.org/works/10.1146/annurev-economics-061109-080359",
+  "retrieved_utc": "2026-12-01T07:13:22.808107+00:00",
+  "status": 200,
+  "file": "data\\raw\\retry_v3_manski_crossref.json",
+  "sha256": "ab8fc471e00c851367a51d38400b184cecbfa94aa86f4782e6d9304622d810b1",
+  "bytes": 7046
+}

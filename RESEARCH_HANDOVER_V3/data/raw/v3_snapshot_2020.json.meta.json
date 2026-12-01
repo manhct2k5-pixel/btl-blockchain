@@ -1,0 +1,5 @@
+{
+  "url": "https://hub.snapshot.org/graphql",
+  "query": "{proposals(first:1000,where:{space:\"snapshot.dcl.eth\",created_gte:1577836800,created_lt:1609459200},orderBy:\"created\",orderDirection:asc){id created start end snapshot choices}}",
+  "error": "HTTPSConnectionPool(host='hub.snapshot.org', port=443): Max retries exceeded with url: /graphql (Caused by NewConnectionError(\"HTTPSConnection(host='hub.snapshot.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "hypothetical_scenarios_executed",
+  "environments": 133,
+  "responses": 7,
+  "final_seeds": 500,
+  "occupied_cells": 9,
+  "final_cell_sequences": 189000,
+  "pilot_cell_sequences": 3780,
+  "confirmatory_runs": 0,
+  "normal_labels_available": false,
+  "reason": "Failed or unverified behavior gate and no normal-proposal labels. Seeds describe conditional uncertainty only."
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://governance.decentraland.org/api/proposals/?limit=100&offset=0",
+  "error": "HTTPSConnectionPool(host='governance.decentraland.org', port=443): Max retries exceeded with url: /api/proposals/?limit=100&offset=0 (Caused by NewConnectionError(\"HTTPSConnection(host='governance.decentraland.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+  "file": "data\\raw\\v3_governance_latest.json"
+}

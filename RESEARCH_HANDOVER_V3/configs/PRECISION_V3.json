@@ -1,0 +1,11 @@
+{
+  "pilot_seeds": 10,
+  "max_paired_halfwidth": 0.14328718636981388,
+  "target": 0.02,
+  "required_seeds": 514,
+  "final_seeds": 500,
+  "cap": 500,
+  "predicted_target_reached": false,
+  "normal_labels": false,
+  "confirmed": false
+}

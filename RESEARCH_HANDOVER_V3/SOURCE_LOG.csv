@@ -1,0 +1,13 @@
+﻿url,error,file,retrieved_utc,status,sha256,bytes
+https://golmit.github.io/assets/pdf/governance.pdf,No module named 'fitz',data\raw\literature_1.body,,,,
+https://www.aeaweb.org/articles?id=10.1257/pandp.20231119,,data\raw\literature_2.body,2026-12-01T06:58:14.566427+00:00,200.0,a17422761c159a75e397d25ab717a0ae85f89422aa654b8bd65a1520bb27fcb7,28434.0
+https://aisel.aisnet.org/hicss-58/dg/digital_democracy/2/,,data\raw\literature_3.body,2026-12-01T06:58:13.918169+00:00,200.0,75ea0391822cc596ffcf057bd593a82ee16a6f92e2522356330b9e7becb50add,33251.0
+https://aisel.aisnet.org/pacis2023/159/,,data\raw\literature_4.body,2026-12-01T06:58:13.916870+00:00,200.0,92b054243ecd26f0a0159de916e3b8e11c11b6f4f0d8a1639930543ed115ad92,35741.0
+https://aisel.aisnet.org/cais/vol59/iss1/58/,,data\raw\literature_5.body,2026-12-01T06:58:13.916870+00:00,200.0,5f7a46b6ff6f200e31178ba1af64fcd62e93bb5427bdea8477173cb74b1a8db3,41341.0
+https://literatur.thuenen.de/digbib_extern/dn065643.pdf,No module named 'fitz',data\raw\literature_6.body,,,,
+https://todd.bendor.org/upload/Grimm%20et%20al%202005.pdf,No module named 'fitz',data\raw\literature_7.body,,,,
+https://www.annualreviews.org/content/journals/10.1146/annurev-economics-061109-080359,,data\raw\literature_9.body,2026-12-01T06:58:14.559581+00:00,403.0,f45ed0900f2024f75e36bc8f5ceee0c4d433fc3113d164e11dfbfbb64f769c48,5697.0
+https://forum.decentraland.org/t/24018.json,,data\raw\poi_thread.json,2026-12-01T06:58:15.470092+00:00,200.0,068efc82fc54252aa5377f11662ba5d94e5cf5524872e8d09584fd42246df5f2,35484.0
+https://docs.decentraland.org/dao/dao/what-can-you-do-with-the-dao,,data\raw\governance_docs.html,2026-12-01T06:58:15.545210+00:00,200.0,5463be9c774efbf40de8878e96e67de72db514e474cdb78db0b11aa030d21990,473833.0
+https://docs.decentraland.org/dao/dao/grants/,,data\raw\grants_docs.html,2026-12-01T06:58:17.527139+00:00,404.0,0cafde68747bfe65121219f89f9cdf65c06afde3ff1df2407c1b6e771f5cea0d,188995.0
+https://decentraland.org/blog/project-updates/dao-committee-report-1,,data\raw\committee1.html,2026-12-01T06:58:18.198727+00:00,200.0,118909defa11f83f61ee1b459adf3877f2f755081015352d44e1cf56d384cf68,141253.0

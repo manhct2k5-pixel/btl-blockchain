@@ -1,0 +1,5 @@
+{
+  "url": "https://api.crossref.org/works/10.1146/annurev-economics-061109-080359",
+  "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /works/10.1146/annurev-economics-061109-080359 (Caused by NewConnectionError(\"HTTPSConnection(host='api.crossref.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+  "file": "data\\raw\\v3_manski_crossref.json"
+}

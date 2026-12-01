@@ -1,0 +1,2 @@
+﻿evidence,type,left,right,left_inclusive,right_inclusive,n,baseline_pivotal,pivotal,passed,R,L,historical_proxy_feasible,H2_normal_identified,left_decimal,right_decimal
+B,poi,499999803332077951815877/1000000000000000000000000,492804445929814071547437/500000000000000000000000,True,False,64,4,3,56,0.25,0.015625,True,False,0.49999980333207794,0.9856088918596282

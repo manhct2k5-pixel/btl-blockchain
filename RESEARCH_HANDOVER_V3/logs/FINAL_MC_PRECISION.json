@@ -1,0 +1,7 @@
+{
+  "max_halfwidth": 0.020207715454245673,
+  "target": 0.02,
+  "target_met_all": false,
+  "inference": "Conditional Monte Carlo only",
+  "seeds": 500
+}

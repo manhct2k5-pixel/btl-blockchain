@@ -1,0 +1,5 @@
+{
+  "url": "https://api.github.com/repos/Dr-Ali-Ahmed/dao-delegation-replication/commits?per_page=1",
+  "error": "HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/Dr-Ali-Ahmed/dao-delegation-replication/commits?per_page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='api.github.com', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+  "file": "data\\raw\\v3_ahmed_github.json"
+}

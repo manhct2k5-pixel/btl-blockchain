@@ -1,0 +1,11 @@
+{
+  "scale": 0.6,
+  "pre_n": 42,
+  "risk_wallets": 888,
+  "max_observed_end": 1743208380,
+  "cutoff": 1743438626.199,
+  "source_sha256": "bb59454cf32510ea14ef1de19fb66f433e4ff0f2859c75492587e3381509d940",
+  "post_used_for_fit": false,
+  "threshold_elasticity": 0,
+  "threshold_elasticity_reason": "No causally identified elasticity; model mechanism changes only, behavioral T response unestimated"
+}

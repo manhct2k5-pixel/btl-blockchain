@@ -1,0 +1,20 @@
+[
+  {
+    "file": "research_results_v3.xlsx",
+    "sheets": 24,
+    "cells_reconciled": 49016,
+    "formula_errors": 0,
+    "engine": "openpyxl fallback; artifact-tool unavailable, no formulas require recalculation",
+    "native_Excel_visual_check": false,
+    "preview": "style-aware raster previews; native Excel rendering not available"
+  },
+  {
+    "file": "LITERATURE_MATRIX.xlsx",
+    "sheets": 2,
+    "cells_reconciled": 160,
+    "formula_errors": 0,
+    "engine": "openpyxl fallback; artifact-tool unavailable, no formulas require recalculation",
+    "native_Excel_visual_check": false,
+    "preview": "style-aware raster previews; native Excel rendering not available"
+  }
+]

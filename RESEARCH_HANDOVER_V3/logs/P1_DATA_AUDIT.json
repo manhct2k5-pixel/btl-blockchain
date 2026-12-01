@@ -1,0 +1,20 @@
+{
+  "raw_proposals": 2856,
+  "raw_votes": 177802,
+  "governance": 2702,
+  "duplicate_wallet_proposals": 0,
+  "collection_config": {
+    "space": "snapshot.dcl.eth",
+    "start_utc": "2020-01-01T00:00:00+00:00",
+    "cutoff_utc": "2026-12-01T03:11:01.068105+00:00",
+    "scope": "Proposals created within interval; retained votes available at retrieval, created <= cutoff"
+  },
+  "min_created_utc": "2021-05-24T15:29:03+00:00",
+  "max_created_utc": "2026-11-27T20:27:22+00:00",
+  "zero_2020": 0,
+  "final_vp_votes": 177740,
+  "pending_vp_votes": 62,
+  "snapshot_blocks_present": 2856,
+  "vp_components_present": 177802,
+  "note": "vp is authoritative total; strategy components are never added again. Delegation separated only where documented strategy mapping identifies it. Current retrieval is not historical deployment binding."
+}

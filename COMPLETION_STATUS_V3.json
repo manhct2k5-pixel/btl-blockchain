@@ -1,0 +1,104 @@
+{
+  "pipeline_execution_complete": true,
+  "fully_complete": false,
+  "scientific_objective": "insufficient_evidence",
+  "evidence_A": 0,
+  "evidence_B": 133,
+  "validation_eligible": 0,
+  "confirmatory_QC1_runs": 0,
+  "historical_mechanical_L1": true,
+  "historical_B_L2": true,
+  "behavior_validated_L3": false,
+  "robust_policy_L4": false,
+  "temporal_calibration_sequences": 80,
+  "temporal_validation_sequences": 200,
+  "reform_proposals_pre": 42,
+  "reform_proposals_post": 58,
+  "scenario_final_cell_sequences": 189000,
+  "scenario_pilot_cell_sequences": 3780,
+  "scenario_seeds": 500,
+  "precision_required_seeds": 514,
+  "precision_capped": true,
+  "precision_target_met_all": false,
+  "pooled_historical_proxy": "no_feasible_alpha",
+  "poi_historical_proxy": "exploratory_nonempty_interval",
+  "real_policy": "insufficient_evidence",
+  "H1": "alpha-specific wallet results; see REPLAY_SUMMARY",
+  "H2": "insufficient_evidence_normal_labels_missing",
+  "H3": "insufficient_evidence",
+  "hypothesis_scope_revised": true,
+  "wallet_splitting_in_v3": false,
+  "transactions_executed": false,
+  "Word_rewritten": false,
+  "preserved_V1_V2": true,
+  "V1_V2_files_verified": {
+    "RESEARCH_HANDOVER": 1122,
+    "RESEARCH_HANDOVER_V2": 2168
+  },
+  "V1_V2_archives_unchanged": true,
+  "protocol_unchanged": true,
+  "tests": 146,
+  "test_failures": 0,
+  "replay_rows": 798,
+  "scenario_rows": 189000,
+  "figure_count": 17,
+  "exact_roots_checked": 133,
+  "feature_temporal_records_checked": 1758,
+  "data_component_reconciliation": true,
+  "source_cache_lock_valid": true,
+  "stages": [
+    {
+      "stage": "P0",
+      "status": "complete",
+      "reason": "Scope corrected and protocol locked before V3 outcomes"
+    },
+    {
+      "stage": "P1",
+      "status": "complete_with_gaps",
+      "reason": "Public-source refresh and component audit completed; no A, no2020 voters, Grant evidence limited"
+    },
+    {
+      "stage": "P2",
+      "status": "complete",
+      "reason": "Exact roots, proofs, full-domain historical replay, V2 numbers reproduced"
+    },
+    {
+      "stage": "P3",
+      "status": "complete",
+      "reason": "Wallet-only conditional participation, choice and hypothetical response implemented"
+    },
+    {
+      "stage": "P4",
+      "status": "executed_not_validated",
+      "reason": "Calibration, temporal and reform benchmark gates fail"
+    },
+    {
+      "stage": "P5",
+      "status": "complete_hypothetical",
+      "reason": "All prespecified scenarios published; no confirmatory runs"
+    },
+    {
+      "stage": "P6",
+      "status": "complete_with_identification_limits",
+      "reason": "Proxy constraints and bootstrap evaluated; trueH2/H3 unidentified"
+    },
+    {
+      "stage": "P7",
+      "status": "complete",
+      "reason": "Required documents, workbooks, source code, inputs, logs, figures and archive verified"
+    }
+  ],
+  "remaining": [
+    "Historical executed configuration binding for gradeA",
+    "Recovered2020 voter records",
+    "Independent reliable normal-proposal labels",
+    "Model clearing all predictive and verified-support gates",
+    "Empirical identification of participation/choice response to alpha",
+    "Dependence-aware independent corroboration"
+  ],
+  "limitations": [
+    "Some full-text literature inaccessible",
+    "Excel native rendering not available; typed tables reconciled and raster previews checked",
+    "Cluster inference does not fully control recurrent-wallet cross-month dependence"
+  ]
+}

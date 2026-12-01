@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "real_policy": "insufficient_evidence",
+  "pooled_exact_proxy": "no_feasible_alpha",
+  "poi_exact_proxy_regions": 1,
+  "L3": false,
+  "L4": false
+}

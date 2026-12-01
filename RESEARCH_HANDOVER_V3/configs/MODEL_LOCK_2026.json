@@ -1,0 +1,11 @@
+{
+  "year": 2026,
+  "scale": 0.6,
+  "prior": 5,
+  "half_life_days": 180,
+  "selection_end": 1767225600.0,
+  "test_start": 1767225600.0,
+  "data_previously_inspected": true,
+  "source_sha256": "e0193625ae243ede0a20413c467636f1df814633ca3235b868f77624121d9ffa",
+  "locked_before_test": true
+}

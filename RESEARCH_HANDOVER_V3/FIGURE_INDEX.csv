@@ -1,0 +1,18 @@
+﻿figure,scope,png,svg,data
+01_data_coverage,Observed recovered data; no2020 observations,01_data_coverage.png,01_data_coverage.svg,01_data_coverage.csv
+02_concentration_trend,Observed VP; not causal,02_concentration_trend.png,02_concentration_trend.svg,02_concentration_trend.csv
+03_nakamoto_distribution,Original voting power,03_nakamoto_distribution.png,03_nakamoto_distribution.svg,03_nakamoto_distribution.csv
+04_delegation_share,Mapped Snapshot strategy components; no extraVP,04_delegation_share.png,04_delegation_share.svg,04_delegation_share.csv
+05_v3_empirical_validation,Predictive temporal reanalysis; not initialized targets,05_v3_empirical_validation.png,05_v3_empirical_validation.svg,05_v3_empirical_validation.csv
+06_model_comparison,Task-dependent diagnostic errors; no claim old M0 validated,06_model_comparison.png,06_model_comparison.svg,06_model_comparison.csv
+07_poi_pre_post,"Descriptive T reform, not causal QC1 effect",07_poi_pre_post.png,07_poi_pre_post.svg,07_poi_pre_post.csv
+08_alpha_pivotality,Deterministic133B historical counterfactual; lines are guides,08_alpha_pivotality.png,08_alpha_pivotality.svg,08_alpha_pivotality.csv
+09_alpha_pass,Deterministic133B historical counterfactual; lines are guides,09_alpha_pass.png,09_alpha_pass.svg,09_alpha_pass.csv
+10_alpha_blocked,Deterministic133B historical counterfactual; lines are guides,10_alpha_blocked.png,10_alpha_blocked.svg,10_alpha_blocked.csv
+11_pivotal_transitions,Withdrawal is not intent,11_pivotal_transitions.png,11_pivotal_transitions.svg,11_pivotal_transitions.csv
+12_alpha_concentration,Observed stratification; no fabricated joint scenarios,12_alpha_concentration.png,12_alpha_concentration.svg,12_alpha_concentration.csv
+13_alpha_participation,Observed stratification; no fabricated joint scenarios,13_alpha_participation.png,13_alpha_participation.svg,13_alpha_participation.csv
+14_pareto_frontier,Exact interval census; historical proxies,14_pareto_frontier.png,14_pareto_frontier.svg,14_pareto_frontier.csv
+15_type_feasible_regions,POI interval is exploratory; no normal-label or policy validity,15_type_feasible_regions.png,15_type_feasible_regions.svg,15_type_feasible_regions.csv
+16_criteria_sensitivity,Design criteria fixed before outcomes,16_criteria_sensitivity.png,16_criteria_sensitivity.svg,16_criteria_sensitivity.csv
+17_simultaneous_intervals,Monthlycluster bootstrap5000; Bonferroni12; dependence caveats,17_simultaneous_intervals.png,17_simultaneous_intervals.svg,17_simultaneous_intervals.csv

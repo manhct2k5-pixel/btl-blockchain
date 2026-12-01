@@ -1,0 +1,12 @@
+﻿Chỉ tiêu,V1,V2,V3,Mức cải thiện,Căn cứ,Hạn chế còn lại
+Quy tắc cấp A,0,0,0,Không tăng,Rule lock,Thiếu liên kết cấu hình lịch sử đã triển khai
+Đề xuất cấp B,0,133,133,Giữ nguyên tiêu chuẩn,VERIFIED_PROPOSALS_V3,B không tương đương A
+Nghiệm alpha chính xác,0,133,133,Bổ sung phân hoạch toàn miền,CRITICAL_ALPHA_V3; CONTINUOUS_ALPHA_REGIONS,Phản thực tế tất định
+Mô hình đủ gate xác nhận,0,0,0,Chưa đạt,VALIDATION_GATE_V3,Thiếu hỗ trợ thời gian/type; sai lệch MH
+MH1–MH7,Không đạt toàn bộ,Không đạt toàn bộ,Không đạt toàn bộ,Không nới gate,TEMPORAL_VALIDATION_V3; V2_MH_REFERENCE,Nhiệm vụ mô hình khác; không so mất mát khác đơn vị
+Kiểm định POI,Chưa có,Chưa có,42 trước; 58 sau,Thêm forecast/benchmark thực tế,BENCHMARK_COMPARISON,"Chưa vượt gate, không nhận diện nhân quả"
+Pivotal tại 1/3 cùng133 đề xuất,Không có cùng mẫu,28,28,Tái lập đúng,PIVOTALITY_TRANSITIONS,"Tăng12% so M0, không đo ý định"
+Bị chặn tại 1/3 cùng133 đề xuất,Không có cùng mẫu,13,13,Tái lập đúng,HISTORICAL_REPLAY_V3,"Là mất thông qua, không phải ích lợi xã hội"
+H3,Ngoài phạm vi V3,Ngoài phạm vi V3,H1/H2 bền qua kịch bản,Đổi câu hỏi trước thực nghiệm,PREREGISTRATION_V3,H2 normal chưa nhận diện
+Miền chính sách thực tế,insufficient_evidence,insufficient_evidence,insufficient_evidence,Không ép ra alpha,ROBUST_OPTIMAL_ALPHA,Thiếu nhãn normal và xác thực phản ứng
+Mức bằng chứng,L1,L1/L2 bổ sung,L1/L2 cấpB,Thêm nghiệm miền và kiểm định POI,Tests; replay,Chưa L3/L4

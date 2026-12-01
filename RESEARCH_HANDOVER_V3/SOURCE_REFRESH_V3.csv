@@ -1,0 +1,10 @@
+﻿url,retrieved_utc,status,file,sha256,bytes,query,proposals,errors
+https://forum.decentraland.org/t/24018.json,2026-12-01T07:13:21.455119+00:00,200,data\raw\retry_v3_poi_thread.json,068efc82fc54252aa5377f11662ba5d94e5cf5524872e8d09584fd42246df5f2,35484.0,,,
+https://jasss.soc.surrey.ac.uk/23/2/7.html,2026-12-01T07:13:22.025425+00:00,200,data\raw\retry_v3_odd.html,f33043d21b6bf19316d95c229b32d9c205b564cc0889794cc3c32bcadbbece17,149842.0,,,
+https://aisel.aisnet.org/cais/vol59/iss1/58/,2026-12-01T07:13:20.992552+00:00,200,data\raw\retry_v3_ahmed_metadata.html,a117f9478bf9a7893aeee415c96678b94ebcad7eb54b0efc088c0a90d5a2c248,41341.0,,,
+https://governance.decentraland.org/api/proposals/?limit=100&offset=0,2026-12-01T07:13:23.825739+00:00,200,data\raw\retry_v3_governance_latest.json,e41b91886b6392730972b0092b399b74aeb02309d9cc918f579c590cc1a142b1,1260237.0,,,
+https://api.crossref.org/works/10.1016/j.jbusres.2023.113764,2026-12-01T07:13:21.986089+00:00,200,data\raw\retry_v3_goldberg_crossref.json,f8ed395e616b351aa3a05ff2ee342520baf0acf945ab8fb097fbbe81f306a283,27582.0,,,
+https://api.crossref.org/works/10.1016/j.envsoft.2022.105559,2026-12-01T07:13:22.519148+00:00,200,data\raw\retry_v3_troost_crossref.json,10f26bec6faf7761ff86a847dce2a5f61e39e596080b9a27d3efb1d7b5e545e3,57173.0,,,
+https://api.crossref.org/works/10.1146/annurev-economics-061109-080359,2026-12-01T07:13:22.808107+00:00,200,data\raw\retry_v3_manski_crossref.json,ab8fc471e00c851367a51d38400b184cecbfa94aa86f4782e6d9304622d810b1,7046.0,,,
+https://api.github.com/repos/Dr-Ali-Ahmed/dao-delegation-replication/commits?per_page=1,2026-12-01T07:13:22.678985+00:00,200,data\raw\retry_v3_ahmed_github.json,c15ea12d30c1f4386e1f4da32ffbadd7507579b8bfd3e529bb06b221a5be1eaa,3625.0,,,
+https://hub.snapshot.org/graphql,2026-12-01T07:13:24.332093+00:00,200,data\raw\retry_v3_snapshot_2020.json,699671a256296a7dda710792eb11c9dc11bb7087387f2ef3057e17e5e669cda4,,"{proposals(first:1000,where:{space:""snapshot.dcl.eth"",created_gte:1577836800,created_lt:1609459200},orderBy:""created"",orderDirection:asc){id created start end snapshot choices}}",0.0,

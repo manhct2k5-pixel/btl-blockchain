@@ -1,0 +1,10 @@
+{
+  "source_files": {
+    "experiment.py": "b5807b3910601d3f106a7c5d3b52a0d103c57e02963be05d1d1b02089b650f29",
+    "behavior.py": "e0193625ae243ede0a20413c467636f1df814633ca3235b868f77624121d9ffa",
+    "mechanism.py": "69a71e53f5ac962cedeccee31f9fd275b7e5bf48633c4ca1ba00bb2b5d09c134",
+    "features.py": "bdd9edf5bbda9d9b54efcc6dc305a2e8352d1e6de8f0fa486a69bf226a8c0d95"
+  },
+  "protocol_sha256": "4e40d1c70ea18258b59000c380cba6a59b7db489180d2a7ba97d2e6d5fe0a053",
+  "seeds": 500
+}

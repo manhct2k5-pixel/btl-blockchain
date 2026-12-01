@@ -1,0 +1,8 @@
+{
+  "url": "https://governance.decentraland.org/api/proposals/?limit=100&offset=0",
+  "retrieved_utc": "2026-12-01T07:13:23.825739+00:00",
+  "status": 200,
+  "file": "data\\raw\\retry_v3_governance_latest.json",
+  "sha256": "e41b91886b6392730972b0092b399b74aeb02309d9cc918f579c590cc1a142b1",
+  "bytes": 1260237
+}

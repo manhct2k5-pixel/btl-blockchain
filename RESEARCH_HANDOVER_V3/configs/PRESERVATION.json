@@ -1,0 +1,16 @@
+{
+  "RESEARCH_HANDOVER": {
+    "manifest": "e84333d3352a2a03ef528b7dde570082f8ff810b4ad742d8b0ce6c836884a122",
+    "verified_files": 1122
+  },
+  "RESEARCH_HANDOVER_V2": {
+    "manifest": "2b9efdcd6f14aedca112f2a742874871b663120d782d88c073e781696ca2843c",
+    "verified_files": 2168
+  },
+  "archives": {
+    "RESEARCH_HANDOVER.zip": "93e628764ad9a93dff29ecea43b7247a437bdf9c9a9ef1a931c70e47d98919cb",
+    "RESEARCH_RAW_DATA.zip": "814ff873b65ad8a69506d4aee1a5c3fed913ddcb082ef9ee9f1ab5c8c214c49c",
+    "RESEARCH_HANDOVER_V2.zip": "4ff16e31e8a66ab5c23b771ed836c07406d0740f2cf026134af6ba2611a92c9c",
+    "research_results_v2.xlsx": "2b27de5a60417be657fa6a3b51d3168866cf2ffbb854223b29bf8742f1125e45"
+  }
+}
