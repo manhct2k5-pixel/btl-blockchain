@@ -1,0 +1,8 @@
+{
+  "chapter4/dao_risk_simulator/service.py": {
+    "after": "04325987a08a07297ff9f790d04923022a11f2e4b9f524d3ba2829054de6be4f",
+    "before": "db0a1b1cc02c5eb25588ac41a26c5e87e7209e2be57eb633aaeb5a2b697daace",
+    "reason": "Validate nested imports and UTF-8 byte limits; reject empty mechanism lists; verify complete test status",
+    "snapshot": "service.py.before"
+  }
+}
