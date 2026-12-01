@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-30T19:47:30.225231+00:00",
+  "python": "3.12.10",
+  "evidence": "SYNTHETIC_NETWORK_USER_SUPPLIED_AGGREGATE_TARGETS_NOT_HISTORICAL_REPLAY",
+  "config_sha256": "6f1aafdce0bd613403d0304e5f4ecdcb33ca34c2ac8bf3b78f0118936d23867a",
+  "code_sha256": {
+    "qc2\\mechanism.py": "66ab40d6716880c275893f8be7aefffb3677d4553895c43b3da13ac2e7143dcc",
+    "qc2\\simulator.py": "48b17d4059880bc981031069ca2a8823286ada7cc4563e8e79e576c79faf6ad0",
+    "tools\\run_qc2_experiments.py": "ad349e47a722b60d6d04fdeb4178cee6a203b8c7be7acb236fc62b445bb8c2fe"
+  },
+  "independent_seeds": 30,
+  "configurations": 90,
+  "config_seed_runs": 2700,
+  "proposal_evaluations": 16200,
+  "paired_random_streams": true,
+  "disabled_qc2_exact_match_checked": true,
+  "elapsed_seconds": 620.748917799996,
+  "uncertainty": "mean and sample SD, t-based 95% CI over seed averages; no proposal-level pseudoreplication",
+  "minimum_attack_cost": "UNAVAILABLE_NOT_ZERO",
+  "recommendation_criterion": "minimize top1 while retaining >=95% baseline participation",
+  "outputs": {
+    "a_metrics_by_cap.png": "e6d7c9eb76a88f913279bfd653e0c051fddf00a744e39269fa8785f1a31bb381",
+    "a_metrics_by_cap.svg": "03da43e12eca629f925bcba811942b97311796e1bb6b5039889c7ad5269f573b",
+    "b_concentration_participation.png": "017908cbe08e34d1255286b6977f163c84b8b2f5b2c7010c3ffb70156e78435c",
+    "b_concentration_participation.svg": "ab261341a1c21f7ebd0fcc0592a0ccc48e99eab7875c883a743fe8f5049f5e90",
+    "c_reaction_sensitivity.png": "ab888f5a6336ed3194e0a8e428ed49783882d5d14dc96f50690f8e45b3152064",
+    "c_reaction_sensitivity.svg": "91cb89fa9e9250cadb3e3f5df04271ea0ec0a8c6245c146aca6704398f23f504",
+    "effective_config.json": "6e816de340957913cf155f97c014d7bec7170edac21be8045214c7dcf643d9bf",
+    "proposal_results.csv": "a888e36bda22f78e286b35006b27093e082093ff1045f0199a207ca470b41983",
+    "README.md": "963b20030f5f0d71316e1b1ca175499f45f41ecf3e7f5ec3f0c75c113e413e83",
+    "seed_results.csv": "b22f560b9a0ce4799708c8cc5ded9519082fa0dc01d7fadb726d455e30184797",
+    "summary.csv": "79a79438ee3abe940ece46051f6dfb5b98468dc54df2cb33e81aaebe0e109918"
+  }
+}

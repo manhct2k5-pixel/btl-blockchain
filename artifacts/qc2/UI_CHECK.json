@@ -1,0 +1,23 @@
+{
+  "initial_ui": "PASS",
+  "one_seed_execution": "PASS",
+  "exported_config_loads_in_cli": "PASS",
+  "metrics": [
+    {
+      "label": "Top1 / VP tham gia",
+      "value": "4.28%"
+    },
+    {
+      "label": "Nakamoto (>50%)",
+      "value": "66.86"
+    },
+    {
+      "label": "VP tham gia / nguồn",
+      "value": "79.20%"
+    },
+    {
+      "label": "VP mất do phần bị trả / nguồn",
+      "value": "7.00%"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "experiments": {
+    "main": {
+      "configurations": 90,
+      "proposal_rows": 16200,
+      "independent_seeds": 30,
+      "baseline_equal_across_unused_settings": true,
+      "cap_and_loss_accounting": true,
+      "output_hashes_match": true
+    },
+    "sybil": {
+      "configurations": 15,
+      "proposal_rows": 2700,
+      "independent_seeds": 30,
+      "baseline_equal_across_unused_settings": true,
+      "cap_and_loss_accounting": true,
+      "output_hashes_match": true
+    }
+  },
+  "exact_cap_equivalence_checks": 1350,
+  "full_first_seed_replay_proposal_rows": 540,
+  "unit_and_regression_tests": 76,
+  "current_legacy_ui_tests": 8,
+  "ui_check": "UI_CHECK.json",
+  "source_snapshot_index": "RUN_SOURCE.json",
+  "archived_test_note": "Old UI immutable-service certificate predates authorized maintenance; its known service hash failure is retained in legacy_ui_tests.xml. Current project integrity passed 2117 hashes; current UI gate runs 8 behavioural tests, as docs/PROJECT_MAP.md specifies.",
+  "code_changes_after_full_runs": "Largest-first supports multiple edges from one donor; config switch validation. Cap allocations for all 30 source worlds, all caps/policies and k=1/2/5 exactly match the source at run. All 90 configurations of the first seed replay identically. Model source snapshots preserve full-run provenance."
+}

@@ -1,0 +1,29 @@
+{
+  "source_used_for": "main and sybil full 30-seed runs",
+  "files": {
+    "qc2/__init__.py": {
+      "snapshot": "artifacts/qc2/source_at_run/qc2/__init__.py",
+      "sha256": "7c64333c12147a039e8cc06bd8c85506f7bcbb0a64b551c8c7af7d9a925934d1"
+    },
+    "qc2/mechanism.py": {
+      "snapshot": "artifacts/qc2/source_at_run/qc2/mechanism.py",
+      "sha256": "1a142294bd35c8943f2becde5003a58b48b7d4bee12fc1fe8b192b2af5eb8cab"
+    },
+    "qc2/simulator.py": {
+      "snapshot": "artifacts/qc2/source_at_run/qc2/simulator.py",
+      "sha256": "48b17d4059880bc981031069ca2a8823286ada7cc4563e8e79e576c79faf6ad0"
+    },
+    "qc2/config.example.json": {
+      "snapshot": "artifacts/qc2/source_at_run/qc2/config.example.json",
+      "sha256": "f71a7782551dea5783c99479fa7ef8291d2ce5bebcc6679f9debce431b8bead0"
+    },
+    "qc2/config.sybil.json": {
+      "snapshot": "artifacts/qc2/source_at_run/qc2/config.sybil.json",
+      "sha256": "721c401d241d5970e0012a0cc8b7b6fcb87530a151f2ca3675f8fed89ce05f87"
+    },
+    "tools/run_qc2_experiments.py": {
+      "snapshot": "artifacts/qc2/source_at_run/tools/run_qc2_experiments.py",
+      "sha256": "aee72a3dd5f88605f5bcd3be2bc8359fedcab141c9895bffdf01990589b03984"
+    }
+  }
+}
