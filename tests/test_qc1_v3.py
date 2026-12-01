@@ -74,10 +74,14 @@ def test_future_rejected():
     f=feature();f['max_observed_end']=10
     with pytest.raises(AssertionError):predict(f,1,12)
 
+def _run_v3_ui():
+    from qc1_v3.ui import main
+    main()
+
+
 def test_v3_viewer_filters_and_has_no_legacy_controls():
     from streamlit.testing.v1 import AppTest
-    from pathlib import Path
-    app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app_v3.py'),default_timeout=60).run()
+    app=AppTest.from_function(_run_v3_ui,default_timeout=60).run()
     assert not app.exception
     app.selectbox(key='v3_alpha').select('1/3').run()
     assert not app.exception
