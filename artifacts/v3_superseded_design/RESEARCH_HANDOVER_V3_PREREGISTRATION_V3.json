@@ -1,0 +1,55 @@
+{
+  "locked_at_utc": "2026-12-01T06:56:35.229211+00:00",
+  "publicly_registered": false,
+  "previously_inspected_data": true,
+  "protocol_sha256": "1ccfb392d8085e6836a846ff2abc3792e76b0f9ae199149fa5f068220bf61567",
+  "protocol": {
+    "version": "V3-conditional-1",
+    "questions": [
+      "When does QC1 create/remove wallet withdrawal pivotality?",
+      "Can a pre-reform fitted conditional agent model predict post-reform POI patterns better than simple benchmarks?",
+      "Which proxy or scenario alpha regions survive declared uncertainty?"
+    ],
+    "H1": "At least 20% reduction in registered domination rate; original V1 harmful-owner manipulation is not identified by wallet withdrawal pivotality. Report original H1 insufficient for real DAO; separate wallet proxy.",
+    "H2": "Normal-proposal pass loss <=.05; normal social value is unobserved. Historical approved retention is only a proxy.",
+    "H3": "Split-owner manipulation increase <=.05 against paired M0; plus >=.8 one-wallet defense retention when positive. Use full unchanged V2 synthetic sensitivity set, not empirical manipulation probabilities.",
+    "unit": "Historical proposal; agents are wallets, never inferred independent owners. Seeds estimate conditional Monte Carlo precision, not historical sample size.",
+    "QC1": "Exact Fraction: raw Yes>No AND sum_Yes min(v,alpha*T)>=T. T=0 no-op. Actual-rule rounded winning VP sensitivity separate, never redefine QC1.",
+    "whale": "Largest participating wallet with >=10% participating VP; ties first frozen vote order, sensitivity removal of all tied maximizers. Pivotality = outcome differs after withdrawal, unchanged other votes/T. All positive-total eligible proposals in denominator.",
+    "data": "Frozen V1 2020-2026 collection (actually recovered 2021-2026); descriptive all; exact primary replay inherited A/B plus any independently corroborated rule intervals; exploratory C kept separate. No outcome-match sample selection.",
+    "evidence": "Inherit V2 A/B standards. Implementation statement bounds latest deployment, not exact timestamp. POI transition lower bound latest dated explicit not-yet-scheduled statement, upper bound explicit implemented confirmation; metadata only checks compatibility, cannot prove nonretroactivity. Rule grade locked before new replay.",
+    "reform_window": "365 days before transition lower bound and 365 days after upper bound, censor at frozen cutoff; exclude proposals crossing either bound and transition; train on POI closed before lower bound, prior365 days. Also symmetric180-day descriptive sensitivity. No post data for fitting or updating.",
+    "behavioral_design": "Two distinct exercises: T-reform forecast from pre-only observed-wallet risk set/last observed VP, with frozen parameters; alpha scenarios condition explicitly on each final observed proposal environment. Neither estimates full eligible population or ownership ledger.",
+    "reform_model": "Wallet beta-smoothed participation (prior strength5, pooled pre rate), wallet beta-smoothed Yes/abstain choice; recency decay half-life180d. Existing last vote<=90d, returning>90d. Pre-only cohort frequency and lastVP. New-wallet arrival Poisson with pre mean first-time entrants/proposal, VP/choices drawn from pre entrants; synthetic entrants kept separate. Response logit participation += beta*log(T_pre_median/T_target); beta fit bounded[-2,2] on pre data by binomial pooled turnout objective with wallet offsets; if no pre T variation beta=0/unidentified. Not a causal elasticity. No post-outcome/VP/count input.",
+    "benchmarks": "Frozen pre mean for all seven metrics; OLS time trend pre only, clip rate predictions[0,1], nonnegative counts/VP. Agent model evaluated both at actual T and frozen pre T using common random numbers.",
+    "validation_metrics": [
+      "wallets",
+      "total_vp",
+      "yes_no_ratio",
+      "top1",
+      "nakamoto",
+      "withdrawal",
+      "passed"
+    ],
+    "yes_no_ratio": "Yes VP/(Yes+No VP), not unbounded odds; undefined if denominator0, report coverage.",
+    "validation_gate": "At least30 pre and30 post independent proposals, >=6 occupied months on each side, interpretable historical threshold evidence. Require all seven absolute mean errors: wallets/totalVP <=20% pre mean, yes share/top1/pass/pivotality <=.05, Nakamoto <=20% max(1,pre mean); and simultaneous 95% paired monthly-block bootstrap upper bound of normalized MAE(model)-MAE(each benchmark)<0. No retuning if fail. Narrow purpose only; V2 MH1-MH7 unchanged and not rerun/reclassified.",
+    "causal": "No causal effect identification absent credible counterfactual and uncontaminated concurrent changes. Descriptive monthly segmented OLS with HAC lag1 if >=12 occupied months each side, otherwise no ITS; pretrend and composition reported. No automatic control group among other types.",
+    "alpha_scenarios": "Full cartesian response r=-1,0,1; coordination q=0,.25,.5; hypothetical entrants e=0,.1 of observed count, VP funded by transfer .1 of transferable existing Yes VP with .5 locked share. State fixed observed VP, choices initial observed; existing/returning tags from strictly earlier closed history. Fit prior choice/return probabilities on closed past only. Sequential decisions observe only current simulated tally, own state and mechanism; r affects logit participation via lost capped influence; q induces conditional alignment with current Yes/No leader. These r/q/e are sensitivity ranges, not estimated empirical intervals. Opposite/zero reactions included. All actors can abstain; no fake normal labels.",
+    "alphas": [
+      "1",
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/10"
+    ],
+    "precision": "Independent pilot32 seeds; final N=max(128,ceil(32*(max pilot 95% halfwidth/.01)^2)), cap4096 with precision failure explicitly reported. Apply to paired proposal-averaged pass/pivotality differences across all scenarios/alphas. Pilot seeds810000+, final820000+. Reform pilot910000+, final920000+ with seven errors normalized by registered tolerances and MC halfwidth target.1; cap4096, minimum128. Fixed simulator before pilots.",
+    "historical_inference": "5000 paired bootstrap replicates by calendar-month clusters; preserve all proposals sharing month. Additional moving3-month blocks and connected-wallet components sensitivity. Bonferroni across six alpha x supported type-year groups x two proxy constraints. Report component count, giant component; cannot claim independent wallets or full dependence control. No seed pseudoreplication.",
+    "continuous": "All exact full/without critical roots define half-open intervals; include alpha1 endpoint, zero domain separately. Evaluate all intervals per type-period and pooled, without finite-grid interpolation. Continuous mechanical regions census only; adjusted inference limited six registered alphas.",
+    "optimization": "Historical proxy: withdrawal relative reduction>=.2 and approved retained>=.95, distinguish point census region from six-alpha adjusted evidence. Conditional ABM: same proxy, worst across full r/q/e set; normal/H1 owner outcomes remain unidentified. Full robust policy requires true H1/H2 plus .8 Sybil defense in entire unchanged V2 set, cannot certify from proxies. Choose largest feasible alpha (least restrictive) only within identified scope. Unknown constraints =>insufficient_evidence; demonstrably violated scenario constraints=>no_feasible_alpha within that scenario set, do not confuse.",
+    "partial_identification": "A observed ballots/API components; B conditional estimates; C owners, intent, normal benefit, split cost, alpha response and coordination. With unconstrained normal labels pass-loss bounds from subset allocations; owner partitions range same-wallet to merged all; report no empirical prior for C.",
+    "evidence_levels": "Internal L1 math/tests; L2 evidenced-rule replay; L3 narrow behavior validation only if locked gate passes; L4 robust policy all required empirical/identification/validation conditions. No real alpha deployment observed.",
+    "confirmatory": "Prelocked V3 comparisons on previously inspected data = temporal reanalysis, not pristine holdout; exact theorems not fitted. Historical breakpoint regions and sensitivity scenario simulations exploratory; no QC1 field efficacy claim.",
+    "failure": "Complete math, historical replay and labeled conditional scenarios even if reform gate fails. Publish all scenarios, empty regions and precision failures. Never relax V2 MH criteria. No transactions; no Word rewrite."
+  }
+}

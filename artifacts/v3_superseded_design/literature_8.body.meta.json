@@ -1,0 +1,5 @@
+{
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4259599",
+  "error": "HTTPSConnectionPool(host='papers.ssrn.com', port=443): Max retries exceeded with url: /sol3/papers.cfm?abstract_id=4259599 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+  "file": "data\\raw\\literature_8.body"
+}
