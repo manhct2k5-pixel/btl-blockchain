@@ -6,9 +6,16 @@ __pycache__/
 .mypy_cache/
 .venv/
 .venv-v3/
+.venv-demo/
 .env
 .env.*
 !.env.example
+
+# Generated document previews and temporary Office locks
+artifacts/huong_dan_demo/qa/
+artifacts/demo_upgrade_20261202/qa/
+~$*.docx
+~$*.xlsx
 
 # Local security audit logs (not part of project)
 research/security-audit-20261120/
