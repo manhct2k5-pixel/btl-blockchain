@@ -1,0 +1,26 @@
+{
+  "errors": 0,
+  "failures": 0,
+  "historical_ux_contract_deselected": 1,
+  "historical_ux_contract_reason": "UI-only V2 immutable-service claim predates this bug-fix task",
+  "mode": "quick",
+  "preservation": {
+    "generated_certificates": [
+      "chapter4/dao_risk_simulator/MODEL_MANIFEST.json",
+      "chapter4/dao_risk_simulator/VERIFICATION.json"
+    ],
+    "hashes_checked": 2117,
+    "intentional_source_changes": [
+      "chapter4/dao_risk_simulator/service.py"
+    ],
+    "relocated_files": 2119
+  },
+  "scope_counts": {
+    "app": 62,
+    "maintenance": 146,
+    "ux_v2_behavior": 8
+  },
+  "skips": 0,
+  "total_tests": 216,
+  "zero_collection": false
+}

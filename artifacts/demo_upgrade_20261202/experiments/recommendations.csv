@@ -1,0 +1,4 @@
+﻿threshold,feasible_alphas,n_feasible,n_undefined_cells,n_scenarios,conclusion,stability
+500000,,0,0,27,Không tìm được Alpha phù hợp trong phạm vi khảo sát: không mức nào đồng thời đạt giảm phụ thuộc ≥20% và giảm thông qua ≤5 điểm phần trăm trong mọi kịch bản.,Chưa có phương án khả thi được khoảng Monte Carlo hỗ trợ ở mọi kịch bản; xem chi tiết seed và khoảng bất định.
+1000000,,0,0,27,Không tìm được Alpha phù hợp trong phạm vi khảo sát: không mức nào đồng thời đạt giảm phụ thuộc ≥20% và giảm thông qua ≤5 điểm phần trăm trong mọi kịch bản.,Chưa có phương án khả thi được khoảng Monte Carlo hỗ trợ ở mọi kịch bản; xem chi tiết seed và khoảng bất định.
+6000000,,0,0,27,Không tìm được Alpha phù hợp trong phạm vi khảo sát: không mức nào đồng thời đạt giảm phụ thuộc ≥20% và giảm thông qua ≤5 điểm phần trăm trong mọi kịch bản.,Chưa có phương án khả thi được khoảng Monte Carlo hỗ trợ ở mọi kịch bản; xem chi tiết seed và khoảng bất định.

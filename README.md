@@ -1,5 +1,24 @@
 # Decentraland DAO · Research & Risk Simulator
 
+## Demo Streamlit báo cáo BTL (Nhóm 06 · PTIT)
+
+Chạy ứng dụng thuyết trình V3 và phần mở rộng minh họa T × α:
+
+```powershell
+python project.py run
+```
+
+Sau đó mở **http://127.0.0.1:8501** (hoặc **http://localhost:8501**).
+
+Xem [hướng dẫn và kịch bản thuyết trình 5–7 phút](docs/DEMO_BTL.md).
+Bản gọn để chuyển máy: `artifacts/streamlit_demo/Decentraland_BTL_Streamlit.zip`.
+Demo dẫn qua năm phần: cơ chế → khảo sát hàng loạt → ma trận T × α → đề xuất thật
+→ kết luận. Có bộ tham chiếu 50 seed, 729.000 kết quả cặp, xuất ZIP/CSV/JSON,
+và đối chiếu đầy đủ 133 đề xuất cấp B. Nếu cổng 8501 bận, thêm `--port 8503`.
+Phần mở rộng là mô phỏng độ nhạy tổng hợp, không thay mô hình nghiên cứu V3.
+Xem [giao thức thực nghiệm](docs/EXPERIMENT_T_ALPHA_PROTOCOL.md) và
+[báo cáo rà soát](docs/UPGRADE_REVIEW_20261202.md).
+
 Giai đoạn 2: [bàn giao V2](RESEARCH_HANDOVER_V2/CHATGPT_HANDOVER_V2.md) và
 [trạng thái V2](RESEARCH_HANDOVER_V2/COMPLETION_STATUS_V2.json).
 V2 bổ sung registry bằng chứng, replay mức B và so sánh ba M0 mới theo thời gian.
@@ -12,20 +31,23 @@ Chưa có mô hình đạt toàn bộ gate để xác nhận hiệu quả QC1 th
 Nghiên cứu QC1 mới: [bàn giao](RESEARCH_HANDOVER/CHATGPT_HANDOVER.md),
 [kết quả kiểm định](RESEARCH_HANDOVER/tables/Hypothesis_Testing.csv) và
 [trạng thái hoàn thành](RESEARCH_HANDOVER/logs/COMPLETION_STATUS.json).
-Chọn **Nghiên cứu QC1** trong thanh bên ứng dụng để điều chỉnh α, mức tập trung,
-số ví cùng chủ và so sánh M0/QC1. M0 chưa đạt kiểm định ngoài mẫu; kết quả ABM
-chỉ có điều kiện trong mô hình giả định. Phát lại lịch sử đủ bằng chứng triển khai
-quy tắc chưa hoàn tất. Xem hướng dẫn tái lập trong `RESEARCH_HANDOVER/15_REPRODUCIBILITY_GUIDE.md`.
+Trong demo, chọn **Khám phá cơ chế** để thử từng ví, **Mô phỏng nhiều lượt** để
+điều chỉnh α/mức tập trung/tham gia, hoặc **Đối chiếu thực tế** để xem phiếu cấp B.
+ABM là mô hình giả định chưa được xác nhận hiệu quả cho DAO thực tế. Công cụ và
+kết quả nghiên cứu cũ được lưu để tái lập; xem `RESEARCH_HANDOVER/15_REPRODUCIBILITY_GUIDE.md`.
 
-Yêu cầu Python 3.12. Từ thư mục này:
+Chỉ chạy demo: Python 3.12 trở lên, dùng danh sách thư viện gọn; môi trường đã kiểm tra là Python 3.14 trên Windows.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-streamlit.txt
 .\.venv\Scripts\python.exe project.py run
 ```
 
 Nếu môi trường hiện tại đã có thư viện, dùng `python project.py run`. Mở http://127.0.0.1:8501. Đổi cổng bằng `python project.py run --port 8503`. Có thể chạy trực tiếp `python -m streamlit run app.py`.
+
+Để chạy bộ nghiên cứu và toàn bộ kiểm thử, dùng Python 3.12 và `requirements.txt`.
+Môi trường `.venv-v3` hiện tại tiếp tục dùng được.
 
 ## Cấu trúc
 
@@ -33,10 +55,18 @@ Nếu môi trường hiện tại đã có thư viện, dùng `python project.py
 |---|---|
 | `app.py` | Điểm chạy Streamlit ổn định |
 | `project.py` | Lệnh chạy, kiểm thử, kiểm tra tính toàn vẹn và dọn cache |
-| `tools/` | Công cụ bảo trì dự án |
+| `dao_demo/` | Giao diện năm phần, mô phỏng cặp và dữ liệu tham chiếu ngoại tuyến |
+| `qc1_v3/` | Cơ chế QC1 chính xác và pipeline nghiên cứu V3 |
+| `qc1_research/`, `qc1_v2/`, `qc2/` | Các pipeline còn được dùng để tái lập và chạy thí nghiệm |
+| `tools/` | Công cụ dữ liệu, đóng gói và bảo trì |
+| `tools/documents/` | Mã dựng và kết xuất tài liệu Word |
 | `tests/` | Kiểm thử hồi quy cho các lỗi được sửa và công cụ vận hành |
-| `docs/` | Bản đồ dự án và ghi chú bảo trì hiện hành |
+| `docs/` | Hướng dẫn, bản đồ dự án và ảnh nguồn tài liệu |
+| `datasets/` | Dữ liệu thu thập phục vụ nghiên cứu |
 | `research/` | Dữ liệu, mô hình, tài liệu và các bản bàn giao nghiên cứu |
+| `RESEARCH_HANDOVER*` | Hồ sơ nghiên cứu và bản phát hành có kiểm tra toàn vẹn |
+| `artifacts/streamlit_demo/` | ZIP demo và ảnh giao diện hiện tại |
+| `artifacts/huong_dan_demo/` | Bản Word hướng dẫn cuối cùng và hồ sơ kiểm tra |
 | `artifacts/maintenance/` | Nhật ký, mã băm, snapshot và kết quả kiểm chứng lần bảo trì này |
 
 Xem [bản đồ nghiên cứu](docs/PROJECT_MAP.md) và [các lỗi đã sửa](docs/MAINTENANCE.md).

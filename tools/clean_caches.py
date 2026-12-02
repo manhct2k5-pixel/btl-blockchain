@@ -9,13 +9,18 @@ ROOT = Path(__file__).resolve().parents[1]
 CACHE_NAMES = {'__pycache__', '.pytest_cache', '.ruff_cache', '.mypy_cache'}
 EXCLUDED = {'.git', '.venv', 'venv', 'node_modules'}
 
+
+def is_environment(path):
+    """A project may use .venv-v3 or an arbitrarily named Python environment."""
+    return path.name.startswith(('.venv-', 'venv-')) or (path / 'pyvenv.cfg').is_file()
+
 def find_caches(root):
     root = root.resolve()
     found = []
     for current, directories, _ in os.walk(root, followlinks=False):
         for name in list(directories):
             path = Path(current) / name
-            if path.is_symlink() or path.is_junction() or name in EXCLUDED:
+            if path.is_symlink() or path.is_junction() or name in EXCLUDED or is_environment(path):
                 directories.remove(name)
             elif name in CACHE_NAMES:
                 path.resolve().relative_to(root)

@@ -67,7 +67,7 @@ def test_unreadable_verification_is_not_a_crash(monkeypatch):
 
 def test_import_error_is_friendly_and_can_recover(request_data):
     from streamlit.testing.v1 import AppTest
-    at = AppTest.from_file(str(PROJECT / 'app.py'), default_timeout=30).run()
+    at = AppTest.from_file(str(RESEARCH / 'chapter4/dao_risk_simulator/app.py'), default_timeout=30).run()
     at.radio(key='page').set_value('Tái lập & xuất').run()
     malformed = deepcopy(request_data)
     malformed['config']['voters'] = []

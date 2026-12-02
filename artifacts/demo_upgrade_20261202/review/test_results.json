@@ -1,0 +1,95 @@
+{
+  "scopes": [
+    {
+      "scope": "initialization",
+      "passed": 33,
+      "exit_code": 0
+    },
+    {
+      "scope": "behavior",
+      "passed": 49,
+      "exit_code": 0
+    },
+    {
+      "scope": "token_weighted",
+      "passed": 31,
+      "exit_code": 0
+    },
+    {
+      "scope": "qv",
+      "passed": 32,
+      "exit_code": 0
+    },
+    {
+      "scope": "ve_cap",
+      "passed": 52,
+      "exit_code": 0
+    },
+    {
+      "scope": "attack_model",
+      "passed": 50,
+      "exit_code": 0
+    },
+    {
+      "scope": "pilot",
+      "passed": 30,
+      "exit_code": 0
+    },
+    {
+      "scope": "main_mc",
+      "passed": 10,
+      "exit_code": 0
+    },
+    {
+      "scope": "main_audit_v2",
+      "passed": 3,
+      "exit_code": 0
+    },
+    {
+      "scope": "sensitivity",
+      "passed": 20,
+      "exit_code": 0
+    },
+    {
+      "scope": "sensitivity_audit_v2",
+      "passed": 43,
+      "exit_code": 0
+    },
+    {
+      "scope": "baseline",
+      "passed": 45,
+      "exit_code": 0
+    },
+    {
+      "scope": "ch3_margins",
+      "passed": 27,
+      "exit_code": 0
+    },
+    {
+      "scope": "ch3_critical",
+      "passed": 18,
+      "exit_code": 0
+    },
+    {
+      "scope": "app",
+      "passed": 62,
+      "exit_code": 0
+    },
+    {
+      "scope": "inherited_ux_v2",
+      "passed": 8,
+      "exit_code": 0
+    },
+    {
+      "scope": "active_project",
+      "passed": 221,
+      "exit_code": 0
+    }
+  ],
+  "total_passed": 734,
+  "failing_scopes": [],
+  "deselected_historical_contract": 1,
+  "deselection_reason": "Inherited UI-V2 immutable-service freeze predates earlier documented bug fix; relocation and current source hashes verified independently. No new exclusions.",
+  "native_runtime": "Python 3.14.6",
+  "scope": "Fresh execution of inherited model suites and active tests; writes test artifacts only, no frozen certificates regenerated."
+}

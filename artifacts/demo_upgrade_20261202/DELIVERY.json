@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "source_document_changes": 30,
+  "portable_zip": "artifacts\\streamlit_demo\\Decentraland_BTL_Streamlit.zip",
+  "portable_sha256": "b25d686f808230b0f4d9dde4a30a31347810884832a506fc4786073b661ed54c",
+  "portable_bytes": 12976184,
+  "portable_manifest_files": 49,
+  "word_pages": 18,
+  "word_images": 7,
+  "word_sha256": "4c64bea79aa40b563baef834dee55fbc997848138718ceb715523ce302b90f98",
+  "tests_passed": 734,
+  "historical_freeze_contract_deselected": 1,
+  "reference_rows": 729000,
+  "scenario_cells": 486,
+  "seeds": 50,
+  "feasible_alphas_all_scenarios_by_T": {
+    "500000": [],
+    "1000000": [],
+    "6000000": []
+  },
+  "protected_files_unchanged": 11195,
+  "design_evaluation": "PASS",
+  "primary_outputs": [
+    "Huong_dan_demo_T_Alpha.docx",
+    "experiments/all_results.zip",
+    "experiments/recommendations.csv",
+    "review/changed_files.json"
+  ],
+  "policy": "No validated DAO-optimal alpha identified; normal-proposal labels and validation evidence remain missing."
+}

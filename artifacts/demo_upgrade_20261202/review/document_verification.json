@@ -1,0 +1,11 @@
+{
+  "file": "artifacts/demo_upgrade_20261202/Huong_dan_demo_T_Alpha.docx",
+  "sha256": "4c64bea79aa40b563baef834dee55fbc997848138718ceb715523ce302b90f98",
+  "pages": 18,
+  "embedded_images": 7,
+  "qa": "Native Windows Word COM EMF export; all18PNG pages visually inspected; no clipping, overflow or blank pages observed.",
+  "standard_renderer": "Unavailable: bundled dependency runtime absent, render_docx.py failed: pdf2image missing; LibreOffice unavailable. Existing python-docx helper and nativeWord used.",
+  "qa_path": "artifacts/demo_upgrade_20261202/qa",
+  "output_format": "docx",
+  "pdf_delivered": false
+}

@@ -1,0 +1,166 @@
+{
+  "compared_to": "baseline/source_manifest.json; excludes pre-existing git diff",
+  "source_and_document_changes": [
+    {
+      "path": ".gitignore",
+      "kind": "modified",
+      "before": "48cb0e7cfc5fe20e88b68a61d8fac49280d8a3042b0b9c9b9e9cd42a4cd9d108",
+      "after": "bab653b32d675c308af8ab9ae4c162c7bf9133b86300c8f7e40497b1327c0e27"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "before": "f1fccf5c68c488c88f514087c4bdcf97751d30ae8e8cc17f513c54f1731627b4",
+      "after": "4e91fd7d25dc38907da5365ca74bdc49f3d5939c139fe331029ed36bb2cced1c"
+    },
+    {
+      "path": "dao_demo/batch.py",
+      "kind": "added",
+      "after": "399ff7b3a08ef82a2ead7d05b63d33a101f04eccc4c81cef9f9ce74c03669f2a"
+    },
+    {
+      "path": "dao_demo/batch_views.py",
+      "kind": "added",
+      "after": "070b56dfa327422b56c693d5457f25690995875767593785ff38e3569965f214"
+    },
+    {
+      "path": "dao_demo/case_views.py",
+      "kind": "added",
+      "after": "5e7f36a7f5c8d557d640abc56bf74c7dd7236458b314f34e869fff150709d8dc"
+    },
+    {
+      "path": "dao_demo/cases.py",
+      "kind": "added",
+      "after": "42deddbd8e0c461ea3524a3acad1c0904fdc9378f4670c32ad5da4a68cd1d80a"
+    },
+    {
+      "path": "dao_demo/data/proposal_metadata.json.gz",
+      "kind": "added",
+      "after": "6f8b8c83923ce467f553dfbc0b826d44529467f607e531d19ca58d89ebeac7d0"
+    },
+    {
+      "path": "dao_demo/data/reference_rounds.csv.gz",
+      "kind": "added",
+      "after": "f74b72cf3a32072bda7b0f84030e48a2bf18982a751498cc6bbc87e4877e2eaf"
+    },
+    {
+      "path": "dao_demo/data/reference_summary.json",
+      "kind": "added",
+      "after": "954bd49e5415964ab24fdeb502e820bfb80d24bafad47b090eaba04968569031"
+    },
+    {
+      "path": "dao_demo/engine.py",
+      "kind": "modified",
+      "before": "630f7d2f6893fccddb7594f5dd5c2c4860800bbf0841709a0d1a8f97bf4c17fe",
+      "after": "6240b89f2d18f6be2861dbce57dfc6e436c0998a4364b002940d87ba23ad2432"
+    },
+    {
+      "path": "dao_demo/style.py",
+      "kind": "modified",
+      "before": "7a294f2301945726a7622b69c35818db78a34ba825747120273975b5f205aead",
+      "after": "f627eff917348229aa4ed9a60778e4b1a03bd1cfd80c9984e50c5e37dc763f10"
+    },
+    {
+      "path": "dao_demo/views.py",
+      "kind": "modified",
+      "before": "d887584a00e14f827f44a718655a4e24db68971cf5fcf4d91d86a6e9ee0763fa",
+      "after": "09b3e8a987212c410f13bf23a4527ba4cd480c268b22a36d8dd126b4558ed856"
+    },
+    {
+      "path": "docs/DEMO_BTL.md",
+      "kind": "modified",
+      "before": "ccc8447e8430d17d0c99edb801637f23d008d5628842100fe57a8e9311a23b1a",
+      "after": "13d8396c27dee3c6887b79b304d8bff088697480d7545f3dafa755e4cb30b024"
+    },
+    {
+      "path": "docs/EXPERIMENT_T_ALPHA_PROTOCOL.md",
+      "kind": "added",
+      "after": "73f377f80f36325a487081b2f81e2520b895bf8abfa5543cdc505d43d8243834"
+    },
+    {
+      "path": "docs/PROJECT_MAP.md",
+      "kind": "modified",
+      "before": "4302601c17762f6a3d6f56131e777bdc8bf4f3c06d6f68d34101b15aca76ba8c",
+      "after": "708c339e168ccfdaf226711ecc5b6520868b8e6980fff6c573a1144cb3abc630"
+    },
+    {
+      "path": "docs/UPGRADE_REVIEW_20261202.md",
+      "kind": "added",
+      "after": "0b71a886ff47de3b3947941080c355dfa27c174d30ed1d09a46d187bf738b578"
+    },
+    {
+      "path": "requirements-streamlit.txt",
+      "kind": "modified",
+      "before": "db899a261330657400dce1c50c5b0185d7f42b3d6bb6b6e61116557cc597d0e0",
+      "after": "7c6280ef7fecf706460db2774f62153b12ce83a866861efce0d87370883f211d"
+    },
+    {
+      "path": "tests/test_demo_batch.py",
+      "kind": "added",
+      "after": "7e5dd83fa92456d1a0355fd6b791b3066efdcb4e29a9ab82e18e2b864846bd26"
+    },
+    {
+      "path": "tests/test_demo_upgrade_ui.py",
+      "kind": "added",
+      "after": "47b90fd15ec43efaa8bdc395a41cdd2586060f05e2d7c2b901a934fa3c8b4a52"
+    },
+    {
+      "path": "tools/audit_demo_upgrade.py",
+      "kind": "added",
+      "after": "44890eb407b1dd3cbe85f1835cd281a7ee5e17cb362660e3129d4bb893e08686"
+    },
+    {
+      "path": "tools/documents/build_upgrade_guide.py",
+      "kind": "added",
+      "after": "e4cd0d2e4d7a4d9342e26ee3748a049c59e70fd311ad31da70669dda24cff105"
+    },
+    {
+      "path": "tools/documents/render_upgrade_guide.ps1",
+      "kind": "added",
+      "after": "12e735b8b91917a06fff40eab4d99e01d0e0bb58ee396de6371a9af09a6b0344"
+    },
+    {
+      "path": "tools/finalize_demo_delivery.py",
+      "kind": "added",
+      "after": "84bbf0fa5cbe52fbbe397d34e0d32f37e566c0b3a6401b930f1b733cf56b1681"
+    },
+    {
+      "path": "tools/package_btl_demo.py",
+      "kind": "modified",
+      "before": "04bc375838b148ab207dd18a46d723c0d53f88d75b675c13d15be35736eab32f",
+      "after": "a0b4a3ccb7bbb4b25b5298f2cfd37e2c3fb876ed3783c44c3a050d2804214543"
+    },
+    {
+      "path": "tools/plot_demo_grid.py",
+      "kind": "added",
+      "after": "b0423f6dae3a4b093177480141e84592dc3a6c560178615fafadfb78f413a3ba"
+    },
+    {
+      "path": "tools/prepare_demo_cases.py",
+      "kind": "added",
+      "after": "8758c3d5a1b993ef858161fa24fd045faee0b4120d2435fe9c67efb86041170e"
+    },
+    {
+      "path": "tools/run_demo_grid.py",
+      "kind": "added",
+      "after": "db6c2e3246a7c9d1d1276ad961f0d1a0355d4af2610603f9616c7ae89c5b2e05"
+    },
+    {
+      "path": "tools/verify_demo_upgrade.py",
+      "kind": "added",
+      "after": "d3dbc349459d7439378e3f8e1cdc8f5ef132966b4b440192d1e9caed8592cf05"
+    },
+    {
+      "path": "tools/verify_grid_outputs.py",
+      "kind": "added",
+      "after": "4cbb258da9c9890d6d97aacc7a12e1e4998c93543c12f5158388d60c47cbc359"
+    },
+    {
+      "path": "tools/verify_portable_demo.py",
+      "kind": "added",
+      "after": "76066d2941003d9ca912903dc0979bb976a6d9e4bb9342d0259d8cdaaa573007"
+    }
+  ],
+  "outputs": "artifacts/demo_upgrade_20261202 and updated portable ZIP",
+  "previous_word_unchanged": true
+}

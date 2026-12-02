@@ -1,0 +1,28 @@
+{
+  "raw_rows": 729000,
+  "seed_rows": 24300,
+  "scenario_cells": 486,
+  "all_count_columns_reconciled": true,
+  "common_random_draws": true,
+  "baseline_independent_of_alpha_response": true,
+  "alpha_one_equivalence": true,
+  "mechanical_same_ballots_and_whale": true,
+  "mechanical_pass_monotonic": true,
+  "feasible_alphas_by_T": [
+    {
+      "threshold": 500000,
+      "feasible_alphas": "",
+      "n_feasible": 0
+    },
+    {
+      "threshold": 1000000,
+      "feasible_alphas": "",
+      "n_feasible": 0
+    },
+    {
+      "threshold": 6000000,
+      "feasible_alphas": "",
+      "n_feasible": 0
+    }
+  ]
+}

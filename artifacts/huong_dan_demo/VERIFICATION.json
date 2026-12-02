@@ -1,0 +1,14 @@
+{
+  "file": "Huong_dan_chay_va_thuyet_trinh_demo_Decentraland_DAO.docx",
+  "pages": 20,
+  "embedded_figures": 13,
+  "questions_and_answers": 16,
+  "visual_review": "All20pages inspected after final revision; no clipped text, figure overlap or title rule",
+  "renderer": "Microsoft Word native page EMF to PNG at144dpi; packaged renderer unavailable due missing LibreOffice",
+  "final_sha256": "56538f16fc8c51cae1fbef1a4921dc4994a69869a500ca4719e3f9211a919d0f",
+  "bytes": 540919,
+  "builder": "tools/documents/build_demo_guide.py",
+  "source_images": "docs/assets/demo_guide",
+  "preview_regeneration": "tools/documents/render_demo_guide.ps1 and tools/documents/rasterize_demo_guide.py",
+  "qa_previews_removed": true
+}

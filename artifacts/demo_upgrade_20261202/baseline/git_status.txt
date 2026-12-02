@@ -1,0 +1,60 @@
+ M .gitignore
+ D DEMO_STREAMLIT.md
+ M README.md
+ M app.py
+ D app_demo.py
+ D app_v3.py
+ M artifacts/maintenance/APP_TEST_LOG.txt
+ M artifacts/maintenance/CACHE_CLEANUP.json
+ M artifacts/maintenance/MAINTENANCE_TEST_LOG.txt
+ M artifacts/maintenance/QUICK_VERIFICATION.json
+ M artifacts/maintenance/UX_V2_BEHAVIOR_TEST_LOG.txt
+ D artifacts/qc1_figure_review/01.png
+ D artifacts/qc1_figure_review/05.png
+ D artifacts/qc1_figure_review/09.png
+ D artifacts/qc1_figure_review/13.png
+ D artifacts/qc2/profile/README.md
+ D artifacts/qc2/profile/effective_config.json
+ D artifacts/qc2/profile/manifest.json
+ D artifacts/qc2/profile/proposal_results.csv
+ D artifacts/qc2/profile/seed_results.csv
+ D artifacts/qc2/profile/summary.csv
+ D artifacts/qc2/smoke/effective_config.json
+ D artifacts/qc2/smoke/proposal_results.csv
+ D artifacts/qc2/smoke/seed_results.csv
+ D artifacts/qc2/smoke/summary.csv
+ D artifacts/v2_figure_review/01.png
+ D artifacts/v2_figure_review/05.png
+ D artifacts/v2_figure_review/09.png
+ D demo/__init__.py
+ D demo/after-fix.png
+ D demo/engine.py
+ D demo/ui.py
+ D demo_overview.py
+ M docs/MAINTENANCE.md
+ M docs/PROJECT_MAP.md
+ D requirements-demo.txt
+ D run_demo.cmd
+ D run_demo.ps1
+ M tests/test_project_tools.py
+ M tests/test_qc1_ui.py
+ M tests/test_qc1_v3.py
+ M tests/test_request_validation.py
+ D tests/test_streamlit_demo.py
+ D tools/build_streamlit_demo.py
+ M tools/clean_caches.py
+ D tools/organize_workspace.py
+?? .streamlit/
+?? artifacts/demo_upgrade_20261202/
+?? artifacts/huong_dan_demo/
+?? artifacts/maintenance/CACHE_REMOVAL_2026-12-02.json
+?? artifacts/maintenance/WORKSPACE_CLEANUP_2026-12-02.json
+?? artifacts/streamlit_demo/
+?? dao_demo/
+?? docs/DEMO_BTL.md
+?? docs/assets/
+?? requirements-streamlit.txt
+?? tests/test_btl_demo.py
+?? tests/test_demo_lesson.py
+?? tools/documents/
+?? tools/package_btl_demo.py

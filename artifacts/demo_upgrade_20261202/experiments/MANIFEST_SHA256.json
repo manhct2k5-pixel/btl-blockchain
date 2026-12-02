@@ -1,0 +1,15 @@
+{
+  "all_results.zip": "36559e32209c42e82236b4dba92258b2c9f732f78a54f8eb35557e1086a2c358",
+  "alpha_rates.png": "1fb690b026233cdbfbe82a86c7b27777788d00b419827e7842a303cd40f9401f",
+  "cells.csv": "b4552ceda346de75c5850ae825cbe38161c5ee529bbd447420257704797cc599",
+  "historical_regression.json": "899c4dc2b99c00ae04a5082feaa714d25799cf3705c0aacc2737cee22b0fbb81",
+  "matrix_T_alpha.png": "7c0534dbdf53db49c949fec317f3c45740688eac70dff898b2eba07bed1f7818",
+  "prespecified_config.json": "053018ab65b51d4eba301c137c73fcac8e5293faae92c70b828757aa744fc6be",
+  "real_case.json": "bec1ae10c412e22524bf39b1899636a765be9a5e83662ec31b649116357fff6f",
+  "real_case_all_alphas.csv": "baa5583ea7a037899229ff6890b7983c0665b22adf605c2a0adb22a254c6e226",
+  "real_case_matched_simulation.csv": "c0a1414ebc1d4cd3d47068f8ea4cb78afd55b18a72ad469cf2f74dedc3c2d4e5",
+  "recommendations.csv": "8906bef007e2f4ac30cef218e183d34883f48cbd02540486f4e86ae4614c1414",
+  "scenario_results.csv": "cdb327cd8f7ceb04654560d103b8ecd76f52fba521467ef75c50aa4d3657b2ad",
+  "seed_results.csv": "cbd4647bfb9eeb718f4ff8c816d05770266eca3d82741c0984ca8279c2a2a4a6",
+  "tradeoff.png": "bc61645bb20c6938504af90e8b8a2d96b325486acc3c1668a060149c590447a3"
+}

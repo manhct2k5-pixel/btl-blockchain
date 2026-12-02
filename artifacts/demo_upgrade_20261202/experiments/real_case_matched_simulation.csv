@@ -1,0 +1,7 @@
+﻿alpha,m0_pass_rate,qc1_pass_rate,m0_pivotal_rate,qc1_pivotal_rate,n,seed_count,assumption
+1,0.512,0.512,0.506,0.506,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
+1/2,0.512,0.234,0.506,0.228,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
+1/3,0.512,0.078,0.506,0.078,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
+1/4,0.512,0.008,0.506,0.008,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
+1/5,0.512,0.0,0.506,0.0,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
+1/10,0.512,0.0,0.506,0.0,500,50,"VP và T quan sát; 50 seed ×10 phiếu giả định; tham gia 70%, Thuận 68%, trắng 5%; không hiệu chỉnh."
