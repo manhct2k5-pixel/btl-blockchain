@@ -1,0 +1,20 @@
+{
+  "reason": "Controller preference must be shared across aliases, not only the latent choice draw",
+  "changed_expression": {
+    "before": "inclination = .8 * self.world.yes_probability + .2 * uniform(self.world.seed, w, 'inclination')",
+    "after": "inclination = .8 * self.world.yes_probability + .2 * uniform(self.world.seed, self.agents[w].controller or w, 'inclination')"
+  },
+  "previous_source_sha256": "c58a990a7e4fd39b45082bff5cd8bd5e94eb098ff7cde735868a4ea15f4d1c04",
+  "old_protocol_sha256": "e1659723c1e8706c85bd463ef1007c85d71844181f713f71f38f08c93d44e82e",
+  "equivalence": "Only changed expression replaces wallet key by controller-or-wallet in preference initialization. All agents of all reused non-Sybil worlds have controller==wallet. Therefore every computation and latent draw is identical in reused runs.",
+  "verified_unique_initialization_seeds": 60,
+  "reused_world_sequences": 1800,
+  "recomputed_world_sequences": 120,
+  "affected_cells": [
+    "sybil_2",
+    "sybil_5"
+  ],
+  "superseded_output": "artifacts/adaptive_delegation_superseded_controller_preference",
+  "previous_source_snapshot_hash_verified": true,
+  "current_source_sha256": "b4459e36bd651e5603f6643742b95970f46efcb81666fb51dc5a76068f50eb94"
+}

@@ -1,0 +1,16 @@
+{
+  "historical_rows": 40018,
+  "all_baselines_M0_T0": true,
+  "counts_and_transitions_reconciled": true,
+  "exact_continuous_alpha_per_beta": true,
+  "beta_grid_only": true,
+  "QC1_same_T_genuine_relief_zero": true,
+  "zero_baseline_R_undefined": true,
+  "simulation_seed_rows": 32400,
+  "seed_sets": 2,
+  "seeds_per_set": 50,
+  "proposals_per_seed": 30,
+  "conditions": 27,
+  "historical_grade_B": 133,
+  "interpretation": "Exploratory; previously inspected history; seed independence not independent policy confirmation"
+}

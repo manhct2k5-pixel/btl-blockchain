@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "coverage": {
+    "files": 1920,
+    "rows": 480000,
+    "zero_source": 0,
+    "negative": 0,
+    "overcast": 0
+  },
+  "exact_replays": [
+    {
+      "cell": "concentrated_p0.35_c0.025",
+      "partition": "development",
+      "seed": 31000,
+      "exact": true
+    },
+    {
+      "cell": "dispersed_p0.9_c0.1",
+      "partition": "validation",
+      "seed": 91001,
+      "exact": true
+    },
+    {
+      "cell": "near_threshold",
+      "partition": "validation",
+      "seed": 91002,
+      "exact": true
+    },
+    {
+      "cell": "sybil_5",
+      "partition": "validation",
+      "seed": 91003,
+      "exact": true
+    }
+  ],
+  "demo_snapshots": 31,
+  "performance": {
+    "agents": 1104,
+    "rounds": 50,
+    "seconds": 30.13895720000437,
+    "conserved": true,
+    "events_recorded": false
+  },
+  "preservation": {
+    "backup": "D:\\BTL_Blockchain_backups\\before_adaptive_delegation_20261202_224128\\workspace_before.zip",
+    "backup_files": 6385,
+    "protected_files_verified": 6046,
+    "protected_changed": []
+  },
+  "source_lock": "PASS",
+  "seed_completeness": "PASS"
+}

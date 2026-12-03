@@ -1,6 +1,28 @@
 # Decentraland DAO · Research & Risk Simulator
 
+## DAO Governance Simulator với mạng ủy quyền qua nhiều vòng
+
+Mở **Adaptive Delegation Governance** (mục thứ bảy) bằng `python project.py run`.
+Mạng QC2 giữ trạng thái, tin cậy và lịch sử; xử lý cạnh tranh sức chứa, trả VP đúng chủ,
+chuyển đại diện hoặc không tham gia. Có chạy từng pha/vòng/liên tục, tạm dừng,
+kiểm tra tác nhân, nhật ký và đối chứng năm cơ chế.
+
+[Hướng dẫn demo và bài nói 4 phút](docs/DELEGATION_DEMO.md) ·
+[Mô hình và giao thức](docs/DELEGATION_MODEL.md) ·
+[Rà soát nền tảng](docs/DELEGATION_AUDIT.md) ·
+[Báo cáo và đề xuất chính sách](docs/DELEGATION_REPORT.md).
+
+Kết quả nhiều seed: `artifacts/adaptive_delegation/`. Gói ứng dụng mới:
+`artifacts/adaptive_delegation/DAO_Governance_Simulator.zip`.
+[Tải ZIP đã kiểm chứng từ GitHub Release](https://github.com/manhct2k5-pixel/btl-blockchain/releases/tag/v2026.12.03-adaptive-delegation).
+Tái lập: `python project.py delegation --seeds 30 --rounds 50 --workers 6`.
+Mạng và hệ số hành vi là giả định tổng hợp; khả năng triển khai thực tế cần kiểm chứng strategy,
+snapshot và chống Sybil. Kết quả lịch sử Draft 33/37, pivotal 6→1 được kiểm tra từ phiếu gốc
+và tách khỏi đánh giá mạng động. Dữ liệu và kết quả V3 được giữ nguyên.
+
 ## Demo Streamlit báo cáo BTL (Nhóm 06 · PTIT)
+
+Nhánh mới **Adaptive DAO Governance** là mục thứ sáu, sàng lọc theo từng loại bằng điểm gãy Alpha chính xác, Pareto và bốn cơ chế. Xem [kết quả và giới hạn](docs/ADAPTIVE_RESULTS.md), [giao thức](docs/ADAPTIVE_PROTOCOL.md) và Word mới `artifacts/adaptive_governance/Huong_dan_Adaptive_DAO_Governance.docx`. Các phần cũ được giữ nguyên.
 
 Chạy ứng dụng thuyết trình V3 và phần mở rộng minh họa T × α:
 

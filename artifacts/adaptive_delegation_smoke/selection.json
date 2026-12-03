@@ -1,0 +1,27 @@
+{
+  "rule": "Adaptive Delegation must meet R>=20%, L<=5pp in all six main development environments; rank worst R, then lower worst L, then looser cap",
+  "candidates": [
+    {
+      "cap_share": 0.025,
+      "environments": 1,
+      "all_point_gate": true,
+      "all_ci_gate": true,
+      "worst_R": 0.6666666666666667,
+      "worst_L": 0.0
+    }
+  ],
+  "selected": {
+    "cap_share": 0.025,
+    "environments": 1,
+    "all_point_gate": true,
+    "all_ci_gate": true,
+    "worst_R": 0.6666666666666667,
+    "worst_L": 0.0
+  },
+  "independent_validation_seeds": [
+    91000,
+    91001
+  ],
+  "status": "conditional_research_candidate",
+  "real_DAO_recommendation": "insufficient_evidence"
+}

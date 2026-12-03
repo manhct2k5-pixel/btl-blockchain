@@ -1,0 +1,21 @@
+mechanism,n,m0_pass,passed,m0_pivotal,pivotal,R,L,pivotal_change,blocked,new_pass,genuine_relief,new_pivotal,mean_participation,mean_hhi,cell,partition,seed
+M0,5,2,2,2,2,0.0,0.0,0,0,0,0,0,0.3850101,0.224346597129425,concentrated_p0.35_c0.025,development,31000
+T_only,5,2,3,2,1,0.5,-0.2,-1,0,1,1,0,0.3850101,0.224346597129425,concentrated_p0.35_c0.025,development,31000
+Adaptive Delegation,5,2,2,2,1,0.5,0.0,-1,1,1,0,0,0.3410685,0.023988341975975,concentrated_p0.35_c0.025,development,31000
+Combined,5,2,5,2,0,1.0,-0.6,-2,0,3,2,0,0.3410685,0.023988341975975,concentrated_p0.35_c0.025,development,31000
+QC1 reference,5,2,1,2,1,0.5,0.2,-1,1,0,0,0,0.3850101,0.224346597129425,concentrated_p0.35_c0.025,development,31000
+M0,5,2,2,1,1,0.0,0.0,0,0,0,0,0,0.3491683,0.187066125009125,concentrated_p0.35_c0.025,development,31001
+T_only,5,2,2,1,0,1.0,0.0,-1,0,0,1,0,0.3491683,0.187066125009125,concentrated_p0.35_c0.025,development,31001
+Adaptive Delegation,5,2,2,1,0,1.0,0.0,-1,0,0,1,0,0.3398846,0.0262017919137,concentrated_p0.35_c0.025,development,31001
+Combined,5,2,4,1,0,1.0,-0.4,-1,0,2,1,0,0.3398846,0.0262017919137,concentrated_p0.35_c0.025,development,31001
+QC1 reference,5,2,1,1,0,1.0,0.2,-1,1,0,0,0,0.3491683,0.187066125009125,concentrated_p0.35_c0.025,development,31001
+M0,5,0,0,0,0,,0.0,0,0,0,0,0,0.22825025000000002,0.17189837004144998,concentrated_p0.35_c0.025,validation,91000
+T_only,5,0,1,0,0,,-0.2,0,0,1,0,0,0.22825025000000002,0.17189837004144998,concentrated_p0.35_c0.025,validation,91000
+Adaptive Delegation,5,0,1,0,0,,-0.2,0,0,1,0,0,0.3251846,0.023912442749375002,concentrated_p0.35_c0.025,validation,91000
+Combined,5,0,4,0,0,,-0.8,0,0,4,0,0,0.3251846,0.023912442749375002,concentrated_p0.35_c0.025,validation,91000
+QC1 reference,5,0,0,0,0,,0.0,0,0,0,0,0,0.22825025000000002,0.17189837004144998,concentrated_p0.35_c0.025,validation,91000
+M0,5,2,2,2,2,0.0,0.0,0,0,0,0,0,0.35595275,0.201905187992175,concentrated_p0.35_c0.025,validation,91001
+T_only,5,2,3,2,2,0.0,-0.2,0,0,1,0,0,0.35595275,0.201905187992175,concentrated_p0.35_c0.025,validation,91001
+Adaptive Delegation,5,2,4,2,0,1.0,-0.4,-2,1,3,1,0,0.40971399999999997,0.026914404276874998,concentrated_p0.35_c0.025,validation,91001
+Combined,5,2,5,2,0,1.0,-0.6,-2,0,3,2,0,0.40971399999999997,0.026914404276874998,concentrated_p0.35_c0.025,validation,91001
+QC1 reference,5,2,0,2,0,1.0,0.4,-2,2,0,0,0,0.35595275,0.201905187992175,concentrated_p0.35_c0.025,validation,91001

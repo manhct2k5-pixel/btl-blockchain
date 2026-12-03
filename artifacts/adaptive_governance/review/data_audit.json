@@ -1,0 +1,28 @@
+{
+  "raw_proposals": 2856,
+  "duplicate_proposal_ids": 0,
+  "raw_votes": 177802,
+  "duplicate_proposal_wallet_votes": 0,
+  "invalid_vp": 0,
+  "vp_component_sum_mismatches": 0,
+  "ballots_after_proposal_end": 0,
+  "grade_B_cards": 133,
+  "card_types": {
+    "draft": 37,
+    "governance": 32,
+    "poi": 64
+  },
+  "thresholds": {
+    "1000000": 37,
+    "6000000": 32,
+    "500000": 64
+  },
+  "card_errors": [],
+  "past_only_features": 1758,
+  "future_leak_violations": [],
+  "protected_files_verified": 11195,
+  "protected_changed": [],
+  "delegation_scope": "Use final Snapshot vp exactly once per recorded wallet ballot. Never add wallet balances or vp_by_strategy again. Cannot identify owners, delegated principals or Sybil accounts from this audit.",
+  "historical_rule_scope": "B only. POI registry mentions rounding of winning VP; QC1 M0 uses exact raw >=T by protocol, not full production certification.",
+  "overlapping_sources": "Use one frozen dataset; never concatenate newer overlapping collections."
+}

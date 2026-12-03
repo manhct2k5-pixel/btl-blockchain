@@ -15,14 +15,17 @@ def main(argv=None):
     test.add_argument('--quick', action='store_true', help='App and maintenance checks only')
     commands.add_parser('check', help='Verify relocated research file hashes')
     commands.add_parser('qc2', add_help=False, help='Run QC2 experiments; qc2 --help for options')
+    commands.add_parser('delegation', add_help=False, help='Run persistent QC2 research; delegation --help for options')
     qc2_ui = commands.add_parser('qc2-ui', help='Start the QC2 delegation workbench')
     qc2_ui.add_argument('--port', type=int, default=8502)
     clean = commands.add_parser('clean', help='List generated Python caches; --apply removes them')
     clean.add_argument('--apply', action='store_true')
     args, extra = parser.parse_known_args(argv)
-    if extra and args.command != 'qc2':
+    if extra and args.command not in ('qc2','delegation'):
         parser.error('unrecognized arguments: ' + ' '.join(extra))
-    if args.command == 'qc2':
+    if args.command == 'delegation':
+        command = [sys.executable, str(ROOT / 'tools/run_delegation_research.py'), *extra]
+    elif args.command == 'qc2':
         command = [sys.executable, str(ROOT / 'tools/run_qc2_experiments.py'), *extra]
     elif args.command == 'qc2-ui':
         if not 1 <= args.port <= 65535:

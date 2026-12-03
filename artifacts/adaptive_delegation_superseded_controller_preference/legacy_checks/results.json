@@ -1,0 +1,87 @@
+{
+  "scopes": [
+    {
+      "scope": "initialization",
+      "returncode": 0,
+      "passed": 33
+    },
+    {
+      "scope": "behavior",
+      "returncode": 0,
+      "passed": 49
+    },
+    {
+      "scope": "token_weighted",
+      "returncode": 0,
+      "passed": 31
+    },
+    {
+      "scope": "qv",
+      "returncode": 0,
+      "passed": 32
+    },
+    {
+      "scope": "ve_cap",
+      "returncode": 0,
+      "passed": 52
+    },
+    {
+      "scope": "attack_model",
+      "returncode": 0,
+      "passed": 50
+    },
+    {
+      "scope": "pilot",
+      "returncode": 0,
+      "passed": 30
+    },
+    {
+      "scope": "main_mc",
+      "returncode": 0,
+      "passed": 10
+    },
+    {
+      "scope": "main_audit_v2",
+      "returncode": 0,
+      "passed": 3
+    },
+    {
+      "scope": "sensitivity",
+      "returncode": 0,
+      "passed": 20
+    },
+    {
+      "scope": "sensitivity_audit_v2",
+      "returncode": 0,
+      "passed": 43
+    },
+    {
+      "scope": "baseline",
+      "returncode": 0,
+      "passed": 45
+    },
+    {
+      "scope": "ch3_margins",
+      "returncode": 0,
+      "passed": 27
+    },
+    {
+      "scope": "ch3_critical",
+      "returncode": 0,
+      "passed": 18
+    },
+    {
+      "scope": "app",
+      "returncode": 0,
+      "passed": 62
+    },
+    {
+      "scope": "ux_v2_behavior",
+      "returncode": 0,
+      "passed": 8
+    }
+  ],
+  "total_passed": 513,
+  "deselected": 1,
+  "reason": "Archived UI-only freeze assertion predates existing approved model maintenance; preservation is verified separately against pre-task hashes"
+}

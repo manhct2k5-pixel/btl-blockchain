@@ -2,6 +2,8 @@
 
 ## Bắt đầu từ đây
 
+Nhánh mới: `dao_demo/adaptive.py` tìm điểm gãy chính xác và phân rã chuyển trạng thái; `dao_demo/adaptive_views.py` là mục thứ sáu. `tools/run_adaptive_research.py` và `tools/run_adaptive_simulation.py` tạo kết quả trong `artifacts/adaptive_governance`; `dao_demo/data/adaptive_*` dùng cho bản đóng gói ngoại tuyến. Xem `docs/ADAPTIVE_PROTOCOL.md` và `docs/ADAPTIVE_RESULTS.md`.
+
 - Chạy demo: `python project.py run --port 8503`, mở http://127.0.0.1:8503.
 - Hướng dẫn thao tác và lời trình bày: [DEMO_BTL.md](DEMO_BTL.md).
 - Word hướng dẫn mới: [bản năm phần có ảnh](../artifacts/demo_upgrade_20261202/Huong_dan_demo_T_Alpha.docx).

@@ -1,0 +1,5 @@
+# Keep the exact source bytes used by the locked delegation research protocol.
+qc2/dynamic.py text eol=lf
+qc2/mechanism.py text eol=lf
+qc2/simulator.py text eol=lf
+tools/run_delegation_research.py text eol=lf

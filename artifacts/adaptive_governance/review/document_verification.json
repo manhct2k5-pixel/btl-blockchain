@@ -1,0 +1,7 @@
+{
+  "pages": 10,
+  "images": 5,
+  "sha256": "a15d64aa4f7c729c3ba82587a4da8ec627bb18df0cf61151d9bd2c647fbee53a",
+  "QA": "All10nativeWordPNGpages visually inspected, no overflow; standardrenderer unavailable(pdf2image); nativeCOMEMF fallback",
+  "PDF": false
+}

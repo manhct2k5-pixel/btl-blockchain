@@ -13,7 +13,7 @@ from .engine import ALPHAS, SCENARIOS, lesson_snapshot, load_history, replay_his
 from .style import apply_style
 
 BLUE, PURPLE, INK = '#2563eb', '#7c3aed', '#14213d'
-PAGES = ['Khám phá cơ chế', 'Mô phỏng nhiều lượt', 'Kết quả T × α', 'Đối chiếu thực tế', 'Kết luận nghiên cứu']
+PAGES = ['Khám phá cơ chế', 'Mô phỏng nhiều lượt', 'Kết quả T × α', 'Đối chiếu thực tế', 'Kết luận nghiên cứu', 'Adaptive DAO Governance', 'Adaptive Delegation Governance']
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -377,9 +377,15 @@ def main():
     elif page == PAGES[3]:
         from .case_views import case_page
         case_page(historical_page, _wallet_stage, _tally, _lesson_explanation, alpha_label)
-    else:
+    elif page == PAGES[4]:
         from .batch_views import conclusion_page
         conclusion_page()
+    elif page == PAGES[5]:
+        from .adaptive_views import adaptive_page
+        adaptive_page()
+    else:
+        from .delegation_views import delegation_page
+        delegation_page()
     st.html('<div class="footer"><span>DECENTRALAND GOVERNANCE LAB · NGHIÊN CỨU V3 + KHẢO SÁT MỞ RỘNG</span><span>Cơ chế → Khảo sát → Kết quả → Phiếu thật → Kết luận</span></div>')
     with st.expander('Về đề tài và nhóm thực hiện'):
         st.markdown('**Kiểm định sự tồn tại của ngưỡng giới hạn quyền biểu quyết tối ưu nhằm hạn chế tập trung quyền lực tại Decentraland DAO bằng mô hình đa tác tử.**')

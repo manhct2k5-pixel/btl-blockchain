@@ -1,0 +1,38 @@
+{
+  "seed_rows": 20,
+  "summary_rows": 10,
+  "round_rows": 100,
+  "runtime_seconds": 5.952055400000972,
+  "historical": {
+    "n": 37,
+    "T0": [
+      1000000
+    ],
+    "T_new": 600000,
+    "Alpha_QC1": 1,
+    "m0_pass": 33,
+    "passed": 33,
+    "m0_pivotal": 6,
+    "pivotal": 1,
+    "R": 0.8333333333333334,
+    "L": 0.0,
+    "first_start": 1648043280,
+    "last_end": 1677084780,
+    "evidence": "B; previously inspected historical sample; not evidence for dynamic delegation",
+    "sources": {
+      "datasets\\decentraland_2020_2026_research\\votes.json": "aec1ca992096e6c21f6313a6f2f34ba98e93a06e0a486e6b64719bb950c5567d",
+      "datasets\\decentraland_2020_2026_research\\proposals.json": "8a939c56adfedc816404d5ce78e2ae6fa0b6432fe7b089c76923c1bb1dbbe648",
+      "RESEARCH_HANDOVER_V2\\data\\proposal_cards.json.gz": "b64e804762d775947b6ddf7167d666ea97683e0b90d44e86b19ba6a7c6637b1b"
+    }
+  },
+  "protocol_sha256": "4be5f1300668e055b80d496e32ea441dbe266d623c585cd2f4e13604bdae01e2",
+  "source_sha256": {
+    "qc2/dynamic.py": "c58a990a7e4fd39b45082bff5cd8bd5e94eb098ff7cde735868a4ea15f4d1c04",
+    "qc2/mechanism.py": "66ab40d6716880c275893f8be7aefffb3677d4553895c43b3da13ac2e7143dcc",
+    "qc2/simulator.py": "48b17d4059880bc981031069ca2a8823286ada7cc4563e8e79e576c79faf6ad0",
+    "tools/run_delegation_research.py": "90b2030d3710b1bc03875923c88991b11117171206cc8599af55832810be7d43"
+  },
+  "all_seeds_reported": true,
+  "excluded_seeds": [],
+  "status": "executed_synthetic_conditional_not_empirically_validated"
+}

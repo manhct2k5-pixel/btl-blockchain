@@ -1,0 +1,11 @@
+partition,cell,mechanism,seeds,n,m0_pass,passed,m0_pivotal,pivotal,R,L,R_low,R_high,L_low,L_high,zero_baseline_bootstraps,blocked,new_pass,genuine_relief,new_pivotal,pivotal_change,mean_participation,mean_hhi,point_gate,ci_gate
+development,concentrated_p0.35_c0.025,Adaptive Delegation,2,10,4,4,3,1,0.6666666666666667,0.0,0.5,1.0,0.0,0.0,0,1,1,1,0,-2,0.34047655,0.0250950669448375,True,True
+development,concentrated_p0.35_c0.025,Combined,2,10,4,9,3,0,1.0,-0.5,1.0,1.0,-0.6,-0.4,0,0,5,3,0,-3,0.34047655,0.0250950669448375,True,True
+development,concentrated_p0.35_c0.025,M0,2,10,4,4,3,3,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0.3670892,0.205706361069275,False,False
+development,concentrated_p0.35_c0.025,QC1 reference,2,10,4,2,3,1,0.6666666666666667,0.2,0.5,1.0,0.2,0.2,0,2,0,0,0,-2,0.3670892,0.205706361069275,False,False
+development,concentrated_p0.35_c0.025,T_only,2,10,4,5,3,1,0.6666666666666667,-0.1,0.5,1.0,-0.2,0.0,0,0,1,2,0,-2,0.3670892,0.205706361069275,True,True
+validation,concentrated_p0.35_c0.025,Adaptive Delegation,2,10,2,5,2,0,1.0,-0.3,1.0,1.0,-0.4,-0.2,521,1,4,1,0,-2,0.3674493,0.025413423513125,True,True
+validation,concentrated_p0.35_c0.025,Combined,2,10,2,9,2,0,1.0,-0.7,1.0,1.0,-0.8,-0.6,521,0,7,2,0,-2,0.3674493,0.025413423513125,True,True
+validation,concentrated_p0.35_c0.025,M0,2,10,2,2,2,2,0.0,0.0,0.0,0.0,0.0,0.0,521,0,0,0,0,0,0.2921015,0.18690177901681249,False,False
+validation,concentrated_p0.35_c0.025,QC1 reference,2,10,2,0,2,0,1.0,0.2,1.0,1.0,0.0,0.4,521,2,0,0,0,-2,0.2921015,0.18690177901681249,False,False
+validation,concentrated_p0.35_c0.025,T_only,2,10,2,4,2,2,0.0,-0.2,0.0,0.0,-0.2,-0.2,521,0,2,0,0,0,0.2921015,0.18690177901681249,False,False

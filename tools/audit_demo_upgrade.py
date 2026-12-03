@@ -6,6 +6,7 @@ import hashlib
 import json
 import math
 import sys
+import os
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
@@ -64,7 +65,7 @@ def audit():
         delegation_scope='Use final Snapshot vp exactly once per recorded wallet ballot. Never add wallet balances or vp_by_strategy again. Cannot identify owners, delegated principals or Sybil accounts from this audit.',
         historical_rule_scope='B only. POI registry mentions rounding of winning VP; QC1 M0 uses exact raw >=T by protocol, not full production certification.',
         overlapping_sources='Use one frozen dataset; never concatenate newer overlapping collections.')
-    out=ROOT/'artifacts/demo_upgrade_20261202/review/data_audit.json'
+    out=Path(os.environ.get('DAO_DEMO_AUDIT_OUTPUT',ROOT/'artifacts/demo_upgrade_20261202/review/data_audit.json'))
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(export_json(result),encoding='utf-8')
     print(export_json(result))

@@ -2,6 +2,8 @@
 
 Phiên bản khảo sát ngưỡng T và giới hạn Alpha
 
+Mục thứ sáu mới: **Adaptive DAO Governance**, giữ nguyên năm phần dưới đây. Xem [kết quả nhánh mới](ADAPTIVE_RESULTS.md), [giao thức](ADAPTIVE_PROTOCOL.md) và Word `artifacts/adaptive_governance/Huong_dan_Adaptive_DAO_Governance.docx` để trình bày tìm kiếm theo từng loại.
+
 Nhóm 06 PTIT  |  Cập nhật ngày 02 tháng 12 năm 2026
 
 Tài liệu dành cho thành viên trình bày trước giảng viên. Bạn sẽ biết cách mở demo, thao tác theo năm phần, đọc kết quả, giải thích một đề xuất thật và trả lời câu hỏi phản biện. Ảnh trong tài liệu được chụp từ phiên bản Streamlit đã chạy trên máy.

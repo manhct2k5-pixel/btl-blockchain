@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "root_tests": 310,
+  "legacy_tests": 513,
+  "total_tests": 823,
+  "historical_contract_deselected": 1,
+  "protected_files": 6046,
+  "round_rows": 480000,
+  "archive": "artifacts\\adaptive_delegation\\DAO_Governance_Simulator.zip",
+  "bytes": 150358446,
+  "sha256": "874815656ee526a9b669c7a94742037a504954a61c062b9674b5d5287b9d27f4",
+  "real_policy_status": "insufficient_evidence",
+  "source_lock": "PASS",
+  "package_verification": "PASS",
+  "correction_provenance": "CORRECTION_PROVENANCE.json",
+  "packaged_files_verified": 2084,
+  "clean_python": "3.12.10",
+  "presentation_pages_verified": 7
+}

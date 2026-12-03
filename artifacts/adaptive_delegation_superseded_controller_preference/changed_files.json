@@ -1,0 +1,92 @@
+[
+  {
+    "path": "qc2/dynamic.py",
+    "kind": "added",
+    "sha256": "c58a990a7e4fd39b45082bff5cd8bd5e94eb098ff7cde735868a4ea15f4d1c04"
+  },
+  {
+    "path": "dao_demo/delegation_views.py",
+    "kind": "added",
+    "sha256": "1289c1f4fee54543f4c696e1d0441631db7a9cfec7f05ada31b87cf444252d4b"
+  },
+  {
+    "path": "dao_demo/views.py",
+    "kind": "modified",
+    "sha256": "da54a71fb6853ff0819b1a34ef674531d1c3604563eb030d2267ff793bc31d9f"
+  },
+  {
+    "path": "tools/build_delegation_report.py",
+    "kind": "added",
+    "sha256": "76dd9265ab4a92f1e7701f676ec22eed6e75ea730669e707c28f8da5eb9b3fe5"
+  },
+  {
+    "path": "tools/check_delegation_legacy.py",
+    "kind": "added",
+    "sha256": "a8f3da37cb344fdc17eca6574c79356add58d959a91f84e8a7ff055f22faf211"
+  },
+  {
+    "path": "tools/package_btl_demo.py",
+    "kind": "modified",
+    "sha256": "a68fa69bb02357d3fd767195f6115b3eb8bfc412cd7f654090fb8db6d4219474"
+  },
+  {
+    "path": "tools/plot_delegation_results.py",
+    "kind": "added",
+    "sha256": "ff66106b1292edf88c5c63639b7196432ff8d6d6cd3d72efd2a823b52b6c84ae"
+  },
+  {
+    "path": "tools/run_delegation_research.py",
+    "kind": "added",
+    "sha256": "90b2030d3710b1bc03875923c88991b11117171206cc8599af55832810be7d43"
+  },
+  {
+    "path": "tools/verify_delegation_delivery.py",
+    "kind": "added",
+    "sha256": "269282d5101c5d8a04ac21d84630a37d3fb1a05d6b9adbd35172aa07bd89129e"
+  },
+  {
+    "path": "tools/verify_portable_demo.py",
+    "kind": "modified",
+    "sha256": "b9064c66f0edd2d0f287d7e224a7fbcb97b9455c60d9f92a86971c3c149ba2f3"
+  },
+  {
+    "path": "docs/DELEGATION_AUDIT.md",
+    "kind": "added",
+    "sha256": "dd235a871d907d30a7ee6bf88af8a94ba0c1a4b4b346722855e211be377060e3"
+  },
+  {
+    "path": "docs/DELEGATION_DEMO.md",
+    "kind": "added",
+    "sha256": "d97e23f9da4e4a7a6a147e28216af30d8c7ce53adf82ed8473f4f6cfbbb130b1"
+  },
+  {
+    "path": "docs/DELEGATION_MODEL.md",
+    "kind": "added",
+    "sha256": "d6940581f13cfc3f96a4e9518151e8374fb21ff11de2775c3dd7438af2dccb97"
+  },
+  {
+    "path": "docs/DELEGATION_REPORT.md",
+    "kind": "added",
+    "sha256": "5f1abd9b1d5231243ae024d103360bfc4c37da1a1f78222489af223127a9002b"
+  },
+  {
+    "path": "tests/test_delegation_ui.py",
+    "kind": "added",
+    "sha256": "8acfb9ca57d34ec2616e3c54d778e4bcc5fcb77ff8a967a1ec5650cfb7156fcd"
+  },
+  {
+    "path": "tests/test_dynamic_delegation.py",
+    "kind": "added",
+    "sha256": "f1abf42ce29ae92ef8d0b1076248fd5f9f5d0384269b584ccd0a0617c5af9f83"
+  },
+  {
+    "path": "README.md",
+    "kind": "modified",
+    "sha256": "07ed497f5f92b0639c69b3912eda3b2eeec8fb286d4f48360d958a4f4ebcd55b"
+  },
+  {
+    "path": "project.py",
+    "kind": "modified",
+    "sha256": "c288c2e6a8b750b4eeb61d77a721e22c7fc4a8ea360b1518d1e74a88e1eac758"
+  }
+]

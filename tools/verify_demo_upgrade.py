@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'artifacts/demo_upgrade_20261202/review'
+OUT=Path(os.environ.get('DAO_DEMO_TEST_OUTPUT',ROOT/'artifacts/demo_upgrade_20261202/review'))
 OUT.mkdir(parents=True,exist_ok=True)
 if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
 

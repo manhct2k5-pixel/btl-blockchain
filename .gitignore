@@ -14,6 +14,7 @@ __pycache__/
 # Generated document previews and temporary Office locks
 artifacts/huong_dan_demo/qa/
 artifacts/demo_upgrade_20261202/qa/
+artifacts/adaptive_governance/qa/
 ~$*.docx
 ~$*.xlsx
 
@@ -32,3 +33,6 @@ research/data_enrichment.zip
 datasets/decentraland_2020_2026_research/votes.json
 research/baseline/abm_inputs/vp_components.csv
 research/baseline/replay/abm_inputs/vp_components.csv
+
+# Complete local delivery bundles exceed GitHub's single-file limit.
+artifacts/adaptive_delegation/DAO_Governance_Simulator.zip

@@ -1,0 +1,62 @@
+{
+  "schema": "persistent-qc2-study-v1",
+  "seeds": {
+    "development": [
+      31000,
+      31001
+    ],
+    "validation": [
+      91000,
+      91001
+    ]
+  },
+  "rounds": 5,
+  "cells": [
+    {
+      "id": "concentrated_p0.35_c0.025",
+      "family": "main",
+      "topology": "concentrated",
+      "participation": 0.35,
+      "cap_share": 0.025
+    }
+  ],
+  "world": {
+    "donors": 48,
+    "receivers": 8,
+    "total_vp": 4000000,
+    "delegated_share": 0.7,
+    "yes_probability": 0.72,
+    "forced_outage_zero_based_rounds": [
+      1,
+      2,
+      3
+    ],
+    "assumptions": "Synthetic, not calibrated; same source and exogenous shocks per arm"
+  },
+  "parameters": {
+    "response": 0.4,
+    "learning_rate": 0.3,
+    "alpha_main": "1",
+    "alpha_qc1_reference": "1/3",
+    "reaction": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "cap_basis": "fixed total source VP, independent of T",
+    "threshold_new_ratio": 0.6
+  },
+  "metrics": {
+    "R": "1 - sum(P_new)/sum(P_M0), null if denominator zero",
+    "L": "(pass_M0-pass_new)/n, fraction",
+    "whale": "largest initially controlled wallet if >=10% of source VP; fixed before policy for all arms within world",
+    "withdrawal": "remove that ballot only, no behavioural reallocation",
+    "uncertainty": "paired seed-cluster bootstrap 2000, percentile 95%, descriptive Monte Carlo uncertainty only"
+  },
+  "source_sha256": {
+    "qc2/dynamic.py": "c58a990a7e4fd39b45082bff5cd8bd5e94eb098ff7cde735868a4ea15f4d1c04",
+    "qc2/mechanism.py": "66ab40d6716880c275893f8be7aefffb3677d4553895c43b3da13ac2e7143dcc",
+    "qc2/simulator.py": "48b17d4059880bc981031069ca2a8823286ada7cc4563e8e79e576c79faf6ad0",
+    "tools/run_delegation_research.py": "90b2030d3710b1bc03875923c88991b11117171206cc8599af55832810be7d43"
+  }
+}

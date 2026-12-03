@@ -1,0 +1,29 @@
+{
+  "clean_environment_prefix": "D:\\BTL_Blockchain_backups\\delegation_runtime_check\\venv",
+  "python": "3.12.10",
+  "packages": {
+    "streamlit": "1.67.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "plotly": "7.2.0"
+  },
+  "package_path": "D:\\BTL_Blockchain_backups\\delegation_runtime_check\\extracted",
+  "manifest_files_verified": 2084,
+  "presentation_pages": [
+    "Khám phá cơ chế",
+    "Mô phỏng nhiều lượt",
+    "Kết quả T × α",
+    "Đối chiếu thực tế",
+    "Kết luận nghiên cứu",
+    "Adaptive DAO Governance",
+    "Adaptive Delegation Governance"
+  ],
+  "presentation_apptest": "PASS",
+  "real_case_withdrawal": "PASS",
+  "small_batch_and_export": "PASS",
+  "bundled_reference": "486 scenario cells / 24300 seed cells + full compressed raw",
+  "cli_server_health": "PASS",
+  "remote_sockets_denied": [],
+  "offline_scope": "AppTest computational flow denies nonloopback socket connects. CLI child health checked locally; no firewall-level claim.",
+  "other_devices": "Not tested on another physical machine or OS"
+}

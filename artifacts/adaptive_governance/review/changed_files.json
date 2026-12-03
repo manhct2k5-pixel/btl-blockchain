@@ -1,0 +1,132 @@
+[
+  {
+    "path": "dao_demo/adaptive.py",
+    "kind": "added",
+    "sha256": "7510c737caa7bda5b7f149aea02380b038187ad22de581396d24f081224b5981"
+  },
+  {
+    "path": "dao_demo/adaptive_views.py",
+    "kind": "added",
+    "sha256": "0f2dd7aa16e83a82b939b7f5c899208ba5f3ea102c7792d6c8e2c7bbc808b973"
+  },
+  {
+    "path": "dao_demo/views.py",
+    "kind": "modified",
+    "sha256": "16b720ae13f7769de5823a96f020008a5a6402a18e396c248b840713fbde184a"
+  },
+  {
+    "path": "dao_demo/data/adaptive_historical.csv.gz",
+    "kind": "added",
+    "sha256": "ad88f4db976bb6b433d784ad538c70c5b1c86b57c8e055359b5177c223027fb9"
+  },
+  {
+    "path": "dao_demo/data/adaptive_simulation.csv.gz",
+    "kind": "added",
+    "sha256": "c09c99380f0aea5cb6bd08c527565e4c1096a935cd1cfeb1e2bf5142fb12cefd"
+  },
+  {
+    "path": "dao_demo/data/adaptive_summary.json",
+    "kind": "added",
+    "sha256": "b21f8eb5b6504ab28f8c9e622ccc036691b57b6f5a71ba97ee5694db6e6a44bf"
+  },
+  {
+    "path": "dao_demo/data/adaptive_validation.csv",
+    "kind": "added",
+    "sha256": "fa8d331af4b19a9558905880bc1cf0cba1cb65c05f803795252636375248701f"
+  },
+  {
+    "path": "dao_demo/data/adaptive_validation.csv.gz",
+    "kind": "added",
+    "sha256": "bccb4a9a3b28996427d19232120f58f80b331f52696bc59e0c479461103db53d"
+  },
+  {
+    "path": "tools/audit_demo_upgrade.py",
+    "kind": "modified",
+    "sha256": "40273933b17de766c3ebefa43cc9a9827a142b3db42003e3eb0d4c33086a5ffe"
+  },
+  {
+    "path": "tools/finalize_adaptive_delivery.py",
+    "kind": "added",
+    "sha256": "25b0c222c4e76cea8d07ee1d41ceeb3ea9e1360fb24ad8e83d248746778d428f"
+  },
+  {
+    "path": "tools/package_btl_demo.py",
+    "kind": "modified",
+    "sha256": "abbee6af96e997c5474557c68522453b63398d5e5052d039572c69af5cc9fc28"
+  },
+  {
+    "path": "tools/plot_adaptive_results.py",
+    "kind": "added",
+    "sha256": "415b8975aa5109f1047343fe7d2c831110342ceeff1ae8387f0174f1c59035be"
+  },
+  {
+    "path": "tools/run_adaptive_research.py",
+    "kind": "added",
+    "sha256": "41ffa009417aac752ada9e7afdefb3923146bfb960d91a4cff37da5726d0e23a"
+  },
+  {
+    "path": "tools/run_adaptive_simulation.py",
+    "kind": "added",
+    "sha256": "cb0da4c24a508b1008949293ed3402cee1272e505e5e8fb42c6b30b7f7cc1a8d"
+  },
+  {
+    "path": "tools/verify_demo_upgrade.py",
+    "kind": "modified",
+    "sha256": "6916c65afeb1664f4c60f39de6e40e331e51a7c75dfd2151ba473ea45b520412"
+  },
+  {
+    "path": "tools/verify_portable_demo.py",
+    "kind": "modified",
+    "sha256": "e7bb7ce46f0327a8d1d84462b418af7c2e3e1b24481bc80da1f557dec4487555"
+  },
+  {
+    "path": "tools/documents/build_adaptive_guide.py",
+    "kind": "added",
+    "sha256": "b4ea633c02b193ef90b81be15d3146693e7f21acf1b73ad657dd4218c71c2a1a"
+  },
+  {
+    "path": "tools/documents/render_adaptive_guide.ps1",
+    "kind": "added",
+    "sha256": "38e47c87d159a572d9b6e8d283316885f3719adb4ea626f2f72fd3e741a978d9"
+  },
+  {
+    "path": "docs/ADAPTIVE_PROTOCOL.md",
+    "kind": "added",
+    "sha256": "e7dceb8c87aec4e4754f99af872fd204766253926d825245f93b8b2b14efd1a6"
+  },
+  {
+    "path": "docs/ADAPTIVE_RESULTS.md",
+    "kind": "added",
+    "sha256": "4a9dc51a8583191448a2c9adced5c4b9134f83f2a20ddb29847f93861cc9c94c"
+  },
+  {
+    "path": "docs/DEMO_BTL.md",
+    "kind": "modified",
+    "sha256": "e0cf83184d164cc7a79ea44e5bc7339973b26e697cc62a36baf58c97ea29c012"
+  },
+  {
+    "path": "docs/PROJECT_MAP.md",
+    "kind": "modified",
+    "sha256": "73bafaabf1b36b74e6884ec2e57d235dfda26ffe2636d9af0cb720584036277d"
+  },
+  {
+    "path": "tests/test_adaptive.py",
+    "kind": "added",
+    "sha256": "2414bc416e953b5f45cab3fe25b0ceb4fce603b482314845ab7a27b78f6e945b"
+  },
+  {
+    "path": "tests/test_adaptive_ui.py",
+    "kind": "added",
+    "sha256": "151569ebc813571d6ff7b5ac4991f591dbc68d1cf95206ed2225f3a5ae04b655"
+  },
+  {
+    "path": ".gitignore",
+    "kind": "modified",
+    "reason": "Ignore native Word QA previews"
+  },
+  {
+    "path": "README.md",
+    "kind": "modified",
+    "reason": "Describe sixth page and new results"
+  }
+]
