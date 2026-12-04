@@ -36,3 +36,4 @@ research/baseline/replay/abm_inputs/vp_components.csv
 
 # Complete local delivery bundles exceed GitHub's single-file limit.
 artifacts/adaptive_delegation/DAO_Governance_Simulator.zip
+artifacts/report_materials_20261203/*.zip

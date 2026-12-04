@@ -1,0 +1,15 @@
+{
+  "zip": "D:\\BTL_Blockchain\\artifacts\\report_materials_20261203\\Tu_lieu_bao_cao_Decentraland_DAO_moi.zip",
+  "bytes": 192231778,
+  "sha256": "98aaed2241fa088cdd3c37a19a57cdcbcf067d1c36ca54c897126c9fda7204b4",
+  "payload_files": 655,
+  "original_word_identical": true,
+  "frozen_v3_manifest_verified": true,
+  "figure_and_chapter_links_verified": true,
+  "crc_and_all_hashes": "PASS",
+  "validation_rows": 160,
+  "selected_cap_environments": 6,
+  "new_rounds_retained": 480000,
+  "actual_round_table_rows_checked": 480000,
+  "nested_archives": 0
+}

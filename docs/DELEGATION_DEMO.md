@@ -1,6 +1,6 @@
 # Chạy và trình bày DAO Governance Simulator
 
-Mục mới nằm trong ứng dụng hiện có: **Adaptive Delegation Governance**. Sáu mục trước vẫn có thể sử dụng độc lập.
+Ứng dụng mở trực tiếp **Adaptive Delegation Governance**, chỉ dùng phiên bản sửa đổi. Ba tab là Mạng DAO, Đối chứng & kết quả và Đề xuất cho DAO. Các hướng dẫn nhiều màn hình trước đây đã được lưu trữ.
 
 ## Khởi động
 
@@ -57,4 +57,4 @@ python tools/verify_delegation_delivery.py
 
 Pipeline khóa hash nguồn và protocol; nếu mã hoặc thiết kế đổi, dùng `--output artifacts/adaptive_delegation_new` thay vì ghi đè kết quả khác thiết kế. Bộ chạy đầy đủ cần thêm NumPy/Pandas đã có trong runtime; công cụ vẽ cần Matplotlib. Hình PNG/SVG phục vụ slide nằm trong `artifacts/adaptive_delegation/figures/`.
 
-Gói ZIP là ứng dụng hoàn chỉnh với dữ liệu kết quả và các bảng lịch sử cần cho demo; tái thu thập hoặc tái dựng phiếu raw yêu cầu repository đầy đủ có `datasets/`. Các log và nguồn trước sửa riêng của nghiên cứu mới được giữ để kiểm toán; không dùng thư mục có chữ `superseded` làm kết quả hiện hành.
+Gói runtime hiện hành ở `artifacts/current_demo/DAO_Governance_Simulator.zip` có bảng chính sách và hình cần cho demo. Tái thu thập hoặc dựng phiếu raw yêu cầu repository đầy đủ có `datasets/`. Các log và nguồn trước sửa được giữ để kiểm toán. Bản kết quả superseded được chuyển vào ZIP sao lưu ngoài workspace; xem `CURRENT_DEMO.md`.

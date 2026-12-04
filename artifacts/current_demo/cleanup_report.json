@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-03",
+  "status": "PASS",
+  "app": "Adaptive Delegation Governance only",
+  "backup": "D:\\BTL_Blockchain_backups\\cleanup_20261203_082855",
+  "backup_zip": "D:\\BTL_Blockchain_backups\\cleanup_20261203_082855\\before_cleanup.zip",
+  "backup_sha256": "359398937adb67e2156a3acec098b8fbf5a601c81c20f94e8029d5d4db429a43",
+  "additional_archives": [
+    {
+      "original": "artifacts\\adaptive_delegation\\DAO_Governance_Simulator.zip",
+      "archive": "D:\\BTL_Blockchain_backups\\cleanup_20261203_082855\\DAO_Governance_Simulator_20261202.zip",
+      "sha256": "874815656ee526a9b669c7a94742037a504954a61c062b9674b5d5287b9d27f4",
+      "bytes": 150358446
+    }
+  ],
+  "removed_paths": [
+    "dao_demo/views.py",
+    "dao_demo/adaptive_views.py",
+    "dao_demo/batch_views.py",
+    "dao_demo/case_views.py",
+    "qc2/app.py",
+    "tests/test_adaptive_ui.py",
+    "tests/test_demo_upgrade_ui.py",
+    "tools/finalize_demo_delivery.py",
+    "tools/finalize_adaptive_delivery.py",
+    "tools/finalize_delegation_delivery.py",
+    "artifacts/adaptive_delegation_smoke",
+    "artifacts/adaptive_delegation_superseded_controller_preference",
+    "artifacts/streamlit_demo",
+    "artifacts/huong_dan_demo",
+    "tools/documents/build_adaptive_guide.py",
+    "tools/documents/build_demo_guide.py",
+    "tools/documents/build_upgrade_guide.py",
+    "tools/documents/rasterize_demo_guide.py",
+    "tools/documents/render_adaptive_guide.ps1",
+    "tools/documents/render_demo_guide.ps1",
+    "tools/documents/render_upgrade_guide.ps1",
+    "artifacts/adaptive_delegation/DAO_Governance_Simulator.zip"
+  ],
+  "workspace_removed_bytes": 303370804,
+  "generated_cache_directories_removed": 39,
+  "frozen_research_preservation": {
+    "backup": "D:\\BTL_Blockchain_backups\\before_adaptive_delegation_20261202_224128\\workspace_before.zip",
+    "backup_files": 6385,
+    "protected_files_verified": 6046,
+    "protected_changed": []
+  },
+  "locked_model_sources_unchanged": true,
+  "report_materials_zip_unchanged": true,
+  "tests_passed": 305,
+  "retired_UI_tests": [
+    "test_lesson_ui_withdraws_original_wallet_and_resets",
+    "test_abm_rerun_commits_form_and_handles_shorter_experiment",
+    "test_history_ui_empty_subgroup_and_changed_proposal_are_safe",
+    "test_unified_app_can_run_change_filters_and_submit",
+    "test_adaptive_reference_filters_real_case_and_export",
+    "test_adaptive_invalid_config_preserves_committed_result",
+    "test_custom_batch_results_export_real_withdrawal_and_conclusion",
+    "test_invalid_batch_keeps_previous_committed_result_and_rerun_clears_zip"
+  ],
+  "retirement_reason": "Screens removed at user request; retain backend oracles and replace old navigation checks with current-entrypoint/portable-package regressions",
+  "new_current_entrypoint_tests": 3,
+  "package": {
+    "path": "artifacts\\current_demo\\DAO_Governance_Simulator.zip",
+    "bytes": 676204,
+    "sha256": "8656cbf53066cfdcd44ec612bcfaee4e1c83fc62d1792733699d0a88f43745d8",
+    "manifest_files": 33,
+    "verification": {
+      "clean_environment_prefix": "D:\\BTL_Blockchain_backups\\delegation_runtime_check\\venv",
+      "python": "3.12.10",
+      "packages": {
+        "streamlit": "1.67.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "plotly": "7.2.0"
+      },
+      "package_path": "C:\\Users\\OS\\AppData\\Local\\Temp\\btl-current-final-c3vyxrrz",
+      "manifest_files_verified": 33,
+      "presentation_pages": [
+        "Adaptive Delegation Governance"
+      ],
+      "presentation_apptest": "PASS",
+      "network_round_and_export": "PASS",
+      "paired_comparison": "PASS",
+      "bundled_reference": "32 conditions x 5 mechanisms x 2 seed partitions; current summary only",
+      "cli_server_health": "PASS",
+      "remote_sockets_denied": [],
+      "offline_scope": "AppTest computational flow denies nonloopback socket connects. CLI child health checked locally; no firewall-level claim.",
+      "other_devices": "Not tested on another physical machine or OS"
+    }
+  }
+}

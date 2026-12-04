@@ -16,8 +16,8 @@ def main(argv=None):
     commands.add_parser('check', help='Verify relocated research file hashes')
     commands.add_parser('qc2', add_help=False, help='Run QC2 experiments; qc2 --help for options')
     commands.add_parser('delegation', add_help=False, help='Run persistent QC2 research; delegation --help for options')
-    qc2_ui = commands.add_parser('qc2-ui', help='Start the QC2 delegation workbench')
-    qc2_ui.add_argument('--port', type=int, default=8502)
+    qc2_ui = commands.add_parser('qc2-ui', help='Compatibility alias for the current delegation demo')
+    qc2_ui.add_argument('--port', type=int, default=8501)
     clean = commands.add_parser('clean', help='List generated Python caches; --apply removes them')
     clean.add_argument('--apply', action='store_true')
     args, extra = parser.parse_known_args(argv)
@@ -27,13 +27,7 @@ def main(argv=None):
         command = [sys.executable, str(ROOT / 'tools/run_delegation_research.py'), *extra]
     elif args.command == 'qc2':
         command = [sys.executable, str(ROOT / 'tools/run_qc2_experiments.py'), *extra]
-    elif args.command == 'qc2-ui':
-        if not 1 <= args.port <= 65535:
-            parser.error('--port must be between 1 and 65535')
-        command = [sys.executable, '-m', 'streamlit', 'run', str(ROOT / 'qc2/app.py'),
-                   '--server.address', '127.0.0.1', '--server.port', str(args.port),
-                   '--server.headless', 'true', '--browser.gatherUsageStats', 'false']
-    elif args.command == 'run':
+    elif args.command in ('run', 'qc2-ui'):
         if not 1 <= args.port <= 65535:
             parser.error('--port must be between 1 and 65535')
         command = [sys.executable, '-m', 'streamlit', 'run',

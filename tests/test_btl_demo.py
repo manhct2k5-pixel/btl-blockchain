@@ -40,19 +40,3 @@ def test_population_fixed_budget_and_baseline_tally():
         assert row['VP tính ngưỡng'] == pytest.approx(result['details'][(1, name)]['VP tính ngưỡng'].sum())
     m0 = result['rounds'].query("`Cơ chế` == 'M0'")
     assert m0['Tổng Thuận'].equals(m0['VP tính ngưỡng'])
-
-
-def test_unified_app_can_run_change_filters_and_submit():
-    from streamlit.testing.v1 import AppTest
-    app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / 'app.py'), default_timeout=60).run()
-    assert not app.exception
-    app.selectbox(key='btl_alpha').select('1').run()
-    app.radio(key='demo_page').set_value('Mô phỏng nhiều lượt').run()
-    assert not app.exception
-    app.session_state['abm_resp'] = .5
-    next(button for button in app.button if 'Chạy mô phỏng' in button.label).click().run()
-    assert not app.exception
-    assert app.session_state['live_abm_result']['config']['response'] == .5
-    app.radio(key='demo_page').set_value('Đối chiếu thực tế').run()
-    app.selectbox(key='btl_type').select('poi').run()
-    assert not app.exception

@@ -63,9 +63,8 @@ def test_root_app_entrypoint_runs():
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=45).run()
     assert not at.exception
-    assert at.selectbox(key='btl_alpha').value == '1/3'
-    at.selectbox(key='btl_alpha').select('1/4').run()
-    assert not at.exception
-    at.radio(key='demo_page').set_value('Đối chiếu thực tế').run()
-    at.selectbox(key='btl_type').select('poi').run()
-    assert not at.exception
+    assert at.button(key='dlg_initialize')
+    assert not any(item.key == 'demo_page' for item in at.radio)
+    at.button(key='dlg_initialize').click().run()
+    at.button(key='dlg_round').click().run()
+    assert not at.exception and at.session_state['dlg_sim'].round == 1

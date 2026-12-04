@@ -1,0 +1,147 @@
+[
+  {
+    "path": "qc2/dynamic.py",
+    "kind": "added",
+    "sha256": "b4459e36bd651e5603f6643742b95970f46efcb81666fb51dc5a76068f50eb94"
+  },
+  {
+    "path": "dao_demo/delegation_views.py",
+    "kind": "added",
+    "sha256": "1289c1f4fee54543f4c696e1d0441631db7a9cfec7f05ada31b87cf444252d4b"
+  },
+  {
+    "path": "dao_demo/style.py",
+    "kind": "modified",
+    "sha256": "f5938bb53334f38d7c2a14e0bcf973a273c450d9b87ddadcdaed16a73b1bc9ef"
+  },
+  {
+    "path": "tools/build_delegation_report.py",
+    "kind": "added",
+    "sha256": "c3af25905a66c922a3eeba31cdb95c1f4190100d4e9ede7dc4ee28fab3f99443"
+  },
+  {
+    "path": "tools/check_delegation_legacy.py",
+    "kind": "added",
+    "sha256": "a8f3da37cb344fdc17eca6574c79356add58d959a91f84e8a7ff055f22faf211"
+  },
+  {
+    "path": "tools/package_btl_demo.py",
+    "kind": "modified",
+    "sha256": "47b083722f8bf7b55f5cd648620d2d75af949384d964e18f132d95031be6b10a"
+  },
+  {
+    "path": "tools/package_report_materials.py",
+    "kind": "added",
+    "sha256": "1be47c3e65f72db6ea8dc63d12c7e77152aed4a049fb56a9fc00922543c4efb4"
+  },
+  {
+    "path": "tools/plot_delegation_results.py",
+    "kind": "added",
+    "sha256": "ff66106b1292edf88c5c63639b7196432ff8d6d6cd3d72efd2a823b52b6c84ae"
+  },
+  {
+    "path": "tools/run_delegation_research.py",
+    "kind": "added",
+    "sha256": "90b2030d3710b1bc03875923c88991b11117171206cc8599af55832810be7d43"
+  },
+  {
+    "path": "tools/verify_delegation_delivery.py",
+    "kind": "added",
+    "sha256": "6a649f25a8e7bbf89e67244882e4984c98363b11ade95b22f1e3d376c29136cb"
+  },
+  {
+    "path": "tools/verify_portable_demo.py",
+    "kind": "modified",
+    "sha256": "5b51b0a804e53c1bd855d412c015eececb59b9a97f3d42eebbf96498c2e26a0c"
+  },
+  {
+    "path": "docs/CURRENT_DEMO.md",
+    "kind": "added",
+    "sha256": "b29cd4383e472f6fbed3e483fc2bff680ad086a77cd701290c4de1afd0088db9"
+  },
+  {
+    "path": "docs/DELEGATION_AUDIT.md",
+    "kind": "added",
+    "sha256": "dd235a871d907d30a7ee6bf88af8a94ba0c1a4b4b346722855e211be377060e3"
+  },
+  {
+    "path": "docs/DELEGATION_CHANGES.md",
+    "kind": "added",
+    "sha256": "00dc67a4d460ba81620625c7b932473fec865b091ced25288a247cb899519f1a"
+  },
+  {
+    "path": "docs/DELEGATION_DEMO.md",
+    "kind": "added",
+    "sha256": "e911095faa26f419ec8911c4a55896c6b4faf4134b0fae4211913a6b58b0fbec"
+  },
+  {
+    "path": "docs/DELEGATION_MODEL.md",
+    "kind": "added",
+    "sha256": "d6940581f13cfc3f96a4e9518151e8374fb21ff11de2775c3dd7438af2dccb97"
+  },
+  {
+    "path": "docs/DELEGATION_REPORT.md",
+    "kind": "added",
+    "sha256": "8cd5de950d6eeab7b18c3959bdb7e090c0c31018b50bfc1a26143d9fab24f267"
+  },
+  {
+    "path": "docs/DELEGATION_TEST_REPORT.md",
+    "kind": "added",
+    "sha256": "9d895dccacf95cbc85af19eed8bd99b83f5d5e7b4684875ad82c738c3586e885"
+  },
+  {
+    "path": "docs/DEMO_BTL.md",
+    "kind": "modified",
+    "sha256": "45dc3c17fcda441a10ebdeb56a41be09dedc0dcc5a7c68b0e5ba62d4a2b1164f"
+  },
+  {
+    "path": "docs/PROJECT_MAP.md",
+    "kind": "modified",
+    "sha256": "29ab46bc42eee3607c594460c1ece45afec53e9aa37173b5be5b63a6a8ee6354"
+  },
+  {
+    "path": "tests/test_btl_demo.py",
+    "kind": "modified",
+    "sha256": "b5de0a191eb152c3d987fead4f06a58c639ea3d95ad73d06826ad10ee9ba01d9"
+  },
+  {
+    "path": "tests/test_current_demo.py",
+    "kind": "added",
+    "sha256": "364e17dce7e4f19274ee8c2026d7c7d5871f5e21accd66239ac64761e7de0e0e"
+  },
+  {
+    "path": "tests/test_delegation_ui.py",
+    "kind": "added",
+    "sha256": "8acfb9ca57d34ec2616e3c54d778e4bcc5fcb77ff8a967a1ec5650cfb7156fcd"
+  },
+  {
+    "path": "tests/test_demo_lesson.py",
+    "kind": "modified",
+    "sha256": "73b55ed684dac4a66e3247818051fd8ee488f1ced485424f6b0b2e41d1109a47"
+  },
+  {
+    "path": "tests/test_dynamic_delegation.py",
+    "kind": "added",
+    "sha256": "68fa85d4f5fe307fe5632cfad76d585d82f5bc9b42e45827560af861373d278f"
+  },
+  {
+    "path": "tests/test_project_tools.py",
+    "kind": "modified",
+    "sha256": "52bef1da71de42e9dca729de890cd515d685c100e473df6a5ccc2a281e3bbbde"
+  },
+  {
+    "path": "README.md",
+    "kind": "modified",
+    "sha256": "df8158a8828f48d28d305d2b8f34272ca5f7dfddfd96013e8f09a81854b04da1"
+  },
+  {
+    "path": "project.py",
+    "kind": "modified",
+    "sha256": "6aab881b1c15265bb85d6b4388eb5723aa46e8267077530a6c3f952c6a1ce1fa"
+  },
+  {
+    "path": ".gitignore",
+    "kind": "modified",
+    "sha256": "9ed49120fc34fd69c1938c525a3bba247ba8ce1b8c7995fb16de55a0bb687908"
+  }
+]
